@@ -1,0 +1,2903 @@
+{
+  "area": "consumidor",
+  "versao": "2026-11-25",
+  "teses": [
+    {
+      "id": "CONS-001",
+      "area": "consumidor",
+      "materia": "Relação de consumo",
+      "titulo": "Relação de consumo e teoria finalista mitigada",
+      "enunciado": "Há relação de consumo quando a parte utiliza o produto ou serviço como destinatária final; mesmo quem usa o serviço na atividade profissional é consumidor se for vulnerável diante do fornecedor (finalismo mitigado).",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Em toda inicial de consumo, e especialmente quando o fornecedor puder alegar uso profissional do bem ou serviço (motorista de aplicativo, MEI, pequeno comerciante, seguro de veículo de trabalho, contrato bancário).",
+      "argumentacao": "A relação entre as partes é de consumo. [O(a)] Autor(a) é destinatári[o(a)] final do serviço (artigo 2º do Código de Defesa do Consumidor), e [a Ré] é fornecedora de serviço prestado no mercado de consumo mediante remuneração (artigo 3º, § 2º, do CDC), dispositivo que inclui expressamente as atividades de natureza bancária, financeira, de crédito e securitária.\n\nO fato de [PREENCHER: o veículo / o serviço] ser usado no trabalho não afasta o CDC. O Superior Tribunal de Justiça adota a teoria finalista mitigada: quem utiliza o serviço na atividade profissional é consumidor quando se mostra vulnerável diante do fornecedor. Para a pessoa física, essa vulnerabilidade é presumida.\n\nNo caso, a vulnerabilidade é técnica, jurídica e informacional: o contrato foi celebrado por adesão, [PREENCHER: em plataforma digital], sem possibilidade de negociar cláusulas, e todas as informações sobre [PREENCHER: regulação do sinistro, prazos, peças, saldo devedor] estão nas mãos da Ré (DOC[PREENCHER]).",
+      "fundamentos_legais": [
+        "artigos 2º e 3º, § 2º, do Código de Defesa do Consumidor",
+        "artigo 4º, inciso I, do CDC (vulnerabilidade)"
+      ],
+      "sumulas_temas": [
+        "Súmula 297 do STJ (o CDC é aplicável às instituições financeiras)"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, REsp 2.020.811 (Rel. Min. Nancy Andrighi) — finalismo mitigado [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "reconhecimento da relação de consumo e aplicação do CDC"
+      ],
+      "provas_necessarias": [
+        "contrato/apólice de adesão",
+        "prova de que a parte é pessoa física ou vulnerável (renda, escolaridade)"
+      ],
+      "riscos_contra_argumentos": [
+        "Fornecedor alega uso profissional/insumo (teoria finalista pura) — responder com a vulnerabilidade concreta",
+        "Em contratos de pessoa jurídica de maior porte a vulnerabilidade precisa ser provada"
+      ],
+      "palavras_chave": [
+        "relação de consumo",
+        "destinatário final",
+        "finalismo mitigado",
+        "vulnerabilidade",
+        "fornecedor",
+        "uso profissional",
+        "Súmula 297",
+        "banco"
+      ],
+      "frequencia": 14,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx",
+        "~/Desktop/RAYANA ADVOCACIA/Modelos_Rayana_Advocacia/03_CIVEL_E_FAMILIA/CIV08_Acao_Indenizatoria_Danos_Morais_e_Materiais.docx",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Dra Cliente AX/Doutora Cliente CV/Escritorio/CIVIL/Modelos açoes Cliente BW/Cliente AT/Embargos Cliente D/Embargos do Devedor Cliente D corrigido.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-002",
+      "area": "consumidor",
+      "materia": "Relação de consumo",
+      "titulo": "Consumidor por equiparação (bystander) e vítima de prática abusiva",
+      "enunciado": "Quem não contratou com o fornecedor, mas sofreu os efeitos do defeito do serviço ou foi exposto à prática abusiva, equipara-se a consumidor e tem a seu favor todas as regras do CDC (artigos 17 e 29).",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Contrarrazões"
+      ],
+      "quando_usar": "Fraudes em que terceiro contrata em nome do cliente, abertura de conta por estelionatário, golpes que usam a estrutura de banco ou marca, familiar ou terceiro atingido pelo serviço defeituoso prestado a outra pessoa.",
+      "argumentacao": "[O(a)] Autor(a) jamais contratou com a Ré. Ainda assim, sofreu diretamente os efeitos do serviço defeituoso: [PREENCHER: terceiro abriu conta / contratou empréstimo / emitiu cheques em seu nome] usando a estrutura da Ré, que não conferiu os documentos apresentados (DOC[PREENCHER]).\n\nO artigo 17 do Código de Defesa do Consumidor equipara a consumidor todas as vítimas do evento danoso, e o artigo 29 estende a proteção a todas as pessoas expostas às práticas comerciais. [O(a)] Autor(a) é, portanto, consumidor(a) por equiparação, e a responsabilidade da Ré é objetiva, nos termos do artigo 14 do CDC.",
+      "fundamentos_legais": [
+        "artigo 17 do CDC",
+        "artigo 29 do CDC",
+        "artigo 14 do CDC"
+      ],
+      "sumulas_temas": [
+        "Súmula 479 do STJ (fortuito interno em fraudes bancárias)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "reconhecimento da condição de consumidor por equiparação",
+        "aplicação integral do CDC, inclusive inversão do ônus da prova"
+      ],
+      "provas_necessarias": [
+        "boletim de ocorrência",
+        "documentos que mostrem a fraude (assinatura divergente, documentos adulterados)",
+        "prova da cobrança ou negativação sofrida"
+      ],
+      "riscos_contra_argumentos": [
+        "Fornecedor alega culpa exclusiva de terceiro (artigo 14, § 3º, II) — rebater com o fortuito interno"
+      ],
+      "palavras_chave": [
+        "consumidor por equiparação",
+        "bystander",
+        "vítima do evento",
+        "fraude",
+        "terceiro",
+        "artigo 17",
+        "artigo 29"
+      ],
+      "frequencia": 8,
+      "ultima_utilizacao": "2024-09-17",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Cliente J (Dr Cliente K)/AUDIÊNCIA/PETIÇÃO INICIAL.pdf",
+        "~/Desktop/escritório parceiro/Cliente CW- Impugnacao /Peticao Inicial _compressed.pdf",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Doutora Cliente CH/ESCRITÓRIO/ARQUIVO/Cliente CXAção indeniz/Pet. Inicial Cliente CY.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/ARQUIVO/escritório parceiro/escritório parceiro/Cliente CZ/Cliente CZ X Banco do Cliente DA/Contra razões.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese do acervo antigo (escritório parceiro), ainda útil e alinhada ao entendimento atual; adaptar a redação ao DNA."
+    },
+    {
+      "id": "CONS-003",
+      "area": "consumidor",
+      "materia": "Ônus da prova",
+      "titulo": "Inversão do ônus da prova (artigo 6º, VIII, do CDC) e distribuição dinâmica",
+      "enunciado": "Basta um dos requisitos — verossimilhança ou hipossuficiência — para a inversão; sucessivamente, cabe a distribuição dinâmica do artigo 373, § 1º, do CPC. Por ser regra de instrução, deve ser decidida antes da instrução.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Roteiro de audiência / Alegações finais"
+      ],
+      "quando_usar": "Em toda ação de consumo em que a prova (sistemas, gravações, processo interno, contratos, extratos) esteja em poder do fornecedor. Indicar exatamente o que a Ré deverá provar.",
+      "argumentacao": "O artigo 6º, inciso VIII, do Código de Defesa do Consumidor garante a inversão do ônus da prova quando for verossímil a alegação ou quando o consumidor for hipossuficiente. Os dois requisitos estão presentes, embora a lei exija apenas um.\n\nA verossimilhança decorre da prova documental: [PREENCHER: contrato, comprovantes, mensagens, protocolo do Procon] (DOC[PREENCHER]). A hipossuficiência é técnica e informacional: somente a Ré tem acesso a [PREENCHER: gravações, extrato interno, processo de regulação, histórico de atendimento].\n\nRequer-se a inversão para que caiba à Ré provar: (i) [PREENCHER]; (ii) [PREENCHER]; e (iii) a inexistência de falha na prestação do serviço. Sucessivamente, requer-se a distribuição dinâmica do ônus da prova (artigo 373, § 1º, do Código de Processo Civil). Por se tratar de regra de instrução, a inversão deve ser deferida antes da audiência de instrução, para que a Ré tenha ciência do encargo que lhe cabe.",
+      "fundamentos_legais": [
+        "artigo 6º, inciso VIII, do CDC",
+        "artigo 373, § 1º, do Código de Processo Civil"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, Segunda Seção, EREsp 422.778/SP — inversão como regra de instrução [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "inversão do ônus da prova, com indicação dos fatos que a Ré deverá provar",
+        "sucessivamente, distribuição dinâmica do ônus da prova (artigo 373, § 1º, do CPC)",
+        "decisão sobre a inversão antes da audiência de instrução"
+      ],
+      "provas_necessarias": [
+        "documentos que deem verossimilhança à narrativa",
+        "prova da vulnerabilidade (renda, escolaridade, adesão)"
+      ],
+      "riscos_contra_argumentos": [
+        "Inversão não é automática: depende de decisão fundamentada",
+        "Ré alega que não se pode exigir prova de fato negativo — delimitar o que ela deve provar (o serviço adequado)",
+        "Inversão não dispensa [o(a)] autor(a) de provar o mínimo dos fatos constitutivos"
+      ],
+      "palavras_chave": [
+        "inversão do ônus da prova",
+        "hipossuficiência",
+        "verossimilhança",
+        "artigo 6º VIII",
+        "distribuição dinâmica",
+        "regra de instrução"
+      ],
+      "frequencia": 25,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx",
+        "~/Desktop/RAYANA ADVOCACIA/Modelos_Rayana_Advocacia/03_CIVEL_E_FAMILIA/CIV08_Acao_Indenizatoria_Danos_Morais_e_Materiais.docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/IMPUGNACAO A CONTESTACAO Cliente DB.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-004",
+      "area": "consumidor",
+      "materia": "Ônus da prova",
+      "titulo": "Prova diabólica: cabe ao fornecedor provar o funcionamento dos próprios sistemas",
+      "enunciado": "Quando o fornecedor nega ter recebido o pedido do consumidor (cancelamento, trancamento, contestação) ou sustenta medição/faturamento, cabe a ele provar o canal eficaz e a exatidão dos seus sistemas; não se exige do consumidor a prova de fato negativo.",
+      "polo": "autor",
+      "pecas": [
+        "Réplica / Impugnação à contestação",
+        "Roteiro de audiência / Alegações finais",
+        "Petição inicial"
+      ],
+      "quando_usar": "Réplica quando a defesa diz \"não há registro do pedido em nossos sistemas\", ou quando discute consumo medido por equipamento da concessionária, telemetria, logs de acesso ou gravações.",
+      "argumentacao": "A Ré limita-se a afirmar que não há registro [PREENCHER: do pedido de cancelamento / do trancamento] em seus sistemas. A alegação não se sustenta, porque transfere à consumidora a prova de um fato negativo que só a própria Ré pode documentar.\n\nNão se exige da Ré a prova de que \"não houve\" tentativas. Exige-se que ela prove que disponibilizou um canal adequado e eficaz e que [o(a)] Autor(a), por inércia própria, não o utilizou. [O(a)] Autor(a), ao contrário, demonstrou as tentativas concretas: [PREENCHER: atendimentos, protocolos, reclamação no Procon] (DOC[PREENCHER]).\n\nA fatura ou o registro interno não gozam de presunção absoluta. Diante da hipossuficiência técnica, cabe à Ré demonstrar, por laudos, históricos e registros, como chegou aos valores cobrados (artigo 6º, VIII, do CDC e artigo 373, § 1º, do CPC).",
+      "fundamentos_legais": [
+        "artigo 6º, inciso VIII, do CDC",
+        "artigo 373, § 1º, do CPC",
+        "artigo 14 do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "inversão do ônus para que a Ré prove o canal de atendimento e a regularidade do registro/medição",
+        "presunção de veracidade dos fatos narrados se a Ré não trouxer os registros"
+      ],
+      "provas_necessarias": [
+        "protocolos de atendimento",
+        "prints de links inoperantes",
+        "reclamação no Procon/Consumidor.gov.br",
+        "fotos e declarações (ex.: vacância do imóvel)"
+      ],
+      "riscos_contra_argumentos": [
+        "Juiz pode exigir início de prova das tentativas — juntar protocolos e prints"
+      ],
+      "palavras_chave": [
+        "prova diabólica",
+        "fato negativo",
+        "registro no sistema",
+        "cancelamento",
+        "trancamento de matrícula",
+        "medição",
+        "hidrômetro",
+        "falha sistêmica"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-07-07",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Impugnacao a contestacao-3.pdf",
+        "~/Downloads/04 DOCUMENTOS/WORD/Escritório de Advocacia e Consultoria Jurídica.docx",
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-005",
+      "area": "consumidor",
+      "materia": "Responsabilidade civil do fornecedor",
+      "titulo": "Responsabilidade objetiva do fornecedor de serviços (artigo 14 do CDC) e risco do empreendimento",
+      "enunciado": "O fornecedor responde, independentemente de culpa, pelos danos causados por defeito na prestação do serviço e por informação insuficiente; só se exime provando inexistência do defeito ou culpa exclusiva do consumidor ou de terceiro.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Contrarrazões",
+        "Recurso inominado / Apelação"
+      ],
+      "quando_usar": "Fundamento central de quase toda ação indenizatória de consumo (banco, seguradora, clínica, concessionária, instituição de ensino, plano de saúde).",
+      "argumentacao": "A responsabilidade da Ré é objetiva, nos termos do artigo 14 do Código de Defesa do Consumidor: o fornecedor de serviços responde, independentemente da existência de culpa, pelos danos causados por defeitos relativos à prestação dos serviços, bem como por informações insuficientes ou inadequadas sobre sua fruição e riscos.\n\nO serviço é defeituoso quando não fornece a segurança que o consumidor dele pode esperar (artigo 14, § 1º). No caso, [PREENCHER: a demora de X dias / a cobrança após o cancelamento / o erro no procedimento] é defeito na prestação do serviço (DOC[PREENCHER]).\n\n[PREENCHER: A alegada falta de peças / a falha de sistema / o ato do credenciado] não exclui a responsabilidade: é risco próprio da atividade de quem oferece o serviço no mercado. A Ré não demonstrou nenhuma das excludentes do artigo 14, § 3º, do CDC.",
+      "fundamentos_legais": [
+        "artigo 14, caput, § 1º e § 3º, do CDC",
+        "artigo 6º, inciso VI, do CDC",
+        "artigo 927, parágrafo único, do Código Civil",
+        "artigo 37, § 6º, da Constituição Federal (prestadora de serviço público)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "reconhecimento da responsabilidade objetiva da Ré",
+        "condenação à reparação integral dos danos materiais e morais"
+      ],
+      "provas_necessarias": [
+        "prova do defeito do serviço",
+        "prova do dano",
+        "nexo entre o serviço e o dano"
+      ],
+      "riscos_contra_argumentos": [
+        "Culpa exclusiva do consumidor ou de terceiro (artigo 14, § 3º, II)",
+        "Profissional liberal responde por culpa (artigo 14, § 4º) — ver tese própria",
+        "Inexistência do defeito"
+      ],
+      "palavras_chave": [
+        "responsabilidade objetiva",
+        "artigo 14",
+        "falha na prestação do serviço",
+        "defeito do serviço",
+        "risco do empreendimento",
+        "independentemente de culpa"
+      ],
+      "frequencia": 20,
+      "ultima_utilizacao": "2026-10-30",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Desktop/RAYANA ADVOCACIA/Modelos_Rayana_Advocacia/03_CIVEL_E_FAMILIA/CIV08_Acao_Indenizatoria_Danos_Morais_e_Materiais.docx",
+        "~/Desktop/escritório parceiro/Cliente J (Dr Cliente K)/AUDIÊNCIA/PETIÇÃO INICIAL.pdf",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/ARQUIVO/escritório parceiro/escritório parceiro/Cliente CZ/Cliente CZ X Banco do Cliente DA/Contra razões.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-006",
+      "area": "consumidor",
+      "materia": "Responsabilidade civil do fornecedor",
+      "titulo": "Responsabilidade solidária de todos os fornecedores da cadeia de consumo",
+      "enunciado": "Todos os que integram a cadeia de fornecimento (seguradora e corretora/plataforma, operadora e credenciado, banco e parceiro) respondem solidariamente pelos danos causados ao consumidor.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Quando mais de uma empresa participou da venda ou execução do serviço: seguradora + plataforma que vendeu e atendeu o sinistro; operadora + rede credenciada; banco + correspondente; fabricante + revendedora.",
+      "argumentacao": "As Rés respondem solidariamente. [PREENCHER: A primeira Ré] é a [seguradora/operadora] e, pelo próprio contrato, é dela a responsabilidade pela [PREENCHER: autorização e realização dos reparos] (DOC[PREENCHER]). [PREENCHER: A segunda Ré] comercializou o serviço, conduziu o atendimento e respondeu à reclamação administrativa pelo canal da primeira (DOC[PREENCHER]).\n\nAmbas integram a mesma cadeia de fornecimento, o que atrai a aplicação do artigo 7º, parágrafo único, do artigo 25, § 1º, e do artigo 34 do Código de Defesa do Consumidor: tendo mais de um autor a ofensa, todos respondem solidariamente, e o fornecedor responde pelos atos de seus prepostos ou representantes autônomos.",
+      "fundamentos_legais": [
+        "artigo 7º, parágrafo único, do CDC",
+        "artigo 25, § 1º, do CDC",
+        "artigo 34 do CDC",
+        "artigo 3º do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, REsp 827.833 [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "condenação solidária das Rés"
+      ],
+      "provas_necessarias": [
+        "contrato/apólice indicando o papel de cada empresa",
+        "mensagens e respostas trocadas entre as empresas e o consumidor"
+      ],
+      "riscos_contra_argumentos": [
+        "Ilegitimidade passiva da intermediária (\"mera plataforma\") — mostrar a participação concreta no atendimento"
+      ],
+      "palavras_chave": [
+        "responsabilidade solidária",
+        "cadeia de fornecimento",
+        "seguradora",
+        "corretora",
+        "plataforma",
+        "artigo 7º parágrafo único",
+        "artigo 25",
+        "artigo 34"
+      ],
+      "frequencia": 7,
+      "ultima_utilizacao": "2026-10-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Desktop/escritório parceiro/Cliente CW- Impugnacao /Peticao Inicial _compressed.pdf",
+        "~/Desktop/escritório parceiro/Cliente DE Ação de Indenização (Dr. Cliente K)/Petição Inicial.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-007",
+      "area": "consumidor",
+      "materia": "Bancos e fraudes",
+      "titulo": "Fraude bancária é fortuito interno: banco responde por contratação, conta ou cheque feitos por estelionatário",
+      "enunciado": "A instituição financeira responde objetivamente pelos danos de fraudes e delitos praticados por terceiros no âmbito de suas operações (abertura de conta, empréstimo, cheques, acesso indevido), por se tratar de fortuito interno.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Contrarrazões"
+      ],
+      "quando_usar": "Empréstimo ou cartão contratado por terceiro, conta aberta com documento falso, transações não reconhecidas, conta de fraudador mantida pelo banco e usada em golpe contra o cliente.",
+      "argumentacao": "Terceiro, passando-se pel[o(a)] Autor(a), [PREENCHER: contratou empréstimo / abriu conta / movimentou a conta] na Ré, sem que ela conferisse minimamente os documentos apresentados (DOC[PREENCHER]). [PREENCHER: divergências visíveis no documento, assinatura diferente, endereço incompatível].\n\nO serviço bancário é defeituoso quando não oferece a segurança que dele se espera (artigo 14, § 1º, do Código de Defesa do Consumidor). As instituições financeiras respondem objetivamente pelos danos gerados por fortuito interno relativo a fraudes e delitos praticados por terceiros no âmbito de operações bancárias (Súmula 479 do STJ). A fraude é risco da atividade da Ré, e não excludente de responsabilidade.\n\nA Ré deve, por isso, responder pela [PREENCHER: dívida inexistente, descontos, negativação] e reparar integralmente os danos materiais e morais.",
+      "fundamentos_legais": [
+        "artigo 14, § 1º e § 3º, do CDC",
+        "artigo 3º, § 2º, do CDC",
+        "artigo 186 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "Súmula 479 do STJ",
+        "Súmula 297 do STJ"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, REsp 1.199.782/PR (recurso repetitivo — fraudes bancárias) [CONFERIR PRECEDENTE]",
+        "STJ, REsp 475.130/RJ (abertura de conta com identidade falsa) [CONFERIR PRECEDENTE]",
+        "STJ, AREsp 1.061.237 [CONFERIR PRECEDENTE]",
+        "TJRS, Apelação Cível nº 70007886286 (dano in re ipsa — conta aberta com documento extraviado) [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "declaração de inexistência do débito",
+        "restituição dos valores",
+        "indenização por danos morais",
+        "exclusão definitiva dos cadastros de inadimplentes"
+      ],
+      "provas_necessarias": [
+        "boletim de ocorrência",
+        "contrato ou ficha de abertura juntada pelo banco (para confronto)",
+        "extratos",
+        "documentos pessoais d[o(a)] Autor(a) para comparação de assinatura/foto"
+      ],
+      "riscos_contra_argumentos": [
+        "Banco alega culpa exclusiva da vítima (guarda de documentos, senha, golpe por engenharia social) — distinguir caso a caso; golpe com dados do próprio banco reforça o fortuito interno"
+      ],
+      "palavras_chave": [
+        "fraude bancária",
+        "fortuito interno",
+        "Súmula 479",
+        "estelionatário",
+        "empréstimo não contratado",
+        "conta aberta por terceiro",
+        "golpe",
+        "banco"
+      ],
+      "frequencia": 11,
+      "ultima_utilizacao": "2024-09-17",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Cliente CW- Impugnacao /Peticao Inicial _compressed.pdf",
+        "~/Desktop/escritório parceiro/Cliente AV/Ação Declaratória de Inexistência de Negocio Juridico- Cliente AW.pdf",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/ARQUIVO/escritório parceiro/escritório parceiro/Cliente CZ/Cliente CZ X Banco do Cliente DA/Ação indenização protocolada.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/ARQUIVO/escritório parceiro/escritório parceiro/Cliente CZ/Cliente CZ X Banco do Cliente DA/Contra razões.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese consolidada; últimas peças são do acervo antigo (até 2024). Conferir a Súmula 479 e o repetitivo citado."
+    },
+    {
+      "id": "CONS-008",
+      "area": "consumidor",
+      "materia": "Bancos e fraudes",
+      "titulo": "Declaração de inexistência de relação jurídica e de débito (contrato não celebrado)",
+      "enunciado": "Sem manifestação de vontade do consumidor não há negócio jurídico; a dívida dele decorrente é inexigível, e cabe ao fornecedor provar a contratação e a autenticidade da assinatura impugnada.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Cobrança, desconto ou negativação por contrato que o cliente não reconhece (empréstimo, consignado, cartão, compra, linha telefônica, crediário).",
+      "argumentacao": "[O(a)] Autor(a) nunca contratou com a Ré. Não há entre as partes negócio jurídico válido, porque ausente o requisito essencial da manifestação de vontade. Sem contrato, não há dívida.\n\nAinda assim, a Ré [PREENCHER: lançou cobranças / descontou parcelas / negativou o nome] no valor de R$ [PREENCHER] (DOC[PREENCHER]). Cabe à Ré, que afirma a contratação, juntar o instrumento e demonstrar sua regularidade. Impugnada a assinatura, é dela o ônus de provar a autenticidade (STJ, Tema 1061).\n\nRequer-se, por isso, a declaração de inexistência da relação jurídica e do débito (artigo 19, inciso I, do Código de Processo Civil), com a cessação definitiva de qualquer cobrança.",
+      "fundamentos_legais": [
+        "artigo 19, inciso I, do Código de Processo Civil",
+        "artigos 104 e 166 do Código Civil",
+        "artigos 6º, VIII, e 14 do CDC",
+        "artigo 429, inciso II, do CPC"
+      ],
+      "sumulas_temas": [
+        "STJ, Tema 1061 (impugnada a assinatura em contrato bancário, cabe à instituição financeira provar a autenticidade)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "declaração de inexistência da relação jurídica e do débito",
+        "cessação das cobranças e descontos",
+        "exclusão do nome dos cadastros de inadimplentes",
+        "restituição em dobro do que foi pago/descontado"
+      ],
+      "provas_necessarias": [
+        "boletim de ocorrência",
+        "extratos com os descontos",
+        "comprovante de negativação",
+        "reclamação administrativa"
+      ],
+      "riscos_contra_argumentos": [
+        "Banco junta contrato com assinatura ou biometria/selfie — requerer perícia e exigir prova da autenticidade",
+        "Valor creditado na conta do autor — ver tese do depósito judicial"
+      ],
+      "palavras_chave": [
+        "inexistência de débito",
+        "inexistência de relação jurídica",
+        "contrato não reconhecido",
+        "declaratória",
+        "Tema 1061",
+        "assinatura",
+        "consignado",
+        "empréstimo"
+      ],
+      "frequencia": 9,
+      "ultima_utilizacao": "2022-03-24",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Cliente AV/Ação Declaratória de Inexistência de Negocio Juridico- Cliente AW.pdf",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Doutora Cliente CH/ESCRITÓRIO/ARQUIVO/Cliente CXAção indeniz/Pet. Inicial Cliente CY.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/ARQUIVO/escritório parceiro/escritório parceiro/Cliente DF/Cliente DG/AÇÃO PARA PROTOCOLAR.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Estagio Cliente DH e Cliente I (organizar)/Doutor Cliente BW/Cliente DI/Cliente DI Indenização/Ação declaratoria de Inexistencia de débito Cliente DI.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Usada no acervo antigo com base nos artigos 19 e 20 do CPC/1973 — citar o artigo 19, I, do CPC/2015 e o Tema 1061 do STJ."
+    },
+    {
+      "id": "CONS-009",
+      "area": "consumidor",
+      "materia": "Empréstimo consignado e descontos indevidos",
+      "titulo": "Crédito não solicitado depositado na conta: depósito judicial do valor e suspensão das cobranças",
+      "enunciado": "Quando o banco credita valor de empréstimo não contratado, o consumidor que não utilizou o dinheiro pode depositá-lo em juízo, afastando o argumento de proveito e justificando a suspensão imediata dos descontos.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência"
+      ],
+      "quando_usar": "Empréstimo (inclusive consignado) contratado por fraude ou sem solicitação, com valor creditado na conta e parcelas sendo descontadas.",
+      "argumentacao": "[O(a)] Autor(a) não solicitou o empréstimo e não utilizou o valor creditado em sua conta, de R$ [PREENCHER] (DOC[PREENCHER]). Para afastar qualquer alegação de proveito, deposita em juízo a integralidade do valor liberado.\n\nDevolvida a importância, não há fundamento para que a Ré continue a descontar parcelas de um contrato que [o(a)] Autor(a) não celebrou. Requer-se a suspensão imediata dos descontos até o julgamento, sob pena de multa.",
+      "fundamentos_legais": [
+        "artigo 300 do CPC",
+        "artigo 39, inciso III, do CDC (fornecimento sem solicitação)",
+        "artigo 42, parágrafo único, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "autorização para depósito judicial do valor creditado",
+        "suspensão dos descontos em tutela de urgência",
+        "declaração de inexistência do contrato",
+        "restituição em dobro das parcelas descontadas"
+      ],
+      "provas_necessarias": [
+        "extrato com o crédito e os descontos",
+        "comprovante do depósito judicial",
+        "boletim de ocorrência"
+      ],
+      "riscos_contra_argumentos": [
+        "Se o valor foi usado, o banco pedirá compensação — avaliar antes de ajuizar"
+      ],
+      "palavras_chave": [
+        "depósito judicial",
+        "empréstimo não solicitado",
+        "consignado",
+        "valor creditado",
+        "descontos indevidos",
+        "suspensão dos descontos"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2022-03-24",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Cliente AV/Ação Declaratória de Inexistência de Negocio Juridico- Cliente AW.pdf"
+      ],
+      "status": "revisar",
+      "observacao_status": "Só aparece no acervo antigo (escritório parceiro, 2022). Estratégia segue útil, mas conferir a orientação atual do TJMG sobre consignado não contratado e sobre a compensação do valor creditado."
+    },
+    {
+      "id": "CONS-010",
+      "area": "consumidor",
+      "materia": "Cobrança indevida e repetição do indébito",
+      "titulo": "Repetição do indébito em dobro (artigo 42, parágrafo único, do CDC) sem necessidade de má-fé",
+      "enunciado": "O consumidor cobrado em quantia indevida tem direito à devolução em dobro do que pagou em excesso, com correção e juros; basta que a cobrança contrarie a boa-fé objetiva, sem necessidade de provar má-fé, salvo engano justificável.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Pedido de tutela de urgência"
+      ],
+      "quando_usar": "Pagamentos ou descontos indevidos: tarifas, parcelas de contrato não celebrado, mensalidades após cancelamento, faturas infladas, entrada paga em parcelamento imposto sob ameaça de corte.",
+      "argumentacao": "Dispõe o artigo 42, parágrafo único, do Código de Defesa do Consumidor que o consumidor cobrado em quantia indevida tem direito à repetição do indébito, por valor igual ao dobro do que pagou em excesso, acrescido de correção monetária e juros legais, salvo hipótese de engano justificável.\n\n[O(a)] Autor(a) pagou R$ [PREENCHER] a título de [PREENCHER] (DOC[PREENCHER]), valor que não era devido. A devolução em dobro independe de má-fé: basta que a cobrança contrarie a boa-fé objetiva. E não há engano justificável quando [PREENCHER: a Ré já havia sido alertada / já foi condenada pelo mesmo fato / detinha todos os dados para evitar o erro].\n\nRequer-se a condenação da Ré à restituição em dobro, totalizando R$ [PREENCHER].",
+      "fundamentos_legais": [
+        "artigo 42, parágrafo único, do CDC",
+        "artigo 876 do Código Civil",
+        "artigo 884 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "STJ, Tema 929 (repetição em dobro)",
+        "STJ, Corte Especial, EAREsp 676.608/RS — devolução em dobro independe de má-fé; modulação para cobranças posteriores a 30/03/2021 nos contratos que não sejam de serviço público (conferir)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "restituição em dobro dos valores pagos indevidamente",
+        "correção monetária desde cada desembolso e juros desde a citação"
+      ],
+      "provas_necessarias": [
+        "comprovantes de pagamento ou extratos com descontos",
+        "prova de que a cobrança era indevida"
+      ],
+      "riscos_contra_argumentos": [
+        "Engano justificável",
+        "Cobranças anteriores a 30/03/2021: discussão sobre a modulação (pode exigir má-fé)",
+        "Sem pagamento efetivo não há repetição (só cobrança não basta)"
+      ],
+      "palavras_chave": [
+        "repetição do indébito",
+        "devolução em dobro",
+        "artigo 42",
+        "cobrança indevida",
+        "engano justificável",
+        "boa-fé objetiva"
+      ],
+      "frequencia": 6,
+      "ultima_utilizacao": "2026-07-07",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx",
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Dra Cliente AX/Doutora Cliente CV/Escritorio/CIVIL/Modelos açoes Cliente BW/Cliente AT/Embargos Cliente D/Embargos do Devedor Cliente D corrigido.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-011",
+      "area": "consumidor",
+      "materia": "Negativação indevida",
+      "titulo": "Dano moral in re ipsa por inscrição indevida em cadastro de inadimplentes",
+      "enunciado": "A inscrição ou manutenção indevida do nome do consumidor em cadastros de inadimplentes gera dano moral presumido, que dispensa prova do abalo.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Roteiro de audiência / Alegações finais",
+        "Recurso inominado / Apelação"
+      ],
+      "quando_usar": "Negativação por dívida inexistente, paga, prescrita, discutida em juízo ou decorrente de fraude.",
+      "argumentacao": "O nome d[o(a)] Autor(a) foi inscrito no [PREENCHER: Serasa/SPC/Quod] em [PREENCHER: data], por dívida de R$ [PREENCHER] que [PREENCHER: não existe / já estava paga] (DOC[PREENCHER]).\n\nA inscrição indevida em cadastro de inadimplentes gera dano moral in re ipsa: o abalo ao crédito e à reputação decorre do próprio fato, sem necessidade de prova do sofrimento. No caso, o prejuízo é também concreto: [PREENCHER: o financiamento foi recusado / a compra a prazo foi negada] (DOC[PREENCHER]).\n\nRequer-se indenização de R$ [PREENCHER], valor proporcional à gravidade do fato, à reiteração da conduta e à capacidade econômica da Ré.",
+      "fundamentos_legais": [
+        "artigo 5º, incisos V e X, da Constituição Federal",
+        "artigos 6º, VI, 14 e 43 do CDC",
+        "artigos 186 e 927 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "Súmula 42 do TJMG (citada na peça como dano moral in re ipsa por negativação — CONFERIR redação)",
+        "Súmula 362 do STJ (correção do dano moral desde o arbitramento)"
+      ],
+      "jurisprudencia_citada": [
+        "TJRS, Apelação Cível nº 70007886286 [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "exclusão definitiva da anotação",
+        "indenização por danos morais",
+        "declaração de inexigibilidade do débito"
+      ],
+      "provas_necessarias": [
+        "extrato oficial do Serasa/SPC com data de disponibilização",
+        "prova da inexistência ou quitação da dívida",
+        "prova de recusa de crédito (quando houver)"
+      ],
+      "riscos_contra_argumentos": [
+        "Súmula 385 do STJ: com anotação legítima preexistente não cabe dano moral, ressalvado o cancelamento — conferir o histórico ANTES de ajuizar; não mencionar na inicial",
+        "Valor arbitrado abaixo do pedido nos Juizados"
+      ],
+      "palavras_chave": [
+        "negativação indevida",
+        "dano moral in re ipsa",
+        "Serasa",
+        "SPC",
+        "cadastro de inadimplentes",
+        "restrição de crédito",
+        "nome sujo"
+      ],
+      "frequencia": 12,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO - Cliente DJ x Caixa/DOC00_Peticao_Inicial_Cliente DJ_x_CAIXA_FINAL.pdf",
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx",
+        "~/Downloads/04 DOCUMENTOS/WORD/Escritório de Advocacia e Consultoria Jurídica.docx",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Doutora Cliente CH/ESCRITÓRIO/ARQUIVO/Cliente CXAção indeniz/Pet. Inicial Cliente CY.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-012",
+      "area": "consumidor",
+      "materia": "Negativação indevida",
+      "titulo": "Manutenção ou reinclusão da negativação após o pagamento (Súmula 548 do STJ)",
+      "enunciado": "Paga a dívida, o credor deve excluir o registro em cinco dias úteis; manter a anotação, ou lançar novo registro pela mesma dívida já quitada, é ilícito e gera dano moral.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência",
+        "Roteiro de audiência / Alegações finais"
+      ],
+      "quando_usar": "Acordo pago (Serasa Limpa Nome, Desenrola, renegociação) e restrição mantida ou relançada pelo mesmo contrato; protesto ou ameaça de protesto após quitação.",
+      "argumentacao": "Em [PREENCHER: data], [o(a)] Autor(a) quitou o débito, à vista, no valor de R$ [PREENCHER], e a plataforma registrou \"acordo quitado\" (DOC[PREENCHER]). A restrição foi baixada em [PREENCHER] (DOC[PREENCHER]).\n\nMesmo assim, a Ré lançou novo registro pelo mesmo contrato, com disponibilização em [PREENCHER] (DOC[PREENCHER]). Incumbe ao credor excluir o registro no prazo de cinco dias úteis após o pagamento (Súmula 548 do STJ). Se nem a manutenção é tolerada, a reinclusão de dívida paga é ainda mais grave.\n\nO dano já está acontecendo: [PREENCHER: recusa do financiamento habitacional / negativa de crédito] (DOC[PREENCHER]).",
+      "fundamentos_legais": [
+        "artigos 14, 42 e 43 do CDC",
+        "artigo 300 do CPC"
+      ],
+      "sumulas_temas": [
+        "Súmula 548 do STJ"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "tutela de urgência para exclusão imediata da anotação, sob multa",
+        "declaração de quitação/inexigibilidade",
+        "indenização por danos morais"
+      ],
+      "provas_necessarias": [
+        "comprovante de pagamento e tela de \"acordo quitado\"",
+        "histórico do Serasa com as datas de baixa e reinclusão",
+        "prova do prejuízo concreto (mensagem de recusa de crédito)"
+      ],
+      "riscos_contra_argumentos": [
+        "Credor alega que o pagamento foi a terceiro/plataforma — mostrar que a oferta estava vinculada à restrição da Ré"
+      ],
+      "palavras_chave": [
+        "negativação após pagamento",
+        "Súmula 548",
+        "dívida paga",
+        "acordo quitado",
+        "reinclusão",
+        "cinco dias úteis",
+        "Desenrola",
+        "Serasa Limpa Nome"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO - Cliente DJ x Caixa/DOC00_Peticao_Inicial_Cliente DJ_x_CAIXA_FINAL.pdf",
+        "~/Downloads/04 DOCUMENTOS/WORD/Escritório de Advocacia e Consultoria Jurídica.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-013",
+      "area": "consumidor",
+      "materia": "Negativação indevida",
+      "titulo": "Ausência de comunicação prévia da inscrição (artigo 43, § 2º, do CDC)",
+      "enunciado": "A abertura de cadastro em nome do consumidor deve ser comunicada por escrito antes da inscrição; a falta de notificação torna a anotação irregular.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial"
+      ],
+      "quando_usar": "Quando o consumidor descobre a restrição só ao tentar crédito, sem nunca ter recebido aviso.",
+      "argumentacao": "A anotação foi feita sem qualquer comunicação prévia a[o(à)] Autor(a), que só soube da restrição ao [PREENCHER: tentar abrir conta / financiar] (DOC[PREENCHER]). O artigo 43, § 2º, do Código de Defesa do Consumidor exige que a abertura de cadastro seja comunicada por escrito ao consumidor.\n\nA falta de notificação retirou d[o(a)] Autor(a) a chance de demonstrar a inexistência da dívida antes de ter o nome exposto, o que reforça a ilicitude e o dever de indenizar.",
+      "fundamentos_legais": [
+        "artigo 43, § 2º, do CDC",
+        "artigo 42, caput, do CDC"
+      ],
+      "sumulas_temas": [
+        "Súmula 359 do STJ (cabe ao órgão mantenedor do cadastro notificar o devedor antes da inscrição)",
+        "Súmula 404 do STJ (dispensável o AR na carta de comunicação)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "cancelamento da anotação",
+        "indenização por danos morais"
+      ],
+      "provas_necessarias": [
+        "certidão/extrato do órgão de proteção ao crédito",
+        "declaração de que não recebeu notificação"
+      ],
+      "riscos_contra_argumentos": [
+        "Pela Súmula 359 do STJ, a notificação é dever do arquivista (Serasa/SPC), não do credor — incluir o órgão no polo passivo se a tese for essa",
+        "Súmula 404: basta a prova do envio da carta ao endereço"
+      ],
+      "palavras_chave": [
+        "notificação prévia",
+        "artigo 43 § 2º",
+        "comunicação da inscrição",
+        "Súmula 359",
+        "arquivista"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2010-10-13",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Doutora Cliente CH/ESCRITÓRIO/ARQUIVO/Cliente CXAção indeniz/Pet. Inicial Cliente CY.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/ARQUIVO/escritório parceiro/escritório parceiro/Cliente DF/Cliente DG/AÇÃO PARA PROTOCOLAR.doc"
+      ],
+      "status": "revisar",
+      "observacao_status": "Tese só do acervo antigo (2010), dirigida contra o credor. Pela Súmula 359 do STJ a notificação é dever do mantenedor do cadastro; revisar polo passivo e fundamento antes de usar."
+    },
+    {
+      "id": "CONS-014",
+      "area": "consumidor",
+      "materia": "Tutela de urgência",
+      "titulo": "Tutela de urgência para suspender cobranças e excluir/impedir a negativação",
+      "enunciado": "Presentes a probabilidade do direito e o perigo de dano, o juiz deve determinar a suspensão das cobranças discutidas e a exclusão ou abstenção de negativação, medida plenamente reversível, sob pena de multa diária.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Dívida discutida em juízo com negativação ativa ou iminente, cobrança após cancelamento, ameaça de corte ou protesto.",
+      "argumentacao": "Estão presentes os requisitos do artigo 300 do Código de Processo Civil.\n\nA probabilidade do direito está nos documentos: [PREENCHER: comprovante de quitação, pedido de cancelamento, reclamação no Procon sem resposta, decisão anterior favorável] (DOC[PREENCHER]).\n\nO perigo de dano é atual: desde [PREENCHER: data] o nome d[o(a)] Autor(a) consta como negativado (DOC[PREENCHER]), o que impede [PREENCHER: o financiamento / o emprego / compras a prazo], e as cobranças crescem a cada mês.\n\nA medida é reversível (artigo 300, § 3º, do CPC): se ao final a cobrança for considerada legítima, a Ré poderá retomá-la com os encargos. A ponderação favorece a consumidora. Requer-se a fixação de multa diária para o caso de descumprimento (artigos 297 e 537 do CPC).",
+      "fundamentos_legais": [
+        "artigo 300, caput e § 3º, do CPC",
+        "artigos 297, 497 e 537 do CPC",
+        "artigo 84, § 3º, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "suspensão da exigibilidade das cobranças discutidas",
+        "exclusão da anotação em até 5 dias, com comprovação nos autos",
+        "abstenção de nova negativação/protesto",
+        "multa diária por descumprimento"
+      ],
+      "provas_necessarias": [
+        "extrato do cadastro de inadimplentes",
+        "comprovantes de pagamento ou de pedido de cancelamento",
+        "prova do prejuízo iminente"
+      ],
+      "riscos_contra_argumentos": [
+        "Indeferimento por \"controvérsia fática\" — atacar com a prova pré-constituída e a reversibilidade",
+        "Juiz pode exigir caução ou depósito do valor incontroverso"
+      ],
+      "palavras_chave": [
+        "tutela de urgência",
+        "liminar",
+        "artigo 300",
+        "exclusão da negativação",
+        "suspensão das cobranças",
+        "astreintes",
+        "reversibilidade"
+      ],
+      "frequencia": 12,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO - Cliente DJ x Caixa/DOC00_Peticao_Inicial_Cliente DJ_x_CAIXA_FINAL.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Impugnacao a contestacao-3.pdf",
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx",
+        "~/Desktop/escritório parceiro/Cliente J (Dr Cliente K)/AUDIÊNCIA/PETIÇÃO INICIAL.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-015",
+      "area": "consumidor",
+      "materia": "Tutela de urgência",
+      "titulo": "Antecipação de tutela com fundamento no artigo 273 do CPC/1973",
+      "enunciado": "Pedido de antecipação de tutela fundado em \"prova inequívoca\" e \"verossimilhança\" do antigo artigo 273 do CPC/1973.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial"
+      ],
+      "quando_usar": "Não usar. Substituída pela tutela de urgência do artigo 300 do CPC/2015 (tese CONS-014).",
+      "argumentacao": "Tese superada. Desde a vigência do Código de Processo Civil de 2015, o pedido deve ser formulado como tutela provisória de urgência, com demonstração da probabilidade do direito e do perigo de dano ou risco ao resultado útil do processo (artigo 300 do CPC), e não com base na \"prova inequívoca\" e na \"verossimilhança\" do artigo 273 do CPC/1973.",
+      "fundamentos_legais": [
+        "artigo 273 do CPC/1973 (revogado)",
+        "artigo 300 do CPC/2015 (vigente)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, REsp 161.151 (citado no acervo antigo) [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [],
+      "provas_necessarias": [],
+      "riscos_contra_argumentos": [
+        "Citar o CPC/1973 enfraquece a peça"
+      ],
+      "palavras_chave": [
+        "antecipação de tutela",
+        "artigo 273",
+        "CPC/1973"
+      ],
+      "frequencia": 16,
+      "ultima_utilizacao": "2023-04-19",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Cliente DK - LOCAÇÃO/Manifestação a Contestação e Impugnação a Reconvenção.pdf",
+        "~/Desktop/escritório parceiro/Cliente J (Dr Cliente K)/Manifestação a contestação- Cliente J e Cliente L.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Estagio Cliente DH e Cliente I (organizar)/Doutor Cliente BW/Cliente DI/Cliente DI Indenização/Ação declaratoria de Inexistencia de débito Cliente DI.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Dra Cliente AX/Doutora Cliente CV/Escritorio/CIVIL/CLIENTES/Cliente DL/Inicial - Cliente DL o.doc"
+      ],
+      "status": "superada",
+      "observacao_status": "Fundamento do CPC/1973, revogado em 2016. Encontrado em 16 peças do acervo antigo (escritório parceiro). Usar a tutela de urgência do artigo 300 do CPC (CONS-014)."
+    },
+    {
+      "id": "CONS-016",
+      "area": "consumidor",
+      "materia": "Competência e procedimento",
+      "titulo": "Competência do foro do domicílio do consumidor e nulidade da cláusula de eleição de foro",
+      "enunciado": "A ação de consumo pode ser proposta no domicílio do consumidor; a cláusula que elege foro distante é abusiva e não o vincula, sobretudo após a Lei nº 14.879/2024.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Sempre que o contrato eleger foro de outra cidade/Estado ou a Ré arguir incompetência territorial.",
+      "argumentacao": "A relação é de consumo e [o(a)] Autor(a) reside em [PREENCHER: Extrema/MG]. O Código de Defesa do Consumidor assegura que a ação pode ser proposta no domicílio do autor (artigo 101, inciso I), e a Lei nº 9.099/1995 fixa a competência do Juizado do domicílio do autor nas ações de reparação de dano de qualquer natureza (artigo 4º, inciso III).\n\nA cláusula [PREENCHER: nº] do contrato, que elege o foro de [PREENCHER], não vincula a consumidora. O artigo 63, § 1º, do Código de Processo Civil, com a redação da Lei nº 14.879/2024, só admite a eleição de foro em contrato de consumo quando favorável ao consumidor. Obrigar [o(a)] Autor(a), que ganha R$ [PREENCHER] por mês, a litigar em outro Estado inviabilizaria o acesso à Justiça, o que torna a cláusula abusiva (artigo 51, inciso IV, do CDC).",
+      "fundamentos_legais": [
+        "artigo 101, inciso I, do CDC",
+        "artigo 4º, inciso III, da Lei nº 9.099/1995",
+        "artigo 63, § 1º, do CPC (redação da Lei nº 14.879/2024)",
+        "artigo 51, inciso IV, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "reconhecimento da competência do foro do domicílio d[o(a)] Autor(a)",
+        "declaração de nulidade da cláusula de eleição de foro"
+      ],
+      "provas_necessarias": [
+        "comprovante de residência",
+        "contrato com a cláusula de foro"
+      ],
+      "riscos_contra_argumentos": [
+        "Conferir a redação vigente do artigo 63, § 1º, do CPC"
+      ],
+      "palavras_chave": [
+        "competência",
+        "domicílio do consumidor",
+        "foro de eleição",
+        "cláusula abusiva",
+        "artigo 101",
+        "Lei 14.879/2024"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx",
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-017",
+      "area": "consumidor",
+      "materia": "Competência e procedimento",
+      "titulo": "Competência do Juizado Especial Cível: valor até 40 salários mínimos e causa de menor complexidade",
+      "enunciado": "A ação de consumo provada por documentos, sem necessidade de perícia e com valor até 40 salários mínimos, é de competência do Juizado Especial Cível.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial"
+      ],
+      "quando_usar": "Inicial no JEC de Extrema/MG; antecipar a arguição de complexidade da causa.",
+      "argumentacao": "O valor da causa, de R$ [PREENCHER], está dentro do limite de quarenta salários mínimos do artigo 3º, inciso I, da Lei nº 9.099/1995, que hoje corresponde a R$ [PREENCHER: 40 × salário mínimo vigente].\n\nA causa é de menor complexidade. Os fatos estão provados por documentos: [PREENCHER: contrato, comprovantes, mensagens, reclamação administrativa]. Não há necessidade de prova pericial, porque a controvérsia diz respeito a [PREENCHER: tempo e forma da prestação do serviço], e não a questão técnica complexa.\n\nA ação é proposta no domicílio d[o(a)] Autor(a), como autorizam o artigo 4º, inciso III, da Lei nº 9.099/1995 e o artigo 101, inciso I, do CDC.",
+      "fundamentos_legais": [
+        "artigo 3º, inciso I, da Lei nº 9.099/1995",
+        "artigo 4º, inciso III, da Lei nº 9.099/1995",
+        "artigo 101, inciso I, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "processamento pelo rito da Lei nº 9.099/1995"
+      ],
+      "provas_necessarias": [
+        "valor da causa demonstrado em tabela",
+        "prova documental suficiente"
+      ],
+      "riscos_contra_argumentos": [
+        "Ré alega necessidade de perícia (erro médico, vício técnico) para extinguir o feito — avaliar Vara Cível nesses casos",
+        "Conferir o salário mínimo vigente na data do ajuizamento"
+      ],
+      "palavras_chave": [
+        "Juizado Especial Cível",
+        "JEC",
+        "competência",
+        "40 salários mínimos",
+        "menor complexidade",
+        "Lei 9.099"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-018",
+      "area": "consumidor",
+      "materia": "Competência e procedimento",
+      "titulo": "Ação de consumo contra a Caixa Econômica Federal no Juizado Especial Federal, com tutela de urgência",
+      "enunciado": "Contra a Caixa (empresa pública federal), a ação de consumo de até 60 salários mínimos corre no JEF, que pode deferir medidas para evitar dano de difícil reparação.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência"
+      ],
+      "quando_usar": "Negativação, cobrança ou falha de serviço bancário da Caixa (inclusive financiamento habitacional, cobrança de débitos cedidos de terceiros).",
+      "argumentacao": "Sendo ré a Caixa Econômica Federal, a competência é da Justiça Federal, e o valor da causa, inferior a sessenta salários mínimos, atrai o Juizado Especial Federal (artigo 3º da Lei nº 10.259/2001).\n\nO Juizado pode deferir medidas para evitar dano de difícil reparação (artigo 4º da Lei nº 10.259/2001), presentes a probabilidade do direito e o perigo de dano (artigo 300 do CPC). A probabilidade está em [PREENCHER: comprovante de quitação, declaração do credor originário, processo no Procon sem prova da Caixa] (DOC[PREENCHER]); o perigo, em [PREENCHER: recusa do financiamento pela própria Caixa em razão da restrição] (DOC[PREENCHER]).",
+      "fundamentos_legais": [
+        "artigo 109, inciso I, da Constituição Federal",
+        "artigos 3º e 4º da Lei nº 10.259/2001",
+        "artigo 300 do CPC",
+        "artigos 14 e 43 do CDC"
+      ],
+      "sumulas_temas": [
+        "Súmula 297 do STJ"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "tutela de urgência para exclusão da restrição",
+        "declaração de inexigibilidade",
+        "indenização por danos morais"
+      ],
+      "provas_necessarias": [
+        "comprovantes de pagamento",
+        "histórico do Serasa",
+        "processo administrativo no Procon",
+        "prova do prejuízo"
+      ],
+      "riscos_contra_argumentos": [
+        "Caixa alega que a negativação foi feita por empresa cessionária/terceirizada — incluir ou demonstrar a cadeia"
+      ],
+      "palavras_chave": [
+        "Caixa Econômica Federal",
+        "JEF",
+        "Juizado Especial Federal",
+        "Lei 10.259",
+        "tutela de urgência",
+        "financiamento habitacional",
+        "negativação"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO - Cliente DJ x Caixa/DOC00_Peticao_Inicial_Cliente DJ_x_CAIXA_FINAL.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-019",
+      "area": "consumidor",
+      "materia": "Prova",
+      "titulo": "Exibição de documentos em poder do fornecedor, com presunção de veracidade",
+      "enunciado": "O fornecedor deve exibir os documentos comuns às partes (contrato, processo interno, ordens de serviço, gravações, extratos); não exibidos, presumem-se verdadeiros os fatos que se pretendia provar.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Manifestação em reclamação no Procon"
+      ],
+      "quando_usar": "Sempre que a prova essencial estiver com a Ré: regulação de sinistro, histórico de atendimento, gravações de contratação, extrato de comissões, coparticipações, guia médico da época.",
+      "argumentacao": "Com fundamento nos artigos 396 e seguintes do Código de Processo Civil, [o(a)] Autor(a) requer que a Ré seja intimada a apresentar, [PREENCHER: até a audiência de instrução (artigo 33 da Lei nº 9.099/1995)]: (i) [PREENCHER]; (ii) [PREENCHER]; (iii) o histórico completo do atendimento, com gravações e prazos informados.\n\nA existência desses documentos é certa, pois decorre da própria [PREENCHER: abertura do sinistro / contratação / resposta da Ré]. São documentos comuns às partes, porque dizem respeito ao contrato d[o(a)] próprio(a) Autor(a) (artigo 399, inciso III, do CPC). Não exibidos, devem ser admitidos como verdadeiros os fatos que por meio deles se pretende provar (artigo 400 do CPC).",
+      "fundamentos_legais": [
+        "artigos 396, 399, inciso III, e 400 do CPC",
+        "artigo 33 da Lei nº 9.099/1995",
+        "artigo 6º, incisos III e VIII, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "intimação da Ré para exibir documentos especificados",
+        "presunção de veracidade em caso de recusa (artigo 400 do CPC)"
+      ],
+      "provas_necessarias": [
+        "indicação precisa de cada documento e do fato que ele prova"
+      ],
+      "riscos_contra_argumentos": [
+        "Pedido genérico é indeferido — especificar documento e finalidade",
+        "Acervo antigo citava os artigos 355 e 356 do CPC/1973 — usar os artigos 396 a 400 do CPC/2015"
+      ],
+      "palavras_chave": [
+        "exibição de documentos",
+        "artigo 396",
+        "artigo 400",
+        "presunção de veracidade",
+        "documento comum",
+        "gravações",
+        "histórico de atendimento"
+      ],
+      "frequencia": 6,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Downloads/Manifestacao_Procon_Cliente DM_3.docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/IMPUGNACAO A CONTESTACAO Cliente DB.pdf",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Doutora Cliente CH/ESCRITÓRIO/ARQUIVO/Cliente CXAção indeniz/Pet. Inicial Cliente CY.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-020",
+      "area": "consumidor",
+      "materia": "Dano moral",
+      "titulo": "Desvio produtivo do consumidor (perda do tempo útil)",
+      "enunciado": "O tempo vital que o consumidor desperdiça para resolver problema criado pelo fornecedor é dano indenizável, de forma autônoma ou como fator de majoração do dano moral.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Quando o consumidor fez sucessivos contatos, protocolos, Procon/Consumidor.gov.br, deslocamentos e esperas sem solução.",
+      "argumentacao": "O tempo é um bem valioso e limitado. Quando o fornecedor deixa de resolver um problema que é seu e obriga o consumidor a gastar tempo e energia para tentar resolvê-lo, desviando-o do trabalho e da vida, há dano a ser reparado. O Superior Tribunal de Justiça reconhece a teoria do desvio produtivo do consumidor, aplicável justamente às relações marcadas pela vulnerabilidade.\n\nNo caso, o desvio é concreto: [PREENCHER: nº de contatos, protocolos, dias de espera, reclamação no Procon/Consumidor.gov.br, deslocamentos] (DOC[PREENCHER]). [Se for o caso: Para quem vive do próprio trabalho, cada hora gasta nessas tarefas é uma hora sem renda.]\n\nRequer-se indenização específica pelo desvio produtivo, no valor de R$ [PREENCHER]. Subsidiariamente, caso Vossa Excelência entenda que esse dano não deve ser indenizado de forma autônoma, requer-se que seja considerado na fixação dos danos morais.",
+      "fundamentos_legais": [
+        "artigo 4º, inciso V, do CDC (dever de solucionar o conflito)",
+        "artigo 6º, inciso VI, do CDC",
+        "artigo 14 do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, REsp 1.737.412/SE, Rel. Min. Nancy Andrighi, 3ª Turma, j. 05/02/2019 [CONFERIR PRECEDENTE]",
+        "STJ, REsp 2.017.194/SP, Rel. Min. Nancy Andrighi, 3ª Turma, j. 25/10/2022 [CONFERIR PRECEDENTE]",
+        "STJ, REsp 1.634.851/RJ [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "indenização autônoma pelo desvio produtivo",
+        "subsidiariamente, consideração do desvio na fixação do dano moral"
+      ],
+      "provas_necessarias": [
+        "protocolos",
+        "prints de conversas",
+        "reclamação no Procon/Consumidor.gov.br",
+        "comprovantes de deslocamento"
+      ],
+      "riscos_contra_argumentos": [
+        "Mero aborrecimento — documentar a sequência de tentativas com datas",
+        "Muitos juízos não indenizam o desvio de forma autônoma — manter o pedido subsidiário"
+      ],
+      "palavras_chave": [
+        "desvio produtivo",
+        "perda do tempo útil",
+        "tempo do consumidor",
+        "mau atendimento",
+        "Procon",
+        "Consumidor.gov.br",
+        "dano moral"
+      ],
+      "frequencia": 8,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx",
+        "~/Desktop/RAYANA ADVOCACIA/Modelos_Rayana_Advocacia/03_CIVEL_E_FAMILIA/CIV08_Acao_Indenizatoria_Danos_Morais_e_Materiais.docx",
+        "~/Desktop/escritório parceiro/Cliente AV/Ação Declaratória de Inexistência de Negocio Juridico- Cliente AW.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-021",
+      "area": "consumidor",
+      "materia": "Dano moral",
+      "titulo": "Dano moral além do mero aborrecimento e critérios de fixação do valor",
+      "enunciado": "O dano moral de consumo se configura quando o fato ultrapassa o mero aborrecimento; o valor deve considerar a gravidade, a extensão do dano, a reiteração da conduta e a capacidade econômica do fornecedor, com função compensatória e pedagógica.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Roteiro de audiência / Alegações finais",
+        "Recurso inominado / Apelação"
+      ],
+      "quando_usar": "Em toda ação indenizatória de consumo; na réplica, quando a Ré chama o valor de \"exorbitante\".",
+      "argumentacao": "A situação ultrapassou o mero aborrecimento: [PREENCHER: explicar o impacto concreto na vida d[o(a)] Autor(a), com datas e documentos]. O artigo 6º, inciso VI, do Código de Defesa do Consumidor assegura a efetiva reparação dos danos morais, e o artigo 5º, incisos V e X, da Constituição Federal garante a indenização pela violação da honra e da dignidade.\n\nO valor deve ser proporcional à gravidade do fato, à extensão do dano (artigo 944 do Código Civil) e à capacidade econômica da Ré, e deve ter efeito pedagógico: valores ínfimos tornam mais barato repetir a conduta do que corrigi-la. [Se for o caso: A Ré reincidiu mesmo depois de citada / de condenação anterior pelo mesmo fato.]\n\nRequer-se indenização de R$ [PREENCHER], com correção monetária desde o arbitramento (Súmula 362 do STJ) e juros de mora [PREENCHER: desde a citação, na responsabilidade contratual / desde o evento danoso, na extracontratual].",
+      "fundamentos_legais": [
+        "artigo 5º, incisos V e X, da Constituição Federal",
+        "artigo 6º, inciso VI, do CDC",
+        "artigos 186, 927 e 944 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "Súmula 362 do STJ",
+        "Súmula 37 do STJ (cumulação de dano material e moral do mesmo fato)"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, REsp 1.604.052 [CONFERIR PRECEDENTE]",
+        "STJ, REsp 579.195 (acervo antigo) [CONFERIR PRECEDENTE]",
+        "STJ, REsp 23.575 e REsp 86.271 (acervo antigo) [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "indenização por danos morais em valor certo",
+        "correção desde o arbitramento e juros de mora"
+      ],
+      "provas_necessarias": [
+        "prova do impacto concreto (recusa de crédito, tratamento, perda de renda, exposição)"
+      ],
+      "riscos_contra_argumentos": [
+        "Tese do \"punitive damages\" puro não é acolhida pelo STJ — falar em caráter pedagógico/desestímulo, sem pedir parcela punitiva autônoma",
+        "Pedido muito alto (ex.: R$ 300.000,00) pode gerar impugnação ao valor da causa e custas — calibrar pelo padrão do TJMG"
+      ],
+      "palavras_chave": [
+        "dano moral",
+        "quantum indenizatório",
+        "mero aborrecimento",
+        "caráter pedagógico",
+        "capacidade econômica",
+        "valor da indenização",
+        "Súmula 362"
+      ],
+      "frequencia": 24,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/Modelos_Rayana_Advocacia/03_CIVEL_E_FAMILIA/CIV08_Acao_Indenizatoria_Danos_Morais_e_Materiais.docx",
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/IMPUGNACAO A CONTESTACAO Cliente DB.pdf",
+        "~/Desktop/escritório parceiro/Cliente AV/Ação Declaratória de Inexistência de Negocio Juridico- Cliente AW.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-022",
+      "area": "consumidor",
+      "materia": "Dano material",
+      "titulo": "Danos materiais: danos emergentes e lucros cessantes decorrentes da falha do serviço",
+      "enunciado": "O fornecedor inadimplente responde pelo que o consumidor efetivamente perdeu (despesas, aluguéis, tratamentos) e pelo que razoavelmente deixou de ganhar, com correção desde cada desembolso.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Despesas causadas pela falha: aluguel de carro substituto, tratamentos corretivos, exames, medicamentos; renda perdida por dias parados ou incapacidade.",
+      "argumentacao": "Não cumprida a obrigação, o devedor responde por perdas e danos, que abrangem o que o credor efetivamente perdeu e o que razoavelmente deixou de lucrar (artigos 389, 395 e 402 do Código Civil). O artigo 6º, inciso VI, do Código de Defesa do Consumidor assegura a efetiva reparação dos danos patrimoniais.\n\na) Danos emergentes: R$ [PREENCHER], referentes a [PREENCHER: aluguéis, tratamento, exames], comprovados pelos DOC[PREENCHER]. São danos diretos e imediatos da falha (artigo 403 do Código Civil).\n\nb) Lucros cessantes: R$ [PREENCHER]. Nos [PREENCHER] dias em que ficou impedid[o(a)] de trabalhar, [o(a)] Autor(a) deixou de receber a renda média de R$ [PREENCHER] por dia, demonstrada por [PREENCHER: notas fiscais, extratos de plataforma, CTPS] (DOC[PREENCHER]). [Se for o caso: [O(a)] Autor(a) agiu de boa-fé e reduziu o próprio prejuízo, alugando outro veículo em vez de parar de trabalhar.]\n\nOs valores devem ser corrigidos desde cada desembolso (Súmula 43 do STJ), com juros de mora desde a citação (artigo 405 do Código Civil).",
+      "fundamentos_legais": [
+        "artigos 389, 395, 402, 403, 405 e 406 do Código Civil",
+        "artigo 6º, inciso VI, do CDC",
+        "artigo 950 do Código Civil (ofensa que reduz a capacidade de trabalho)"
+      ],
+      "sumulas_temas": [
+        "Súmula 43 do STJ"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, REsp 1.341.530 [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "condenação ao pagamento dos danos emergentes discriminados",
+        "condenação aos lucros cessantes",
+        "subsidiariamente, dedução apenas dos dias cobertos (ex.: carro reserva)",
+        "apuração em liquidação do que não for possível quantificar"
+      ],
+      "provas_necessarias": [
+        "notas fiscais, recibos e comprovantes de pagamento",
+        "prova da renda (notas, CTPS, extratos de aplicativo)",
+        "tabela com o cálculo"
+      ],
+      "riscos_contra_argumentos": [
+        "Lucro cessante hipotético não é indenizado — provar a renda média concreta",
+        "Dever de mitigar o próprio prejuízo (duty to mitigate)"
+      ],
+      "palavras_chave": [
+        "danos materiais",
+        "danos emergentes",
+        "lucros cessantes",
+        "perdas e danos",
+        "aluguel de veículo",
+        "despesas médicas",
+        "Súmula 43"
+      ],
+      "frequencia": 14,
+      "ultima_utilizacao": "2026-10-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial- Cliente DN_compressed.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial _compressed-1.pdf",
+        "~/Desktop/escritório parceiro/Cliente CW- Impugnacao /Peticao Inicial _compressed.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-023",
+      "area": "consumidor",
+      "materia": "Dano estético",
+      "titulo": "Dano estético cumulável com o dano moral (Súmula 387 do STJ)",
+      "enunciado": "A lesão estética permanente (perda de dente, deformidade, cicatriz) é indenizável de forma autônoma e cumulável com o dano moral.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Erro odontológico, médico, estético ou acidente de consumo com alteração morfológica visível.",
+      "argumentacao": "[PREENCHER: A perda do dente / a cicatriz / a deformidade], conforme as fotografias e o laudo (DOC[PREENCHER]), configura dano estético evidente e permanente, que afeta a autoestima e a vida profissional d[o(a)] Autor(a).\n\nO dano estético é distinto do dano moral: aquele atinge a integridade física e a aparência; este, a esfera psíquica. Por isso é lícita a cumulação das duas indenizações (Súmula 387 do STJ). [Se for o caso: Para quem usa a imagem como instrumento de trabalho, o dano é ainda mais grave.]\n\nRequer-se indenização específica pelos danos estéticos, no valor de R$ [PREENCHER].",
+      "fundamentos_legais": [
+        "artigos 186, 927 e 949 do Código Civil",
+        "artigo 14 do CDC"
+      ],
+      "sumulas_temas": [
+        "Súmula 387 do STJ"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "indenização por dano estético autônoma e cumulada com o dano moral"
+      ],
+      "provas_necessarias": [
+        "fotografias antes/depois",
+        "laudo do profissional que fez o tratamento corretivo",
+        "orçamento do reparo"
+      ],
+      "riscos_contra_argumentos": [
+        "Lesão reversível ou temporária pode não configurar dano estético",
+        "Valores muito altos são reduzidos"
+      ],
+      "palavras_chave": [
+        "dano estético",
+        "Súmula 387",
+        "cumulação",
+        "deformidade",
+        "erro odontológico",
+        "cicatriz",
+        "sorriso"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2025-09-22",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial- Cliente DN_compressed.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-024",
+      "area": "consumidor",
+      "materia": "Dano material",
+      "titulo": "Perda de uma chance",
+      "enunciado": "Quando a falha do fornecedor frustra oportunidade séria e real de ganho ou de evitar prejuízo, indeniza-se a chance perdida, proporcional à probabilidade de êxito.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial"
+      ],
+      "quando_usar": "Contratos de trabalho ou parcerias perdidos, oportunidades concretas frustradas pela falha do serviço.",
+      "argumentacao": "[O(a)] Autor(a) tinha chance real, séria e concreta de [PREENCHER: manter os contratos de parceria / obter a contratação], demonstrada por [PREENCHER: propostas recebidas, contratos em andamento] (DOC[PREENCHER]). Essa chance foi frustrada pela conduta da Ré.\n\nNão se trata de mera expectativa: indeniza-se a probabilidade de ganho efetivamente perdida, em valor proporcional à chance, estimado em R$ [PREENCHER].",
+      "fundamentos_legais": [
+        "artigos 186, 402, 927 e 944 do Código Civil",
+        "artigo 6º, inciso VI, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "indenização pela perda de uma chance, distinta dos lucros cessantes"
+      ],
+      "provas_necessarias": [
+        "propostas e contratos concretos",
+        "histórico de rendimentos"
+      ],
+      "riscos_contra_argumentos": [
+        "Chance hipotética ou genérica (queda de seguidores, \"futuro promissor\") tende a ser rejeitada",
+        "Risco de bis in idem com lucros cessantes — separar as parcelas"
+      ],
+      "palavras_chave": [
+        "perda de uma chance",
+        "oportunidade perdida",
+        "chance séria e real",
+        "contrato de parceria"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2025-09-22",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial- Cliente DN_compressed.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Usada em 2025 (erro odontológico). Tese aceita, mas exige prova de chance concreta; revisar a quantificação antes de reutilizar."
+    },
+    {
+      "id": "CONS-025",
+      "area": "consumidor",
+      "materia": "Dano moral",
+      "titulo": "Dano moral reflexo (por ricochete) de familiar da vítima",
+      "enunciado": "O familiar próximo (filho, cônjuge) atingido pelo sofrimento da vítima direta tem direito próprio à indenização, e pode litigar em litisconsórcio ativo com ela.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Erro médico/odontológico grave, acidente de consumo, falha de plano de saúde com repercussão sobre filhos menores ou cônjuge.",
+      "argumentacao": "O dano ultrapassou a pessoa d[o(a)] Autor(a). [PREENCHER: A filha menor, de X anos], presenciou o sofrimento e o risco à vida da mãe, com repercussão comprovada em [PREENCHER: laudo psicológico, relatório escolar, desenho juntado] (DOC[PREENCHER]).\n\nA jurisprudência reconhece o dano moral reflexo, ou por ricochete, que atinge os familiares próximos da vítima direta. A proteção integral da criança (artigos 3º e 4º da Lei nº 8.069/1990) reforça o dever de indenizar. Os autores podem litigar em conjunto, pela afinidade de questões por ponto comum de fato (artigo 113, inciso III, do CPC).",
+      "fundamentos_legais": [
+        "artigos 186 e 927 do Código Civil",
+        "artigos 12 e 17 do CDC",
+        "artigos 3º e 4º da Lei nº 8.069/1990",
+        "artigo 113, inciso III, do CPC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, REsp 1.653.046 [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "indenização por dano moral reflexo em favor do familiar",
+        "tratamento psicológico do familiar (quando cabível)"
+      ],
+      "provas_necessarias": [
+        "laudo psicológico do familiar",
+        "certidão de nascimento/casamento",
+        "prova do vínculo e da convivência"
+      ],
+      "riscos_contra_argumentos": [
+        "Exige gravidade especial do dano à vítima direta",
+        "Valores pleiteados muito altos costumam ser reduzidos"
+      ],
+      "palavras_chave": [
+        "dano moral reflexo",
+        "ricochete",
+        "familiar",
+        "filho menor",
+        "litisconsórcio ativo",
+        "cônjuge"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2025-07-25",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial _compressed-1.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/IMPUGNACAO A CONTESTACAO Cliente DB.pdf",
+        "~/Desktop/escritório parceiro/Cliente J (Dr Cliente K)/AUDIÊNCIA/PETIÇÃO INICIAL.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-026",
+      "area": "consumidor",
+      "materia": "Dever de informação e publicidade",
+      "titulo": "Violação do dever de informação e publicidade enganosa",
+      "enunciado": "O fornecedor deve informar de forma clara preço, custos, riscos e alternativas; promessa que não corresponde à realidade é publicidade enganosa, e a informação deficiente torna o serviço defeituoso.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Promessas comerciais descumpridas (\"solução definitiva\", \"quitação garantida\"), custos ocultos, falta de consentimento informado em procedimento de saúde, documentos de exoneração assinados sob pressão.",
+      "argumentacao": "O Código de Defesa do Consumidor garante a informação adequada e clara sobre os produtos e serviços, com especificação correta de preço e riscos (artigo 6º, inciso III), e protege o consumidor contra a publicidade enganosa e os métodos comerciais coercitivos ou desleais (artigo 6º, inciso IV).\n\n[O(a)] Autor(a) não foi informad[o(a)], de forma clara, de que [PREENCHER: a primeira parcela inteira ficaria com a empresa / o procedimento seria feito sem raio-X prévio]. Ao contrário, a Ré prometia [PREENCHER: citar a promessa entre aspas] (DOC[PREENCHER]). É enganosa a informação inteira ou parcialmente falsa, ou omissa, capaz de induzir o consumidor em erro (artigo 37, §§ 1º e 3º, do CDC).\n\nO contrato não obriga o consumidor quando não lhe foi dada oportunidade de conhecer previamente seu conteúdo, ou quando redigido de modo a dificultar a compreensão (artigo 46 do CDC), e suas cláusulas são interpretadas de maneira mais favorável ao consumidor (artigo 47).",
+      "fundamentos_legais": [
+        "artigo 6º, incisos III e IV, do CDC",
+        "artigos 30, 31, 37, §§ 1º e 3º, 46 e 47 do CDC",
+        "artigo 14 do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "reconhecimento da falha de informação",
+        "vinculação do fornecedor à oferta (artigo 30 do CDC)",
+        "indenização e restituição"
+      ],
+      "provas_necessarias": [
+        "prints da oferta/publicidade",
+        "mensagens com as promessas",
+        "contrato"
+      ],
+      "riscos_contra_argumentos": [
+        "Fornecedor alega que a informação estava no contrato — mostrar que estava em letra miúda, sem destaque, ou contrariada pela oferta"
+      ],
+      "palavras_chave": [
+        "dever de informação",
+        "publicidade enganosa",
+        "oferta",
+        "consentimento informado",
+        "artigo 6º III",
+        "artigo 37",
+        "artigo 46"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial- Cliente DN_compressed.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial _compressed-1.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-027",
+      "area": "consumidor",
+      "materia": "Práticas abusivas",
+      "titulo": "Prática abusiva: aproveitar-se da fraqueza do consumidor e exigir vantagem manifestamente excessiva",
+      "enunciado": "É abusivo vender a consumidor vulnerável (idoso, baixa escolaridade, superendividado) produto ou serviço incompatível com sua condição, ou exigir dele vantagem manifestamente excessiva.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Manifestação em reclamação no Procon"
+      ],
+      "quando_usar": "Contratos de \"limpa nome\"/renegociação vendidos a superendividados, crédito oferecido a quem não pode pagar, parcelas superiores à renda.",
+      "argumentacao": "[O(a)] Autor(a), com renda de R$ [PREENCHER] e [PREENCHER: escolaridade fundamental / idade], foi colocad[o(a)] em [PREENCHER: programa de X meses com parcela de R$ Y], incompatível com sua renda. A Ré sabia dessa condição, porque ela mesma a registrou (DOC[PREENCHER]).\n\nÉ prática abusiva prevalecer-se da fraqueza ou ignorância do consumidor, tendo em vista sua idade, saúde, conhecimento ou condição social, para impingir-lhe seus produtos ou serviços (artigo 39, inciso IV, do CDC), e exigir do consumidor vantagem manifestamente excessiva (artigo 39, inciso V).",
+      "fundamentos_legais": [
+        "artigo 39, incisos IV e V, do CDC",
+        "artigo 4º, inciso I, do CDC",
+        "artigo 6º, inciso IV, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "declaração de nulidade/rescisão do contrato",
+        "restituição dos valores",
+        "indenização por danos morais"
+      ],
+      "provas_necessarias": [
+        "ficha cadastral do fornecedor com a renda e escolaridade",
+        "contrato e planilha de pagamentos"
+      ],
+      "riscos_contra_argumentos": [
+        "Fornecedor alega autonomia da vontade e contrato assinado"
+      ],
+      "palavras_chave": [
+        "prática abusiva",
+        "vulnerabilidade agravada",
+        "hipervulnerável",
+        "artigo 39 IV",
+        "vantagem excessiva",
+        "baixa escolaridade",
+        "idoso"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-028",
+      "area": "consumidor",
+      "materia": "Cláusulas abusivas",
+      "titulo": "Nulidade de cláusulas abusivas em contrato de adesão",
+      "enunciado": "São nulas de pleno direito as cláusulas que colocam o consumidor em desvantagem exagerada, implicam renúncia de direitos ou permitem alteração unilateral do contrato.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Contratos de adesão com comissões antecipadas, multas desproporcionais de cancelamento, alteração unilateral de preço, exclusão de responsabilidade, renúncia antecipada.",
+      "argumentacao": "São nulas de pleno direito as cláusulas que estabeleçam obrigações iníquas, abusivas, que coloquem o consumidor em desvantagem exagerada ou sejam incompatíveis com a boa-fé (artigo 51, inciso IV, do Código de Defesa do Consumidor). Presume-se exagerada a vantagem excessivamente onerosa para o consumidor (artigo 51, § 1º, inciso III). No caso:\n\na) Cláusula [PREENCHER] — [PREENCHER: retém 100% da primeira parcela antes de qualquer serviço];\nb) Cláusula [PREENCHER] — [PREENCHER: multa de cancelamento desproporcional];\nc) Cláusula [PREENCHER] — autoriza a Ré a modificar unilateralmente o contrato e o preço, o que o artigo 51, inciso XIII, do CDC proíbe.\n\nNos contratos de adesão, são nulas também as cláusulas que estipulem a renúncia antecipada do aderente a direito resultante da natureza do negócio (artigo 424 do Código Civil). A nulidade de uma cláusula não invalida o contrato, salvo ônus excessivo (artigo 51, § 2º, do CDC).",
+      "fundamentos_legais": [
+        "artigo 51, incisos I, IV e XIII, e §§ 1º, III, e 2º, do CDC",
+        "artigo 54 do CDC",
+        "artigos 423 e 424 do Código Civil",
+        "artigo 39, inciso V, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "declaração de nulidade das cláusulas indicadas",
+        "restituição do que foi cobrado com base nelas"
+      ],
+      "provas_necessarias": [
+        "contrato completo",
+        "cálculo do que foi retido com base em cada cláusula"
+      ],
+      "riscos_contra_argumentos": [
+        "Pacta sunt servanda — rebater com a mitigação nas relações de consumo e a função social do contrato"
+      ],
+      "palavras_chave": [
+        "cláusula abusiva",
+        "nulidade",
+        "contrato de adesão",
+        "desvantagem exagerada",
+        "artigo 51",
+        "multa de cancelamento",
+        "alteração unilateral",
+        "pacta sunt servanda"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx",
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Impugnacao a contestacao-3.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-029",
+      "area": "consumidor",
+      "materia": "Seguros",
+      "titulo": "Cláusula limitativa sem destaque e exclusão de cobertura interpretada a favor do segurado",
+      "enunciado": "Cláusula que limita direito do consumidor só vale se redigida com destaque; exclusão de cobertura deve ser clara e inequívoca, e não serve para isentar a seguradora do dano que ela mesma causa ao descumprir o contrato.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Negativa de ressarcimento pela seguradora com base em cláusula de exclusão (lucros cessantes, aluguel, carro reserva), sobretudo quando a cláusula trata de outra cobertura.",
+      "argumentacao": "A Ré negou o ressarcimento com base nas cláusulas [PREENCHER] (DOC[PREENCHER]). Nenhuma delas a socorre.\n\nPrimeiro, [PREENCHER: a cláusula invocada regula outra cobertura, como a de responsabilidade civil perante terceiros]. Segundo, uma cláusula de exclusão trata do que a seguradora indeniza em razão do sinistro, mas não autoriza o descumprimento do contrato: [o(a)] Autor(a) cobra a reparação dos danos causados pela demora e pela má execução do serviço, e nenhuma cláusula pode isentar o fornecedor do dano que ele mesmo causa (artigo 51, inciso I, do CDC).\n\nTerceiro, o contrato é de adesão e a cláusula aparece sem destaque, em texto corrido, contrariando o artigo 54, § 4º, do CDC. A Lei nº 15.040/2024 também exige que os riscos excluídos sejam descritos de forma clara e inequívoca (artigo 9º, § 1º). Na dúvida, prevalece a interpretação mais favorável ao consumidor (artigo 47 do CDC e artigo 423 do Código Civil).",
+      "fundamentos_legais": [
+        "artigos 47, 51, inciso I, e 54, § 4º, do CDC",
+        "artigo 423 do Código Civil",
+        "artigo 9º, § 1º, da Lei nº 15.040/2024 (Lei do Contrato de Seguro)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "afastamento da cláusula de exclusão",
+        "condenação ao ressarcimento negado"
+      ],
+      "provas_necessarias": [
+        "apólice e condições gerais completas",
+        "resposta escrita da seguradora com a cláusula invocada"
+      ],
+      "riscos_contra_argumentos": [
+        "Seguradora alega risco expressamente excluído e redigido com destaque — conferir o layout das condições gerais"
+      ],
+      "palavras_chave": [
+        "seguro",
+        "cláusula de exclusão",
+        "cláusula limitativa",
+        "destaque",
+        "artigo 54 § 4º",
+        "interpretação favorável",
+        "Lei 15.040/2024",
+        "seguradora"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-030",
+      "area": "consumidor",
+      "materia": "Seguros",
+      "titulo": "Mora da seguradora na execução do reparo e dever de indenizar o segurado",
+      "enunciado": "Reconhecida a cobertura, a seguradora deve cumprir a prestação em prazo razoável (30 dias na Lei nº 15.040/2024); a demora no reparo, a falta de peças e o carro reserva insuficiente geram dever de indenizar aluguéis, lucros cessantes e dano moral.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial"
+      ],
+      "quando_usar": "Sinistro de automóvel com cobertura reconhecida e veículo parado na oficina credenciada por tempo excessivo.",
+      "argumentacao": "O sinistro ocorreu em [PREENCHER], a cobertura foi aceita e o reparo autorizado (DOC[PREENCHER]). O veículo, porém, ficou parado de [PREENCHER] a [PREENCHER]: [PREENCHER] dias, por alegada falta de peças, sem prazo concreto (DOC[PREENCHER]).\n\nQualquer que seja o regime aplicado, o resultado é o mesmo. Pelo Código Civil, segurado e segurador devem guardar a mais estrita boa-fé na execução do contrato. Pela Lei nº 15.040/2024, reconhecida a cobertura, a seguradora tem o prazo máximo de 30 dias para cumprir a sua prestação (artigo 87). A falta de peças é risco da atividade de quem se obriga a consertar por rede credenciada.\n\nO carro reserva contratado, limitado a [PREENCHER] dias, cobriu fração mínima do período, e [o(a)] Autor(a) precisou alugar veículos para continuar trabalhando (DOC[PREENCHER]).",
+      "fundamentos_legais": [
+        "artigos 87 e 134 da Lei nº 15.040/2024",
+        "artigos 389, 395 e 402 do Código Civil",
+        "artigos 14 e 20 do CDC",
+        "artigo 3º, § 2º, do CDC (atividade securitária)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "ressarcimento dos aluguéis de veículo",
+        "lucros cessantes dos dias sem veículo",
+        "conclusão do reparo",
+        "indenização por danos morais e desvio produtivo"
+      ],
+      "provas_necessarias": [
+        "apólice",
+        "comunicação do sinistro",
+        "mensagens com previsões de entrega",
+        "contratos de locação e comprovantes",
+        "termo de retirada com ressalva"
+      ],
+      "riscos_contra_argumentos": [
+        "Conferir se o contrato (ou renovação) é posterior à vigência da Lei nº 15.040/2024 (dezembro de 2025); antes disso, aplicar os artigos 757 e seguintes do Código Civil",
+        "Seguradora alega culpa da oficina ou do fornecedor de peças"
+      ],
+      "palavras_chave": [
+        "seguro de automóvel",
+        "mora da seguradora",
+        "demora no reparo",
+        "falta de peças",
+        "carro reserva",
+        "oficina credenciada",
+        "sinistro",
+        "aluguel de veículo"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Usada em 10/2026. Lei nº 15.040/2024 é recente: conferir redação dos artigos 9º e 87 e a regra de transição antes do protocolo."
+    },
+    {
+      "id": "CONS-031",
+      "area": "consumidor",
+      "materia": "Práticas abusivas",
+      "titulo": "Prática abusiva: condicionar a conclusão do serviço à assinatura de quitação geral",
+      "enunciado": "A quitação é direito de quem paga, não moeda de troca; condicionar a entrega ou conclusão do serviço à assinatura de termo de quitação é exigir renúncia antecipada de direitos, vedada pelo CDC e pelo Código Civil.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Oficina, seguradora, construtora, clínica ou banco que só entrega o bem, conclui o reparo ou libera documento se o consumidor assinar quitação ou termo de exoneração.",
+      "argumentacao": "A recusa da Ré em [PREENCHER: concluir o reparo / entregar o bem] porque [o(a)] Autor(a) não assinou o termo de quitação é conduta grave (DOC[PREENCHER]).\n\nA quitação é um direito de quem paga, não uma moeda que o devedor possa exigir para cumprir a obrigação que já assumiu. Ao condicionar a conclusão do serviço à quitação geral, a Ré tentou obter a renúncia antecipada a direitos, vedada pelo artigo 51, inciso I, do Código de Defesa do Consumidor e pelo artigo 424 do Código Civil.\n\n[O(a)] Autor(a) fez exatamente o que a lei permite: recebeu [PREENCHER] com ressalva, sem dar quitação (DOC[PREENCHER]). A resposta da Ré foi deixar o serviço inacabado, o que viola a boa-fé objetiva (artigo 422 do Código Civil e artigo 4º, inciso III, do CDC) e agrava o dano moral.",
+      "fundamentos_legais": [
+        "artigo 51, inciso I, do CDC",
+        "artigo 6º, inciso IV, do CDC",
+        "artigo 39, inciso V, do CDC",
+        "artigos 422 e 424 do Código Civil",
+        "artigo 4º, inciso III, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "declaração de ineficácia de qualquer quitação exigida",
+        "conclusão do serviço sob multa",
+        "majoração do dano moral"
+      ],
+      "provas_necessarias": [
+        "termo com a ressalva do consumidor",
+        "mensagens em que o fornecedor condiciona o serviço à quitação"
+      ],
+      "riscos_contra_argumentos": [
+        "Fornecedor alega que o termo era mero recibo de entrega"
+      ],
+      "palavras_chave": [
+        "quitação",
+        "termo de quitação",
+        "renúncia antecipada",
+        "ressalva",
+        "prática abusiva",
+        "artigo 424",
+        "termo de exoneração"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-10-20",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Inicial_Cliente P_JEC_Cliente D_v2_1.docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial- Cliente DN_compressed.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-032",
+      "area": "consumidor",
+      "materia": "Superendividamento",
+      "titulo": "Superendividamento: tratamento global das dívidas e preservação do mínimo existencial (Lei nº 14.181/2021)",
+      "enunciado": "O consumidor superendividado de boa-fé tem direito à repactuação global das dívidas de consumo com preservação do mínimo existencial, inclusive em conciliação no Procon; o fornecedor não pode tratar cada dívida isoladamente nem oferecer parcelamento que multiplique o débito.",
+      "polo": "autor",
+      "pecas": [
+        "Manifestação em reclamação no Procon",
+        "Petição inicial",
+        "Manifestação"
+      ],
+      "quando_usar": "Reclamação no Procon ou ação de repactuação quando o cliente tem várias dívidas (cartão, cheque especial, consignado) que comprometem a renda.",
+      "argumentacao": "O consumidor procurou este órgão de boa-fé para renegociar [PREENCHER: dívidas de cartão, cheque especial e consignado], todas vinculadas ao mesmo CPF e ao mesmo quadro de endividamento (DOC[PREENCHER]). A resposta do fornecedor ignorou parte dessas dívidas e se limitou a oferecer parcelamento com juros de [PREENCHER]% ao mês.\n\nA resposta não pode ser aceita. Desde a Lei nº 14.181/2021, o Código de Defesa do Consumidor inclui entre os direitos básicos a prevenção e o tratamento do superendividamento, com preservação do mínimo existencial, e a repactuação das dívidas (artigo 6º, incisos XI e XII). O tratamento deve ser global, e a conciliação pode ser conduzida pelos órgãos do Sistema Nacional de Defesa do Consumidor (artigo 104-C).\n\nBasta multiplicar as parcelas oferecidas para ver o tamanho do custo: na opção de [PREENCHER] parcelas, o consumidor pagaria R$ [PREENCHER] por uma dívida de R$ [PREENCHER]. Requer-se que o fornecedor apresente proposta que alcance todas as dívidas e preserve o mínimo existencial, com planilha discriminada.",
+      "fundamentos_legais": [
+        "artigo 6º, incisos XI e XII, do CDC",
+        "artigos 54-A a 54-G do CDC",
+        "artigos 104-A, 104-B e 104-C do CDC",
+        "Lei nº 14.181/2021"
+      ],
+      "sumulas_temas": [
+        "Decreto nº 11.150/2022 (mínimo existencial), alterado pelo Decreto nº 11.567/2023 — conferir o valor vigente"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "proposta global de repactuação",
+        "apresentação de planilha discriminada (principal, juros, encargos, CET)",
+        "preservação do mínimo existencial",
+        "em juízo: processo de repactuação (artigo 104-A) e plano compulsório (artigo 104-B)"
+      ],
+      "provas_necessarias": [
+        "relação de todas as dívidas e credores",
+        "comprovante de renda e despesas básicas",
+        "respostas dos fornecedores"
+      ],
+      "riscos_contra_argumentos": [
+        "Dívidas excluídas do regime (crédito habitacional, rural, com garantia real, contraídas de má-fé)",
+        "Credor alega que o mínimo existencial do decreto é baixo — conferir a vigência do decreto e eventual decisão do STF"
+      ],
+      "palavras_chave": [
+        "superendividamento",
+        "Lei 14.181/2021",
+        "mínimo existencial",
+        "repactuação",
+        "Procon",
+        "artigo 104-A",
+        "artigo 104-C",
+        "renegociação de dívidas",
+        "cartão de crédito",
+        "cheque especial"
+      ],
+      "frequencia": 5,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/Manifestacao_Procon_Cliente DM_3.docx",
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Lei nº 14.181/2021 em uso pelo escritório atual (Procon, 11/2026). O valor do mínimo existencial depende de decreto e é objeto de controvérsia — conferir antes de cada peça."
+    },
+    {
+      "id": "CONS-033",
+      "area": "consumidor",
+      "materia": "Superendividamento",
+      "titulo": "Dever de informar saldo, encargos e custo efetivo total na oferta de crédito e renegociação",
+      "enunciado": "Na oferta de crédito ou de renegociação, o fornecedor deve informar o custo efetivo total, a taxa de juros, os encargos e a composição do saldo; proposta sem essas informações não cumpre o CDC.",
+      "polo": "autor",
+      "pecas": [
+        "Manifestação em reclamação no Procon",
+        "Petição inicial"
+      ],
+      "quando_usar": "Resposta de banco no Procon que só informa saldo e parcelas; revisão de saldo de cartão ou cheque especial sem demonstrativo.",
+      "argumentacao": "O fornecedor não explicou como chegou ao saldo cobrado de R$ [PREENCHER], não informou quanto desse valor corresponde a compras e quanto a juros e encargos, e não informou o custo efetivo total da proposta (DOC[PREENCHER]).\n\nO artigo 54-B, inciso I, do Código de Defesa do Consumidor obriga o fornecedor de crédito a informar o custo efetivo total e a descrição dos elementos que o compõem, e o artigo 52 exige informação prévia e adequada sobre juros, acréscimos e total a pagar. Sem essas informações não há escolha consciente, nem solução real para o problema do consumidor.\n\nRequer-se a apresentação de demonstrativo completo, sob pena de se presumir verdadeira a alegação de cobrança excessiva (artigos 6º, VIII, do CDC e 400 do CPC).",
+      "fundamentos_legais": [
+        "artigo 52 do CDC",
+        "artigo 54-B, inciso I, do CDC",
+        "artigo 6º, incisos III e VIII, do CDC",
+        "artigo 400 do CPC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "apresentação de planilha com principal, juros, encargos e CET",
+        "nova proposta com as informações obrigatórias"
+      ],
+      "provas_necessarias": [
+        "faturas e extratos",
+        "proposta do fornecedor"
+      ],
+      "riscos_contra_argumentos": [
+        "Banco alega sigilo ou que o cliente tem acesso às faturas"
+      ],
+      "palavras_chave": [
+        "custo efetivo total",
+        "CET",
+        "artigo 54-B",
+        "artigo 52",
+        "saldo devedor",
+        "encargos",
+        "renegociação",
+        "dever de informação"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Downloads/Manifestacao_Procon_Cliente DM_3.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-034",
+      "area": "consumidor",
+      "materia": "Prestação de serviços e renegociação de dívidas",
+      "titulo": "Empresa de assessoria/renegociação de dívidas: restituição integral quando não prova a intermediação",
+      "enunciado": "Rescindido o contrato com empresa que promete negociar dívidas, a consumidora tem direito à restituição dos valores pagos: pela nulidade das comissões abusivas, pelo próprio contrato e pela vedação ao enriquecimento sem causa, sobretudo quando a empresa não prova as negociações feitas.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Programas de \"limpa nome\", \"quitação de dívidas\" ou assessoria financeira que retêm as parcelas como comissão e quitam pouco ou nada.",
+      "argumentacao": "Rescindido o contrato, a restituição é devida por três caminhos que se somam.\n\nPrimeiro, pela nulidade das cláusulas de comissão e multa (artigo 51 do CDC), que não produzem efeito; sem elas, não há fundamento para a retenção. Segundo, pelo próprio contrato: a cláusula [PREENCHER] determina a restituição das contribuições depositadas no cancelamento pelo cliente (DOC[PREENCHER]). Terceiro, pela vedação ao enriquecimento sem causa (artigo 884 do Código Civil) e pelo dever de boa-fé (artigo 422).\n\nA Ré dirá que sua obrigação é de meio. Ainda que fosse, caberia a ela provar que trabalhou: que propostas fez, a quais credores, com que respostas. Em [PREENCHER] meses, das [PREENCHER] dívidas incluídas, a Ré quitou [PREENCHER], com o dinheiro da própria consumidora (DOC[PREENCHER]).",
+      "fundamentos_legais": [
+        "artigos 39, 51 e 54 do CDC",
+        "artigos 422 e 884 do Código Civil",
+        "artigo 6º, incisos III e IV, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "3ª Turma Recursal dos Juizados Especiais de Goiás, processo nº 5767923-58.2025.8.09.0051 (devolução integral por falta de prova da intermediação; dano moral de R$ 10.000,00 mantido) [CONFERIR PRECEDENTE]",
+        "Processo nº 1009658-68.2022.8.11.0037 [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "rescisão do contrato",
+        "restituição integral dos valores pagos, corrigidos",
+        "nulidade das cláusulas de comissão e multa",
+        "indenização por danos morais"
+      ],
+      "provas_necessarias": [
+        "contrato",
+        "extrato da \"conta do cliente\"",
+        "comprovantes de pagamento",
+        "mensagens de promessa e de progresso",
+        "reclamação no Procon sem resposta"
+      ],
+      "riscos_contra_argumentos": [
+        "Obrigação de meio e prestação parcial do serviço — exigir prova das negociações",
+        "Dedução de taxa administrativa razoável"
+      ],
+      "palavras_chave": [
+        "renegociação de dívidas",
+        "assessoria financeira",
+        "limpa nome",
+        "comissão",
+        "restituição dos valores pagos",
+        "enriquecimento sem causa",
+        "obrigação de meio"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/PROTOCOLO_FINAL/00_Peticao_Inicial_Cliente AZ_x_Cliente BA_ATUALIZADA.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-035",
+      "area": "consumidor",
+      "materia": "Serviços essenciais (água e energia)",
+      "titulo": "Serviço essencial: vedação ao corte como meio de cobrança de débito discutido e dever de continuidade",
+      "enunciado": "Água e energia são serviços públicos essenciais e contínuos; a concessionária não pode usar o corte para coagir o pagamento de débito pretérito ou discutido judicialmente, e responde objetivamente pela falha do serviço.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência"
+      ],
+      "quando_usar": "Ameaça de corte ou corte por fatura contestada, débito antigo, faturamento por estimativa ou parcelamento imposto.",
+      "argumentacao": "O fornecimento de [PREENCHER: água/energia] é serviço público essencial, ligado à dignidade da pessoa humana (artigo 1º, inciso III, da Constituição Federal) e à saúde. O artigo 22 do Código de Defesa do Consumidor obriga as concessionárias a fornecer serviços adequados, eficientes, seguros e, quanto aos essenciais, contínuos, e o artigo 6º, § 1º, da Lei nº 8.987/1995 exige regularidade, continuidade e modicidade das tarifas.\n\nA interrupção do serviço para compelir o pagamento de dívida controvertida é prática coercitiva: a cobrança deve ser feita pelos meios ordinários, e não pela privação de insumo vital (artigo 42 do CDC). Enquanto se discute a legalidade das faturas, o serviço deve ser mantido.\n\nA concessionária responde objetivamente pelos danos causados (artigo 37, § 6º, da Constituição Federal e artigo 14 do CDC).",
+      "fundamentos_legais": [
+        "artigos 22, 42 e 14 do CDC",
+        "artigo 6º, § 1º, da Lei nº 8.987/1995",
+        "artigo 37, § 6º, da Constituição Federal",
+        "artigo 1º, inciso III, da Constituição Federal"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "abstenção de corte ou religação imediata, sob multa",
+        "suspensão das cobranças discutidas",
+        "abstenção de negativação",
+        "indenização por danos morais (se houve corte)"
+      ],
+      "provas_necessarias": [
+        "faturas",
+        "aviso de corte",
+        "reclamações administrativas",
+        "prova de que o débito está em discussão"
+      ],
+      "riscos_contra_argumentos": [
+        "Débito atual e não contestado permite corte com aviso prévio (artigo 6º, § 3º, II, da Lei nº 8.987/1995)",
+        "Energia — STJ, Tema 699: corte por recuperação de consumo de fraude no medidor é possível em hipóteses restritas (apuração com contraditório, débito dos 90 dias anteriores, aviso prévio)"
+      ],
+      "palavras_chave": [
+        "serviço essencial",
+        "corte de água",
+        "corte de energia",
+        "continuidade",
+        "concessionária",
+        "COPASA",
+        "CEMIG",
+        "Enel",
+        "débito pretérito",
+        "artigo 22"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-07-07",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-036",
+      "area": "consumidor",
+      "materia": "Serviços essenciais (água e energia)",
+      "titulo": "Faturamento de água em imóvel com hidrômetro único e várias unidades (Tema 414 do STJ)",
+      "enunciado": "Em imóvel com várias economias e um só hidrômetro, a cobrança deve observar a tese do Tema 414 do STJ e o consumo real; faturamento por consumo fictício ou presumido para unidades vazias é abusivo.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência"
+      ],
+      "quando_usar": "Imóvel comercial ou condomínio com um hidrômetro para várias salas/apartamentos, faturas incompatíveis com a ocupação real.",
+      "argumentacao": "O imóvel d[o(a)] Autor(a) tem [PREENCHER] unidades e um único hidrômetro; apenas [PREENCHER] estão ocupadas (DOC[PREENCHER]). Ainda assim, a Ré fatura consumo médio de [PREENCHER] por unidade, como se todas estivessem em uso (DOC[PREENCHER]).\n\nO Superior Tribunal de Justiça, ao revisar o Tema 414 (REsp 1.937.887/RJ e REsp 1.937.891/RJ), fixou os critérios de cobrança em imóveis com múltiplas economias e hidrômetro único. [CONFERIR a redação da tese revisada e demonstrar, com planilha, em que ponto o faturamento da Ré se afasta dela.] A fatura não goza de presunção absoluta quando confrontada com a prova da vacância, e o faturamento sem base no consumo real viola a modicidade tarifária e gera enriquecimento sem causa (artigo 884 do Código Civil).",
+      "fundamentos_legais": [
+        "artigo 6º, § 1º, da Lei nº 8.987/1995",
+        "artigos 6º, X, 22 e 39, V, do CDC",
+        "artigo 884 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "STJ, Tema 414 (revisado) — REsp 1.937.887/RJ e REsp 1.937.891/RJ"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, REsp 1.937.887/RJ e REsp 1.937.891/RJ (revisão do Tema 414) [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "revisão das faturas com base no consumo real",
+        "suspensão das cobranças em tutela de urgência",
+        "restituição do indébito"
+      ],
+      "provas_necessarias": [
+        "faturas do período",
+        "fotos e declarações de vacância",
+        "planilha consumo real × faturado",
+        "sentença de ação anterior sobre o mesmo imóvel (se houver)"
+      ],
+      "riscos_contra_argumentos": [
+        "A tese revisada do Tema 414 admite a cobrança de tarifa mínima (franquia) multiplicada pelo número de economias, com parcela variável sobre o excedente do consumo real — a peça de 07/07/2026 afirmou que o tema proíbe essa multiplicação, o que não corresponde à tese e pode ser rebatido pela concessionária"
+      ],
+      "palavras_chave": [
+        "Tema 414",
+        "hidrômetro único",
+        "economias",
+        "tarifa mínima",
+        "faturamento por estimativa",
+        "COPASA",
+        "consumo real",
+        "modicidade tarifária"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-07-07",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "Usada em 07/2026, mas a leitura do Tema 414 na peça precisa ser revista: a tese revisada pelo STJ valida a tarifa mínima multiplicada pelas economias. Reconstruir o argumento no consumo real e na vacância antes de reutilizar."
+    },
+    {
+      "id": "CONS-037",
+      "area": "consumidor",
+      "materia": "Serviços essenciais (água e energia)",
+      "titulo": "Acordo de parcelamento assinado sob ameaça de corte ou negativação: coação e restituição",
+      "enunciado": "O termo de parcelamento firmado como única forma de evitar o corte de serviço essencial ou a negativação, por débito contestado, é anulável por coação; as parcelas vincendas devem ser suspensas e o que foi pago, restituído.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência"
+      ],
+      "quando_usar": "Consumidor que \"confessou\" dívida ou pagou entrada de parcelamento para não ter a água/energia cortada ou o nome negativado.",
+      "argumentacao": "Diante da ameaça iminente de corte de serviço essencial e de negativação, [o(a)] Autor(a) foi levad[o(a)] a firmar o Termo de Negociação de Dívida de [PREENCHER], pagando R$ [PREENCHER] de entrada (DOC[PREENCHER]).\n\nO negócio é anulável por coação (artigos 151 e 171, inciso II, do Código Civil): a assinatura e o pagamento foram as únicas alternativas apresentadas para evitar o corte, o que caracteriza o fundado temor de dano iminente. O acessório segue o principal: demonstrada a abusividade do débito, o parcelamento perde a causa.\n\nRequer-se a suspensão das parcelas vincendas e a restituição em dobro do que foi pago (artigo 42, parágrafo único, do CDC).",
+      "fundamentos_legais": [
+        "artigos 151 e 171, inciso II, do Código Civil",
+        "artigo 42, parágrafo único, do CDC",
+        "artigo 39, incisos IV e V, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "anulação do termo de parcelamento",
+        "suspensão das parcelas vincendas",
+        "restituição em dobro do valor pago"
+      ],
+      "provas_necessarias": [
+        "termo de parcelamento",
+        "aviso de corte/ameaça de negativação",
+        "comprovante da entrada"
+      ],
+      "riscos_contra_argumentos": [
+        "Confissão de dívida e pagamento voluntário — mostrar a ameaça concreta e a contestação prévia do débito"
+      ],
+      "palavras_chave": [
+        "coação",
+        "parcelamento",
+        "termo de negociação de dívida",
+        "confissão de dívida",
+        "ameaça de corte",
+        "vício de consentimento",
+        "anulação"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-07-07",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-038",
+      "area": "consumidor",
+      "materia": "Boa-fé e abuso de direito",
+      "titulo": "Reiteração de conduta já julgada abusiva: abuso de direito e violação da boa-fé objetiva",
+      "enunciado": "O fornecedor que repete a cobrança ou a prática já declarada abusiva em processo anterior age com abuso de direito e contra a boa-fé (venire contra factum proprium), afastando o \"engano justificável\" e justificando majoração da indenização.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Quando há sentença anterior favorável ao mesmo consumidor sobre o mesmo tipo de cobrança, ou reiteração após citação.",
+      "argumentacao": "A conduta da Ré não é inédita. [O(a)] Autor(a) já obteve, no processo nº [PREENCHER], sentença que reconheceu a abusividade da mesma cobrança (DOC[PREENCHER]). Encerrada aquela demanda, a Ré reiniciou a prática.\n\nA reiteração de cobranças já declaradas abusivas configura abuso de direito (artigo 187 do Código Civil) e viola a boa-fé objetiva (artigo 422 do Código Civil e artigo 4º, inciso III, do CDC). A consumidora não pode ficar refém de um ciclo interminável de ações para discutir o mesmo erro. A reincidência afasta qualquer alegação de engano justificável e deve pesar na fixação da indenização.",
+      "fundamentos_legais": [
+        "artigos 187 e 422 do Código Civil",
+        "artigo 4º, inciso III, do CDC",
+        "artigo 42, parágrafo único, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "tutela inibitória/abstenção da prática, sob multa",
+        "repetição em dobro",
+        "majoração do dano moral"
+      ],
+      "provas_necessarias": [
+        "cópia da sentença anterior",
+        "faturas/cobranças posteriores"
+      ],
+      "riscos_contra_argumentos": [
+        "Ré alega que o período ou a base de cálculo são diferentes — demonstrar a identidade da prática"
+      ],
+      "palavras_chave": [
+        "abuso de direito",
+        "reiteração",
+        "reincidência",
+        "boa-fé objetiva",
+        "venire contra factum proprium",
+        "artigo 187",
+        "coisa julgada"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-07-07",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-039",
+      "area": "consumidor",
+      "materia": "Tutela específica",
+      "titulo": "Tutela específica da obrigação de fazer do fornecedor, com multa coercitiva (astreintes)",
+      "enunciado": "Nas obrigações de fazer (individualizar hidrômetro, transferir financiamento ou veículo, concluir reparo, custear tratamento), o juiz concede a tutela específica ou o resultado prático equivalente, com multa diária.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência"
+      ],
+      "quando_usar": "Sempre que o consumidor precisa de uma conduta do fornecedor, e não só de dinheiro.",
+      "argumentacao": "O artigo 497 do Código de Processo Civil determina que, na ação que tenha por objeto obrigação de fazer, o juiz conceda a tutela específica ou determine providências que assegurem o resultado prático equivalente; no mesmo sentido, o artigo 84 do Código de Defesa do Consumidor.\n\nNo caso, a tutela específica é [PREENCHER: a individualização dos hidrômetros / a transferência do financiamento e do veículo junto ao DETRAN / a conclusão do reparo], única medida capaz de encerrar a lesão.\n\nPara que a decisão não se torne letra morta, requer-se multa diária de R$ [PREENCHER] em caso de descumprimento (artigos 536, § 1º, e 537 do CPC), valor proporcional à capacidade econômica da Ré. A multa tem caráter inibitório: deve tornar mais vantajoso cumprir a ordem do que ignorá-la. [Se for o caso: requer-se a expedição de ofício ao órgão competente para efetivar a medida.]",
+      "fundamentos_legais": [
+        "artigos 497, 499, 500, 536, § 1º, e 537 do CPC",
+        "artigo 84 do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "condenação à obrigação de fazer com prazo certo",
+        "multa diária por descumprimento",
+        "expedição de ofício (DETRAN, concessionária) para resultado prático equivalente",
+        "conversão em perdas e danos, sem prejuízo da multa (artigo 500 do CPC)"
+      ],
+      "provas_necessarias": [
+        "contrato ou acordo que gera a obrigação",
+        "prova da recusa ou omissão do fornecedor"
+      ],
+      "riscos_contra_argumentos": [
+        "Multa excessiva pode ser reduzida (artigo 537, § 1º, do CPC)"
+      ],
+      "palavras_chave": [
+        "obrigação de fazer",
+        "tutela específica",
+        "astreintes",
+        "multa diária",
+        "artigo 497",
+        "artigo 536",
+        "hidrômetro individual",
+        "transferência de veículo"
+      ],
+      "frequencia": 7,
+      "ultima_utilizacao": "2026-07-07",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/escritório parceiro.docx",
+        "~/Desktop/escritório parceiro/Cliente J (Dr Cliente K)/AUDIÊNCIA/PETIÇÃO INICIAL.pdf",
+        "~/Desktop/escritório parceiro/Cliente DK - LOCAÇÃO/Manifestação a Contestação e Impugnação a Reconvenção.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-040",
+      "area": "consumidor",
+      "materia": "Serviços educacionais",
+      "titulo": "Cancelamento/trancamento de matrícula obstado pela instituição: cobranças posteriores indevidas",
+      "enunciado": "O consumidor não é obrigado a permanecer vinculado ao contrato de ensino; manifestada a vontade de trancar ou cancelar, as mensalidades posteriores são indevidas, e a negativação delas decorrente é ilícita.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação",
+        "Roteiro de audiência / Alegações finais"
+      ],
+      "quando_usar": "Aluno que pediu trancamento/cancelamento (polo, portal, Procon) e continuou sendo cobrado e negativado.",
+      "argumentacao": "[O(a)] Autor(a) matriculou-se em [PREENCHER] e, em [PREENCHER], buscou trancar a matrícula. Tentou o polo, o atendimento remoto e, diante da ineficácia dos canais, o Procon (DOC[PREENCHER]). A Ré enviou links de cancelamento inoperantes e manteve as cobranças, culminando na negativação (DOC[PREENCHER]).\n\nO princípio do pacta sunt servanda não é absoluto nas relações de consumo: é mitigado pela função social do contrato, pela boa-fé objetiva e pela vulnerabilidade do consumidor. Impedir o desfazimento do vínculo coloca a consumidora em desvantagem exagerada (artigo 51, inciso IV, do CDC).\n\nA partir do pedido de trancamento, [o(a)] Autor(a) não usufruiu do serviço. Cobrar mensalidades por serviço não prestado e não desejado é enriquecimento sem causa da própria Ré (artigo 884 do Código Civil).",
+      "fundamentos_legais": [
+        "artigos 6º, IV, 14, 39, V, e 51, IV, do CDC",
+        "artigos 421, 422 e 884 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "Súmula 548 do STJ (quando houver pagamento e manutenção da negativação)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "declaração de rescisão/trancamento desde a data do pedido",
+        "inexigibilidade das mensalidades posteriores",
+        "exclusão da negativação",
+        "indenização por danos morais"
+      ],
+      "provas_necessarias": [
+        "protocolos e prints das tentativas",
+        "reclamação no Procon",
+        "extrato do Serasa"
+      ],
+      "riscos_contra_argumentos": [
+        "Instituição alega ausência de registro do pedido — ver tese da prova diabólica",
+        "Cobrança de mensalidades até o pedido é devida"
+      ],
+      "palavras_chave": [
+        "matrícula",
+        "trancamento",
+        "cancelamento",
+        "instituição de ensino",
+        "faculdade",
+        "mensalidades",
+        "pacta sunt servanda",
+        "contrato educacional"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-06-08",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Impugnacao a contestacao-3.pdf",
+        "~/Downloads/04 DOCUMENTOS/WORD/Escritório de Advocacia e Consultoria Jurídica.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-041",
+      "area": "consumidor",
+      "materia": "Plano de saúde",
+      "titulo": "Responsabilidade objetiva e solidária da operadora de plano de saúde por falha da rede credenciada",
+      "enunciado": "A operadora responde objetiva e solidariamente pelos danos causados por profissionais e estabelecimentos que indica em sua rede; seleção, credenciamento e fiscalização da rede são deveres próprios do serviço que vende.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Erro de médico/clínica credenciados, profissional apresentado como especialista sem qualificação, falha no atendimento da rede.",
+      "argumentacao": "A Ré [PREENCHER: operadora] não é mera intermediadora de pagamentos. Como operadora de plano de saúde, presta serviço complexo, que inclui a seleção, o credenciamento e a fiscalização dos profissionais que compõem sua rede.\n\n[O(a)] Autor(a) só chegou a[o(à)] [PREENCHER: profissional] por intermédio da Ré, que [o(a)] disponibilizava em sua rede como [PREENCHER: especialista] (DOC[PREENCHER]). Ao fazê-lo, a operadora assumiu o risco da atuação do credenciado e responde objetivamente pelos danos (artigos 14 e 34 do Código de Defesa do Consumidor), em solidariedade com o profissional (artigo 7º, parágrafo único, e artigo 25, § 1º).\n\nA tese de culpa exclusiva de terceiro não se sustenta: o credenciado integra a cadeia de fornecimento da própria operadora.",
+      "fundamentos_legais": [
+        "artigos 7º, parágrafo único, 14, 20, 25, § 1º, e 34 do CDC",
+        "Lei nº 9.656/1998"
+      ],
+      "sumulas_temas": [
+        "Súmula 608 do STJ (aplica-se o CDC aos contratos de plano de saúde, salvo os de autogestão)"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, REsp 1.800.758 (citado na réplica sobre a responsabilidade da operadora) [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "condenação solidária da operadora e do profissional",
+        "indenização por danos materiais e morais"
+      ],
+      "provas_necessarias": [
+        "guia médico/lista da rede da época dos fatos",
+        "carteirinha e comprovante de vínculo ao plano",
+        "prontuário, receitas e laudos",
+        "consulta ao CRM (RQE)"
+      ],
+      "riscos_contra_argumentos": [
+        "Operadora autogestão: CDC não se aplica (Súmula 608) — usar o Código Civil",
+        "Operadora junta guia de outra época — impugnar e exigir o da época dos fatos"
+      ],
+      "palavras_chave": [
+        "plano de saúde",
+        "operadora",
+        "Unimed",
+        "rede credenciada",
+        "responsabilidade solidária",
+        "erro médico",
+        "credenciamento",
+        "fiscalização",
+        "Súmula 608"
+      ],
+      "frequencia": 5,
+      "ultima_utilizacao": "2026-03-24",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial _compressed-1.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/IMPUGNACAO A CONTESTACAO Cliente DB.pdf",
+        "~/Downloads/04 DOCUMENTOS/WORD/Documento(1).docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-042",
+      "area": "consumidor",
+      "materia": "Plano de saúde",
+      "titulo": "Legitimidade passiva da operadora: teoria da asserção e fatos ocorridos durante a vigência do plano",
+      "enunciado": "A legitimidade é aferida pelas afirmações da inicial; o fim do vínculo com o plano não afasta a responsabilidade da operadora por danos causados enquanto o contrato vigia.",
+      "polo": "autor",
+      "pecas": [
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Réplica quando a operadora alega ilegitimidade porque o beneficiário foi excluído do plano ou porque o profissional \"não é cooperado\".",
+      "argumentacao": "A preliminar de ilegitimidade passiva deve ser rejeitada. A legitimidade é aferida pelas afirmações da inicial (teoria da asserção), e a petição atribui à Ré conduta própria: credenciar e manter em sua rede [PREENCHER] (DOC[PREENCHER]).\n\nA alegação de que [o(a)] Autor(a) não tem mais plano ativo não altera nada. Todos os fatos geradores dos danos ocorreram durante a vigência do contrato, de [PREENCHER] a [PREENCHER]. A responsabilidade civil não se extingue com a cessação do contrato: o ilícito e os danos se consolidaram enquanto [o(a)] Autor(a) era beneficiári[o(a)].",
+      "fundamentos_legais": [
+        "artigos 17 e 485, inciso VI, do CPC",
+        "artigos 14 e 34 do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "rejeição da preliminar de ilegitimidade passiva"
+      ],
+      "provas_necessarias": [
+        "contrato/carteirinha com o período de vigência",
+        "documentos que datam o atendimento"
+      ],
+      "riscos_contra_argumentos": [
+        "Em plano coletivo empresarial, a operadora pode apontar a estipulante — avaliar a inclusão (artigos 338 e 339 do CPC)"
+      ],
+      "palavras_chave": [
+        "ilegitimidade passiva",
+        "teoria da asserção",
+        "plano de saúde",
+        "exclusão do plano",
+        "vigência do contrato",
+        "preliminar"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-03-24",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/IMPUGNACAO A CONTESTACAO Cliente DB.pdf",
+        "~/Downloads/04 DOCUMENTOS/WORD/Documento(1).docx"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-043",
+      "area": "consumidor",
+      "materia": "Responsabilidade de profissionais de saúde",
+      "titulo": "Responsabilidade subjetiva do profissional liberal (artigo 14, § 4º, do CDC) e atuação como especialista sem RQE",
+      "enunciado": "O médico ou dentista responde por culpa; atuar e se apresentar como especialista sem o Registro de Qualificação de Especialista (RQE) é indício forte de imperícia e viola o dever de informação.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Ação contra o próprio profissional (médico, dentista), em conjunto com a clínica ou a operadora.",
+      "argumentacao": "A responsabilidade d[o(a)] Ré(u) profissional liberal é subjetiva (artigo 14, § 4º, do Código de Defesa do Consumidor) e está demonstrada. A culpa se revela na imperícia e na negligência: [PREENCHER: prescrições inadequadas, ausência de exame prévio, falta de acompanhamento] (DOC[PREENCHER]).\n\n[Se for o caso: [A Ré] se apresentava como [especialidade] sem possuir o Registro de Qualificação de Especialista (RQE) no Conselho Regional de Medicina. As normas do Conselho Federal de Medicina vedam ao médico anunciar especialidade sem o RQE. Assumir tratamento complexo sem a habilitação expõe o paciente a risco que ele não aceitou e configura imperícia.]\n\nO nexo causal está no agravamento do quadro após o tratamento, atestado por [PREENCHER: laudo independente, CAPS, novo profissional] (DOC[PREENCHER]).",
+      "fundamentos_legais": [
+        "artigo 14, § 4º, do CDC",
+        "artigos 186, 927 e 951 do Código Civil",
+        "artigos 6º, III, e 37 do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "condenação do profissional, solidariamente com a clínica/operadora",
+        "expedição de ofício ao CRM/CRO e ao Ministério Público (quando cabível)"
+      ],
+      "provas_necessarias": [
+        "prontuário",
+        "receitas",
+        "laudo de outro profissional",
+        "consulta pública ao CRM (RQE)",
+        "perícia judicial"
+      ],
+      "riscos_contra_argumentos": [
+        "Exige prova da culpa — perícia é quase sempre necessária (avaliar Vara Cível em vez de JEC)",
+        "Profissional alega quadro preexistente ou culpa da paciente — mostrar adesão ao tratamento",
+        "Cuidado ao imputar crime (artigos 282 e 299 do Código Penal) na peça: pedir só a comunicação aos órgãos",
+        "Conferir o número e a redação vigente da resolução do CFM sobre publicidade e RQE"
+      ],
+      "palavras_chave": [
+        "erro médico",
+        "profissional liberal",
+        "artigo 14 § 4º",
+        "responsabilidade subjetiva",
+        "RQE",
+        "especialista",
+        "imperícia",
+        "psiquiatra",
+        "dentista"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-03-24",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Documento(1).docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial _compressed-1.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial- Cliente DN_compressed.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-044",
+      "area": "consumidor",
+      "materia": "Responsabilidade de profissionais de saúde",
+      "titulo": "Clínica (pessoa jurídica) responde objetivamente pelo serviço de saúde mal prestado e pelo dever de informação",
+      "enunciado": "A clínica odontológica ou médica responde objetivamente pelos danos causados por seus prepostos e pela má organização do serviço, inclusive pela falta de informação e de consentimento esclarecido.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial"
+      ],
+      "quando_usar": "Erro em procedimento odontológico/estético/médico realizado em clínica; omissão de exames, de prescrição ou de informação sobre o erro.",
+      "argumentacao": "A relação entre [o(a)] Autor(a) e a clínica é de consumo (artigos 2º e 3º do CDC), e a responsabilidade da pessoa jurídica é objetiva (artigo 14 do CDC). A clínica não garantiu a segurança do tratamento: [PREENCHER: procedimento sem raio-X prévio, perfuração, ausência de antibiótico] (DOC[PREENCHER]).\n\nHouve também violação do dever de informação (artigo 6º, inciso III, do CDC). [O(a)] paciente não foi informad[o(a)] dos riscos nem do erro ocorrido, e [se for o caso: ainda lhe apresentaram documento para eximir a clínica de responsabilidade em meio ao sofrimento], conduta contrária à boa-fé objetiva.",
+      "fundamentos_legais": [
+        "artigos 2º, 3º, 6º, III, e 14 do CDC",
+        "artigos 186, 927, 949 e 951 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "Súmula 387 do STJ (dano estético cumulável)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "indenização por danos materiais (tratamento corretivo), morais e estéticos",
+        "tutela de urgência para custeio do tratamento corretivo"
+      ],
+      "provas_necessarias": [
+        "fotos",
+        "comprovantes de pagamento",
+        "laudo e orçamento do tratamento corretivo",
+        "prontuário",
+        "prontos-socorros"
+      ],
+      "riscos_contra_argumentos": [
+        "Clínica alega que a obrigação do dentista é de meio",
+        "Perícia odontológica pode ser exigida"
+      ],
+      "palavras_chave": [
+        "clínica odontológica",
+        "erro odontológico",
+        "responsabilidade objetiva da clínica",
+        "consentimento informado",
+        "dever de informação",
+        "dentista"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2025-09-22",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial- Cliente DN_compressed.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-045",
+      "area": "consumidor",
+      "materia": "Plano de saúde",
+      "titulo": "Tutela de urgência para custeio de tratamento de saúde: irreversibilidade inversa",
+      "enunciado": "Quando a falha do fornecedor compromete a saúde, a tutela de urgência para custeio do tratamento deve ser deferida: o risco à vida e à saúde é irreversível, ao contrário do custo financeiro da operadora.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Pedido de custeio de tratamento (psiquiátrico, psicológico, odontológico corretivo) pela operadora ou clínica responsável pelo dano.",
+      "argumentacao": "Estão presentes os requisitos do artigo 300 do Código de Processo Civil. A probabilidade do direito está em [PREENCHER: laudos, CAPS, fotos, prontuários] (DOC[PREENCHER]). O perigo de dano é atual: [o(a)] Autor(a) necessita de [PREENCHER: tratamento] para conter [PREENCHER: risco concreto], e cada dia de espera agrava o quadro.\n\nO argumento de irreversibilidade da medida (artigo 300, § 3º, do CPC) se inverte neste caso: a irreversibilidade que importa é a do dano à vida e à saúde. Valores eventualmente despendidos pela Ré podem ser recuperados; a saúde não.\n\nA obrigação decorre do ato ilícito praticado durante a vigência do contrato, e não da existência de contrato ativo hoje.",
+      "fundamentos_legais": [
+        "artigo 300 do CPC",
+        "artigo 196 da Constituição Federal",
+        "artigos 6º, I, e 14 do CDC",
+        "artigos 497 e 537 do CPC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "custeio integral do tratamento em prazo curto, sob multa diária",
+        "indicação de profissional devidamente habilitado"
+      ],
+      "provas_necessarias": [
+        "relatório médico com a necessidade e a urgência",
+        "orçamentos"
+      ],
+      "riscos_contra_argumentos": [
+        "Pedido genérico (\"tratamento vitalício e integral\") tende a ser indeferido — delimitar tratamento, prazo e valor",
+        "Sem contrato ativo, a operadora resiste — fundamentar no dever de reparar"
+      ],
+      "palavras_chave": [
+        "tutela de urgência",
+        "custeio de tratamento",
+        "plano de saúde",
+        "irreversibilidade",
+        "direito à saúde",
+        "artigo 300"
+      ],
+      "frequencia": 5,
+      "ultima_utilizacao": "2026-02-27",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial _compressed-1.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/IMPUGNACAO A CONTESTACAO Cliente DB.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial- Cliente DN_compressed.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-046",
+      "area": "consumidor",
+      "materia": "Plano de saúde",
+      "titulo": "Restituição de coparticipação paga por serviço de saúde defeituoso",
+      "enunciado": "A coparticipação cobrada por consultas e procedimentos prestados de forma defeituosa deve ser restituída, e a operadora deve exibir o detalhamento dos valores que descontou.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Quando o beneficiário pagou coparticipação (inclusive em desconto em folha) por atendimentos que causaram o dano.",
+      "argumentacao": "Durante o tratamento defeituoso, [o(a)] Autor(a) sofreu descontos mensais de coparticipação [PREENCHER: em seu salário], referentes às consultas com [PREENCHER] (DOC[PREENCHER]). Pagou por um serviço que prometia tratamento especializado e recebeu atendimento sem a qualificação anunciada.\n\nA operadora detém, em seus sistemas, o detalhamento de todos os valores. Com fundamento no artigo 6º, inciso VIII, do CDC e no dever de transparência, requer-se que a Ré apresente a relação discriminada e que os valores sejam integralmente restituídos, apurando-se em liquidação o que não for exibido.",
+      "fundamentos_legais": [
+        "artigos 6º, VIII, 14 e 20 do CDC",
+        "artigos 396 e 400 do CPC",
+        "artigo 884 do Código Civil"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "exibição do demonstrativo de coparticipação",
+        "restituição integral dos valores, apurados em liquidação"
+      ],
+      "provas_necessarias": [
+        "holerites com os descontos",
+        "extratos do plano"
+      ],
+      "riscos_contra_argumentos": [
+        "Operadora alega licitude da coparticipação prevista em contrato — o fundamento é o serviço defeituoso, não a cláusula"
+      ],
+      "palavras_chave": [
+        "coparticipação",
+        "plano de saúde",
+        "restituição",
+        "desconto em folha",
+        "serviço defeituoso"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-02-27",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial _compressed-1.pdf",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/IMPUGNACAO A CONTESTACAO Cliente DB.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese em uso pelo escritório atual; conferir a redação dos dispositivos e a vigência dos precedentes antes do protocolo."
+    },
+    {
+      "id": "CONS-047",
+      "area": "consumidor",
+      "materia": "Plano de saúde",
+      "titulo": "Manutenção do ex-empregado aposentado no plano coletivo empresarial (artigo 31 da Lei nº 9.656/1998)",
+      "enunciado": "O aposentado que contribuiu para o plano coletivo empresarial tem direito de nele permanecer, nas mesmas condições de cobertura, assumindo o pagamento integral, observados os requisitos do artigo 31 da Lei nº 9.656/1998.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial",
+        "Pedido de tutela de urgência",
+        "Contrarrazões"
+      ],
+      "quando_usar": "Aposentado(a) excluído(a) do plano da ex-empregadora ou que recebeu proposta de migração com cobertura ou preço piores.",
+      "argumentacao": "[O(a)] Autor(a) contribuiu para o plano coletivo empresarial durante [PREENCHER] anos, em decorrência do vínculo empregatício com [PREENCHER] (DOC[PREENCHER]), e aposentou-se em [PREENCHER]. O artigo 31 da Lei nº 9.656/1998 assegura ao aposentado que contribuiu o direito de manter a condição de beneficiário, nas mesmas condições de cobertura assistencial de que gozava quando da vigência do contrato de trabalho, desde que assuma o pagamento integral.\n\nPresentes a probabilidade do direito e o perigo de dano à saúde, impõe-se a tutela de urgência para manter o plano (artigo 300 do CPC).",
+      "fundamentos_legais": [
+        "artigos 30 e 31 da Lei nº 9.656/1998",
+        "artigo 300 do CPC"
+      ],
+      "sumulas_temas": [
+        "Súmula 608 do STJ"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "manutenção no plano nas mesmas condições de cobertura",
+        "tutela de urgência"
+      ],
+      "provas_necessarias": [
+        "comprovantes de contribuição ao plano",
+        "carta de concessão da aposentadoria",
+        "comunicação de exclusão"
+      ],
+      "riscos_contra_argumentos": [
+        "Requisitos de tempo de contribuição e de pagamento integral; discussão sobre o modelo de custeio (ativos × inativos) — conferir a jurisprudência atual do STJ"
+      ],
+      "palavras_chave": [
+        "plano de saúde",
+        "aposentado",
+        "artigo 31",
+        "Lei 9.656",
+        "plano coletivo empresarial",
+        "ex-empregado",
+        "manutenção do plano"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2019-08-21",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Cliente DO (Cliente DP de Saúde)/Cliente DO - Ação de Obrigação de Fazer C.C. Pedido Liminar de Tutela de Urgência - Contrarrazões de Agravo.doc"
+      ],
+      "status": "revisar",
+      "observacao_status": "Só no acervo antigo (contrarrazões de 2019). O STJ julgou recursos repetitivos sobre os artigos 30 e 31 da Lei nº 9.656/1998 depois disso — conferir as teses vigentes antes de usar."
+    },
+    {
+      "id": "CONS-048",
+      "area": "consumidor",
+      "materia": "Competência e procedimento",
+      "titulo": "Preposto sem conhecimento dos fatos no Juizado: confissão ficta",
+      "enunciado": "No Juizado, o preposto que desconhece os fatos essenciais da causa equivale a ausência de defesa útil; requer-se que conste em ata e se aplique a confissão quanto a esses fatos.",
+      "polo": "autor",
+      "pecas": [
+        "Roteiro de audiência / Alegações finais"
+      ],
+      "quando_usar": "Audiência de instrução no JEC contra grandes fornecedores (banco, faculdade, operadora) com preposto que responde \"não sei\" aos fatos centrais.",
+      "argumentacao": "Excelência, diante do desconhecimento do preposto acerca de fatos fundamentais da lide — [PREENCHER: o pagamento de ID ..., a reclamação no Procon, as mensagens de ...] —, requer a aplicação da pena de confissão, nos termos do artigo 385, § 1º, do Código de Processo Civil, aplicado subsidiariamente, reputando-se verdadeiros os fatos narrados na inicial. O preposto representa a pessoa jurídica e deve conhecer os fatos (artigo 9º, § 4º, da Lei nº 9.099/1995).",
+      "fundamentos_legais": [
+        "artigo 385, § 1º, do CPC",
+        "artigo 9º, § 4º, da Lei nº 9.099/1995",
+        "artigo 20 da Lei nº 9.099/1995"
+      ],
+      "sumulas_temas": [
+        "Enunciado 78 do FONAJE (citado na peça) — CONFERIR redação"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "registro em ata do desconhecimento do preposto",
+        "aplicação da confissão ficta quanto aos fatos não conhecidos"
+      ],
+      "provas_necessarias": [
+        "roteiro de perguntas ao preposto preparado antes da audiência"
+      ],
+      "riscos_contra_argumentos": [
+        "O artigo 9º, § 4º, da Lei nº 9.099/1995 trata da representação por preposto; a consequência do desconhecimento é construção jurisprudencial — conferir a orientação da Turma Recursal de MG"
+      ],
+      "palavras_chave": [
+        "preposto",
+        "confissão ficta",
+        "audiência de instrução",
+        "Juizado Especial",
+        "revelia",
+        "artigo 385"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-06-08",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Escritório de Advocacia e Consultoria Jurídica.docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "Roteiro interno de audiência (06/2026). Conferir a redação do Enunciado 78 do FONAJE e a jurisprudência da Turma Recursal antes de usar como fundamento escrito."
+    },
+    {
+      "id": "CONS-049",
+      "area": "consumidor",
+      "materia": "Contratos bancários",
+      "titulo": "Vedação à capitalização de juros (Súmula 121 do STF)",
+      "enunciado": "Tese de que a capitalização de juros é vedada em contratos bancários, ainda que expressamente pactuada.",
+      "polo": "reu",
+      "pecas": [
+        "Contestação",
+        "Embargos à execução"
+      ],
+      "quando_usar": "Não usar como tese geral. A capitalização em periodicidade inferior à anual é admitida nos contratos bancários posteriores a 31/03/2000 quando expressamente pactuada.",
+      "argumentacao": "Tese superada para contratos bancários. O STJ admite a capitalização de juros com periodicidade inferior à anual nos contratos celebrados com instituições do Sistema Financeiro Nacional a partir de 31/03/2000 (MP nº 2.170-36/2001), desde que expressamente pactuada (Súmula 539 do STJ), e considera pactuação suficiente a previsão de taxa anual superior ao duodécuplo da mensal (Súmula 541 do STJ). Só resta discutir a capitalização quando não houver pactuação expressa ou quando a taxa contratada não constar do contrato.",
+      "fundamentos_legais": [
+        "artigo 5º da MP nº 2.170-36/2001",
+        "artigo 591 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "Súmula 121 do STF (citada no acervo; superada para contratos bancários)",
+        "Súmula 539 do STJ",
+        "Súmula 541 do STJ"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, REsp 16.684-0/SP (1993, citado no acervo) [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [],
+      "provas_necessarias": [
+        "contrato bancário completo"
+      ],
+      "riscos_contra_argumentos": [
+        "Tese contrária às Súmulas 539 e 541 do STJ"
+      ],
+      "palavras_chave": [
+        "capitalização de juros",
+        "anatocismo",
+        "Súmula 121",
+        "juros sobre juros",
+        "revisional",
+        "contrato bancário"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2013-03-22",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Dra Cliente AX/Doutora Cliente CV/Escritorio/CIVIL/Modelos açoes Cliente BW/Cliente AT/Embargos Cliente D/Embargos do Devedor Cliente D corrigido.doc"
+      ],
+      "status": "superada",
+      "observacao_status": "Só no acervo antigo (embargos de 2013). Contrária às Súmulas 539 e 541 do STJ; não usar."
+    },
+    {
+      "id": "CONS-050",
+      "area": "consumidor",
+      "materia": "Contratos bancários",
+      "titulo": "Comissão de permanência não pode ser cumulada com juros e multa",
+      "enunciado": "A comissão de permanência exclui a cobrança cumulada de juros remuneratórios, moratórios e multa contratual, e não pode ultrapassar a soma dos encargos previstos no contrato.",
+      "polo": "ambos",
+      "pecas": [
+        "Contestação",
+        "Embargos à execução",
+        "Petição inicial"
+      ],
+      "quando_usar": "Defesa em execução/cobrança bancária ou revisional quando o demonstrativo soma comissão de permanência com outros encargos de mora.",
+      "argumentacao": "O demonstrativo do credor cumula comissão de permanência com [PREENCHER: juros remuneratórios, juros de mora e multa] (DOC[PREENCHER]). A cobrança é indevida: a comissão de permanência, cujo valor não pode ultrapassar a soma dos encargos remuneratórios e moratórios previstos no contrato, exclui a exigibilidade dos juros remuneratórios, moratórios e da multa contratual (Súmula 472 do STJ).\n\nRequer-se a exclusão dos encargos cumulados e o recálculo do débito, com a repetição do que foi pago a maior.",
+      "fundamentos_legais": [
+        "artigos 6º, V, e 51, IV, do CDC",
+        "artigo 42, parágrafo único, do CDC"
+      ],
+      "sumulas_temas": [
+        "Súmula 472 do STJ",
+        "Súmula 297 do STJ"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "exclusão da cumulação",
+        "recálculo do débito",
+        "repetição do indébito"
+      ],
+      "provas_necessarias": [
+        "contrato",
+        "demonstrativo de débito do credor",
+        "cálculo contábil"
+      ],
+      "riscos_contra_argumentos": [
+        "Contratos recentes raramente preveem comissão de permanência — conferir o demonstrativo"
+      ],
+      "palavras_chave": [
+        "comissão de permanência",
+        "cumulação de encargos",
+        "multa contratual",
+        "juros moratórios",
+        "Súmula 472",
+        "revisional",
+        "execução bancária"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2013-03-22",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Dra Cliente AX/Doutora Cliente CV/Escritorio/CIVIL/Modelos açoes Cliente BW/Cliente AT/Embargos Cliente D/Embargos do Devedor Cliente D corrigido.doc"
+      ],
+      "status": "revisar",
+      "observacao_status": "Só no acervo antigo (2013), fundamentada em doutrina e resolução do Bacen. A tese segue válida na forma da Súmula 472 do STJ; reescrever com base nela."
+    },
+    {
+      "id": "CONS-051",
+      "area": "consumidor",
+      "materia": "Contratos bancários",
+      "titulo": "Revisão de contrato bancário por onerosidade excessiva e juros abusivos",
+      "enunciado": "O consumidor pode pedir a revisão de cláusulas que estabeleçam prestações desproporcionais ou que se tornaram excessivamente onerosas; a abusividade dos juros exige demonstração concreta frente à taxa média de mercado.",
+      "polo": "ambos",
+      "pecas": [
+        "Petição inicial",
+        "Contestação",
+        "Embargos à execução"
+      ],
+      "quando_usar": "Revisional ou defesa em execução de contrato bancário de consumo; para consumidor com várias dívidas, preferir o procedimento de superendividamento (CONS-032).",
+      "argumentacao": "O artigo 6º, inciso V, do Código de Defesa do Consumidor assegura a modificação das cláusulas contratuais que estabeleçam prestações desproporcionais e a sua revisão em razão de fatos supervenientes que as tornem excessivamente onerosas. São nulas as cláusulas que coloquem o consumidor em desvantagem exagerada (artigo 51, inciso IV).\n\nNo contrato [PREENCHER], a taxa de juros pactuada, de [PREENCHER]% ao mês, supera significativamente a taxa média de mercado divulgada pelo Banco Central para a mesma modalidade e período, de [PREENCHER]% (DOC[PREENCHER]). A diferença não se justifica pelo risco da operação e impõe a revisão.",
+      "fundamentos_legais": [
+        "artigos 4º, III, 6º, V, e 51, IV, do CDC",
+        "artigo 330, §§ 2º e 3º, do CPC (indicar o valor incontroverso)"
+      ],
+      "sumulas_temas": [
+        "Súmula 297 do STJ",
+        "Súmula 382 do STJ (juros acima de 12% ao ano, por si sós, não indicam abusividade)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "revisão da taxa de juros para a média de mercado",
+        "recálculo e repetição do indébito"
+      ],
+      "provas_necessarias": [
+        "contrato",
+        "tabela de taxa média do Banco Central",
+        "cálculo contábil"
+      ],
+      "riscos_contra_argumentos": [
+        "Súmula 382 do STJ",
+        "Inicial que não discrimina as obrigações controvertidas e o valor incontroverso é inepta (artigo 330, § 2º, do CPC)"
+      ],
+      "palavras_chave": [
+        "revisional",
+        "juros abusivos",
+        "onerosidade excessiva",
+        "taxa média de mercado",
+        "contrato bancário",
+        "artigo 6º V",
+        "financiamento"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2013-03-22",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Dra Cliente AX/Doutora Cliente CV/Escritorio/CIVIL/Modelos açoes Cliente BW/Cliente AT/Embargos Cliente D/Embargos do Devedor Cliente D corrigido.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Estagio Cliente DH e Cliente I (organizar)/Doutor Cliente BW/Clientes/Cliente DQ x Cliente DR/Manifestação contestação Cliente DQ pronta.doc"
+      ],
+      "status": "revisar",
+      "observacao_status": "Só no acervo antigo (2013). Atualizar com a taxa média do Bacen, a Súmula 382 do STJ e o artigo 330, § 2º, do CPC; para consumidor pessoa física endividado, avaliar a via da Lei nº 14.181/2021."
+    },
+    {
+      "id": "CONS-052",
+      "area": "consumidor",
+      "materia": "Telefonia",
+      "titulo": "Cobrança de operadora de telefonia sem prova da contratação e da efetiva prestação do serviço",
+      "enunciado": "Na ação de cobrança movida pela operadora, cabe a ela provar a contratação e a efetiva prestação dos serviços cobrados; faturas unilaterais não bastam.",
+      "polo": "reu",
+      "pecas": [
+        "Contestação",
+        "Recurso inominado / Apelação"
+      ],
+      "quando_usar": "Defesa de cliente cobrado por operadora de telefonia/internet (linhas, planos corporativos, multas de fidelidade).",
+      "argumentacao": "A Autora pretende receber R$ [PREENCHER] por faturas de [PREENCHER] a [PREENCHER], mas não juntou o termo de contratação assinado nem prova de que os serviços foram efetivamente prestados e utilizados (artigo 373, inciso I, do CPC). Faturas emitidas unilateralmente pela própria credora não provam a dívida.\n\n[Se for relação de consumo: Cabe a inversão do ônus da prova (artigo 6º, VIII, do CDC), e as cláusulas de fidelidade ou multa devem ser informadas com clareza (artigo 6º, III).]",
+      "fundamentos_legais": [
+        "artigo 373, inciso I, do CPC",
+        "artigos 320 e 434 do CPC",
+        "artigo 6º, incisos III e VIII, do CDC"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "improcedência da cobrança",
+        "subsidiariamente, exclusão de valores não comprovados"
+      ],
+      "provas_necessarias": [
+        "contrato (ou prova de sua ausência)",
+        "relatórios de uso"
+      ],
+      "riscos_contra_argumentos": [
+        "Operadora junta gravação de contratação ou relatório de tráfego",
+        "Cliente pessoa jurídica que usa a linha como insumo pode não ser consumidor"
+      ],
+      "palavras_chave": [
+        "telefonia",
+        "operadora",
+        "cobrança",
+        "Vivo",
+        "faturas",
+        "prova da contratação",
+        "linha telefônica"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2021-02-03",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Acordos Cliente CL/Cliente DS/RECURSO DE APELAÇÃO.doc"
+      ],
+      "status": "revisar",
+      "observacao_status": "Só no acervo antigo (apelação de 2021, com artigos do CPC/1973). Reescrever com o CPC/2015 e conferir a jurisprudência atual."
+    },
+    {
+      "id": "CONS-053",
+      "area": "consumidor",
+      "materia": "Competência e procedimento",
+      "titulo": "Relação de consumo de serviço (corretagem, profissional liberal) não é da competência da Justiça do Trabalho",
+      "enunciado": "Quando o tomador é destinatário final do serviço, a relação é de consumo e a cobrança do prestador corre na Justiça Comum, e não na Justiça do Trabalho.",
+      "polo": "reu",
+      "pecas": [
+        "Contestação",
+        "Recurso inominado / Apelação"
+      ],
+      "quando_usar": "Defesa de cliente demandado na Justiça do Trabalho por corretor, profissional liberal ou prestador autônomo.",
+      "argumentacao": "A relação entre as partes é de consumo: [o(a)] Ré(u) contratou [PREENCHER: a intermediação imobiliária] como destinatári[o(a)] final (artigos 2º e 3º, § 2º, do CDC). A ampliação da competência da Justiça do Trabalho pela Emenda Constitucional nº 45/2004 (artigo 114, inciso IX, da Constituição Federal) não alcança as relações de consumo.\n\nCompete à Justiça estadual processar e julgar a ação de cobrança ajuizada por profissional liberal contra cliente (Súmula 363 do STJ). A incompetência absoluta pode ser alegada a qualquer tempo e grau de jurisdição.",
+      "fundamentos_legais": [
+        "artigo 114, inciso IX, da Constituição Federal",
+        "artigos 2º e 3º, § 2º, do CDC",
+        "artigo 64, § 1º, do CPC"
+      ],
+      "sumulas_temas": [
+        "Súmula 363 do STJ"
+      ],
+      "jurisprudencia_citada": [
+        "TST, RR-1527/2007-114-03-40.5 [CONFERIR PRECEDENTE]"
+      ],
+      "pedidos_tipicos": [
+        "declaração de incompetência absoluta e remessa à Justiça Comum"
+      ],
+      "provas_necessarias": [
+        "contrato de prestação de serviços"
+      ],
+      "riscos_contra_argumentos": [
+        "Prestador alega relação de trabalho pessoal e subordinada"
+      ],
+      "palavras_chave": [
+        "incompetência absoluta",
+        "Justiça do Trabalho",
+        "Súmula 363",
+        "corretagem",
+        "profissional liberal",
+        "relação de consumo"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2010-02-19",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/ARQUIVO/escritório parceiro/escritório parceiro/Cliente DT/Recurso O...doc"
+      ],
+      "status": "revisar",
+      "observacao_status": "Só no acervo antigo (2010, com artigos do CPC/1973). Tese ainda útil; atualizar dispositivos processuais."
+    },
+    {
+      "id": "CONS-054",
+      "area": "consumidor",
+      "materia": "Competência e procedimento",
+      "titulo": "Ação coletiva não induz litispendência para a ação individual (artigo 104 do CDC)",
+      "enunciado": "A existência de ação coletiva sobre o mesmo tema não impede nem extingue a ação individual do consumidor, que só deixa de se beneficiar da coisa julgada coletiva se não pedir a suspensão em 30 dias da ciência.",
+      "polo": "autor",
+      "pecas": [
+        "Réplica / Impugnação à contestação"
+      ],
+      "quando_usar": "Réplica quando o fornecedor pede a suspensão ou extinção da ação individual por haver ação civil pública ou coletiva sobre a mesma prática.",
+      "argumentacao": "A Ré pede a suspensão da demanda em razão de ação coletiva. O pedido não procede. As ações coletivas não induzem litispendência para as ações individuais (artigo 104 do Código de Defesa do Consumidor). Cabe ao autor individual escolher entre prosseguir com a sua ação ou requerer a suspensão para se beneficiar do resultado coletivo.\n\nAlém disso, [PREENCHER: a ação coletiva indicada não tem o mesmo objeto / não há decisão de afetação que determine a suspensão das individuais].",
+      "fundamentos_legais": [
+        "artigos 81, 83 e 104 do CDC"
+      ],
+      "sumulas_temas": [
+        "STJ, Tema 60 (citado na defesa contrária: suspensão das ações individuais em macrolide) — conferir alcance"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "rejeição do pedido de suspensão",
+        "prosseguimento da ação individual"
+      ],
+      "provas_necessarias": [
+        "certidão ou cópia da ação coletiva indicada pela Ré"
+      ],
+      "riscos_contra_argumentos": [
+        "O STJ admite a suspensão das ações individuais em macrolides multitudinárias (Tema 60) — distinguir o objeto",
+        "Suspensão obrigatória quando houver IRDR ou repetitivo afetado"
+      ],
+      "palavras_chave": [
+        "ação coletiva",
+        "litispendência",
+        "artigo 104",
+        "suspensão da ação individual",
+        "ação civil pública",
+        "Tema 60"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2024-10-25",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Cliente DU.docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "Material de origem trabalhista (2024) que invoca o artigo 104 do CDC. Para consumo, confrontar com o Tema 60 do STJ e eventuais IRDRs do TJMG antes de usar."
+    },
+    {
+      "id": "CONS-055",
+      "area": "consumidor",
+      "materia": "Acidente de consumo",
+      "titulo": "Fato do serviço (acidente de consumo): dano moral pela gravidade do risco a que o consumidor foi exposto",
+      "enunciado": "O acidente de consumo que expõe o consumidor e sua família a risco à saúde ou à integridade física gera dano moral, ainda que sem lesão grave, por violação do dever de segurança e do princípio da prevenção.",
+      "polo": "autor",
+      "pecas": [
+        "Petição inicial"
+      ],
+      "quando_usar": "Acidentes em postos, estabelecimentos, transporte, produtos que causam risco físico (combustível, queda, intoxicação).",
+      "argumentacao": "[O(a)] Autor(a) e sua família foram atingidos por [PREENCHER: combustível] em razão da imperícia do preposto da Ré (DOC[PREENCHER]), com risco real de [PREENCHER: inalação, ingestão, lesão de pele e incêndio].\n\nO fornecedor responde, independentemente de culpa, pelos danos causados por defeitos na prestação do serviço, e o serviço é defeituoso quando não oferece a segurança esperada (artigo 14, caput e § 1º, do CDC). A exposição a risco grave e desnecessário fere a integridade psíquica e supera o mero aborrecimento.",
+      "fundamentos_legais": [
+        "artigos 6º, I e VI, 8º, 14 e 17 do CDC",
+        "artigos 186 e 927 do Código Civil"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "indenização por danos morais",
+        "ressarcimento de danos materiais (roupas, atendimento médico)"
+      ],
+      "provas_necessarias": [
+        "boletim de ocorrência",
+        "fotos e vídeos",
+        "testemunhas",
+        "atendimento médico"
+      ],
+      "riscos_contra_argumentos": [
+        "Sem lesão, parte da jurisprudência vê mero aborrecimento — narrar o risco concreto"
+      ],
+      "palavras_chave": [
+        "acidente de consumo",
+        "fato do serviço",
+        "dever de segurança",
+        "posto de combustível",
+        "risco à saúde",
+        "princípio da prevenção"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2021-01-25",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Cliente DE Ação de Indenização (Dr. Cliente K)/Petição Inicial.doc"
+      ],
+      "status": "revisar",
+      "observacao_status": "Só no acervo antigo (2021, anterior a 2022). Fundamento válido; revisar redação e jurisprudência antes de usar."
+    }
+  ]
+}

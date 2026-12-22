@@ -1,0 +1,2950 @@
+{
+  "area": "criminal",
+  "versao": "2026-11-25",
+  "teses": [
+    {
+      "id": "CRIM-001",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Revogação da preventiva por fato novo: manifestação da vítima e fim da coabitação",
+      "enunciado": "Quando a vítima declara não ter temor, pede a revogação das protetivas e passa a morar em outro endereço, desaparece o periculum libertatis que sustentou a preventiva, que deve ser revogada (art. 316 do CPP).",
+      "polo": "reu",
+      "pecas": [
+        "Pedido de revogação de prisão preventiva",
+        "Habeas corpus",
+        "Manifestação"
+      ],
+      "quando_usar": "Preventiva decretada em contexto doméstico/familiar em que, depois da custódia, a vítima se manifesta nos autos (no fórum, por declaração de próprio punho ou certidão de revogação de protetivas) e deixa de residir com o acusado.",
+      "argumentacao": "A prisão preventiva do Acusado foi decretada em [PREENCHER: data], sob o fundamento de garantia da ordem pública e de proteção da integridade da vítima [PREENCHER: nome e vínculo]. A medida cautelar se rege pela cláusula rebus sic stantibus: só subsiste enquanto persistirem os motivos que a justificaram. É o que diz o artigo 316 do Código de Processo Penal, ao autorizar a revogação quando o juiz verificar a falta de motivo para que subsista.\n\nEsse motivo deixou de existir. A própria vítima compareceu [PREENCHER: ao fórum/aos autos, em data, ID] e declarou, de forma expressa, que não se sente ameaçada e que não deseja a manutenção das medidas (DOC[PREENCHER]). Mais importante: ela já saiu do imóvel em que residia com o Acusado e se estabeleceu em novo endereço (DOC[PREENCHER]). Não há mais coabitação nem proximidade física que justifique o risco invocado na decisão.\n\nA prisão preventiva não pode servir como antecipação de pena. Cessado o fundamento concreto, a liberdade deve ser restabelecida, se necessário com as medidas cautelares do artigo 319 do Código de Processo Penal, como a proibição de aproximação e de contato com a vítima.",
+      "fundamentos_legais": [
+        "art. 316, caput, do CPP",
+        "art. 312 do CPP",
+        "art. 282, § 6º, do CPP",
+        "art. 319 do CPP",
+        "art. 5º, LVII, da Constituição Federal"
+      ],
+      "sumulas_temas": [
+        "Súmula 542 do STJ (lesão corporal em violência doméstica: ação pública incondicionada)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Revogação da prisão preventiva com expedição de alvará de soltura",
+        "Subsidiariamente, substituição por medidas cautelares do art. 319 do CPP (proibição de aproximação e contato, comparecimento periódico)",
+        "Juntada da declaração da vítima e do comprovante de nova residência"
+      ],
+      "provas_necessarias": [
+        "Declaração da vítima (de próprio punho ou termo no fórum)",
+        "Certidão de revogação/pedido de revogação das protetivas",
+        "Comprovante de nova residência da vítima (contrato de locação, declaração)",
+        "Comprovantes de trabalho e residência do acusado"
+      ],
+      "riscos_contra_argumentos": [
+        "Em violência doméstica, o juízo pode entender que a manifestação da vítima não afasta o risco por si só (ciclo de violência, pressão familiar) — reforçar com fatos objetivos (mudança de endereço, distância, ausência de contato).",
+        "Nos crimes de lesão corporal no âmbito doméstico a ação é pública incondicionada (Súmula 542 do STJ): a retratação não encerra o processo, só pesa na cautelar.",
+        "As protetivas podem ser mantidas mesmo com a soltura, pois vigoram enquanto persistir risco (art. 19, § 6º, da Lei 11.340/2006)."
+      ],
+      "palavras_chave": [
+        "revogação preventiva",
+        "fato novo",
+        "retratação da vítima",
+        "mudança de residência",
+        "art. 316 CPP",
+        "violência doméstica",
+        "rebus sic stantibus"
+      ],
+      "frequencia": 8,
+      "ultima_utilizacao": "2026-05-05",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Peticao Urgente .docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Manifestacao 1.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Pedido 2.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Manifestacao 2.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-002",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Ausência dos requisitos do art. 312 do CPP: gravidade abstrata não fundamenta a preventiva",
+      "enunciado": "A preventiva exige prova da existência do crime, indício suficiente de autoria e perigo concreto gerado pela liberdade; fundamentação genérica na gravidade do tipo penal é inidônea.",
+      "polo": "reu",
+      "pecas": [
+        "Habeas corpus",
+        "Pedido de revogação de prisão preventiva",
+        "Pedido de liberdade provisória"
+      ],
+      "quando_usar": "Decisão de conversão do flagrante ou de decretação da preventiva baseada em fórmulas genéricas (ordem pública, gravidade do delito, proteção da vítima) sem indicar fatos concretos do caso.",
+      "argumentacao": "A prisão preventiva é medida excepcional. Exige prova da existência do crime e indício suficiente de autoria, somados ao perigo gerado pelo estado de liberdade do imputado (artigo 312 do Código de Processo Penal), e só cabe quando outras cautelares forem insuficientes (artigo 282, § 6º).\n\nA decisão de [PREENCHER: ID/data] limitou-se a invocar a garantia da ordem pública e a gravidade do crime imputado, sem apontar um único fato concreto que indique risco de reiteração, de fuga ou de interferência na prova. O episódio foi isolado, [PREENCHER: contexto — ex.: desentendimento familiar por som alto], e o Paciente é primário, com residência fixa e trabalho lícito.\n\nA gravidade abstrata do delito não serve de fundamento idôneo para a custódia cautelar. Sem demonstração de risco concreto e atual, a prisão se converte em antecipação de pena, vedada pela presunção de inocência (artigo 5º, LVII, da Constituição Federal) e pelo dever de motivação concreta (artigo 93, IX, da Constituição Federal e artigo 315 do Código de Processo Penal).",
+      "fundamentos_legais": [
+        "art. 312 do CPP",
+        "art. 282, § 6º, do CPP",
+        "art. 315 do CPP",
+        "art. 5º, LVII, LXI e LXVIII, da Constituição Federal",
+        "art. 93, IX, da Constituição Federal",
+        "arts. 647 e 648, I, do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Concessão de liminar para expedição de alvará de soltura",
+        "No mérito, concessão da ordem para revogar a preventiva",
+        "Subsidiariamente, substituição por cautelares do art. 319 do CPP"
+      ],
+      "provas_necessarias": [
+        "Cópia da decisão que decretou/manteve a prisão",
+        "APFD e boletim de ocorrência",
+        "Certidão de antecedentes criminais",
+        "Comprovantes de residência e de trabalho"
+      ],
+      "riscos_contra_argumentos": [
+        "O tribunal pode considerar idônea a fundamentação apoiada no modus operandi ou em reiteração concreta — antecipar e mostrar que o caso não tem esses elementos.",
+        "Habeas corpus não admite dilação probatória: instruir com prova pré-constituída.",
+        "Peças antigas do acervo (2014-2017) citam julgados sem conferência; não reaproveitar ementas sem checar na fonte oficial."
+      ],
+      "palavras_chave": [
+        "prisão preventiva",
+        "art. 312 CPP",
+        "gravidade abstrata",
+        "fundamentação inidônea",
+        "habeas corpus",
+        "constrangimento ilegal"
+      ],
+      "frequencia": 15,
+      "ultima_utilizacao": "2026-05-20",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Habeas Corpus- Cliente DV .docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Peticao Urgente .docx",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Cliente AS/Clientes/Cliente DW Habeas Corpus/Petição Inicial de Habeas Corpus.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/AÇÕES Criminal/PETIÇÕES Cliente I/Cliente DX/HC STJ Cliente DX.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Tese consolidada com os HCs do acervo antigo (2014-2017), que usavam o mesmo argumento com redação prolixa; usar a redação atual."
+    },
+    {
+      "id": "CRIM-003",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Falta de contemporaneidade do periculum libertatis",
+      "enunciado": "A preventiva só se mantém se o perigo for atual; fatos passados, já superados por mudança da situação concreta, não sustentam a custódia (art. 312, § 2º, do CPP).",
+      "polo": "reu",
+      "pecas": [
+        "Habeas corpus",
+        "Pedido de revogação de prisão preventiva"
+      ],
+      "quando_usar": "Prisão mantida por semanas ou meses depois de alterado o quadro que a motivou (vítima mudou de endereço, conflito pacificado, instrução já colhida).",
+      "argumentacao": "Desde o Pacote Anticrime, o artigo 312, § 2º, do Código de Processo Penal exige que a decisão que decreta a preventiva se apoie em receio de perigo e na existência concreta de fatos novos ou contemporâneos. Não basta o fato que deu origem à prisão: o risco precisa existir hoje.\n\nOs motivos que poderiam ter justificado a prisão em [PREENCHER: mês/ano da decretação] não existem em [PREENCHER: mês/ano atual]. [PREENCHER: o que mudou — ex.: a vítima mudou de endereço (ID), declarou não ter medo, a família se reaproximou]. Manter a prisão é ignorar a evolução dos fatos.\n\nAlém disso, o artigo 316, parágrafo único, do Código de Processo Penal impõe a revisão da necessidade da preventiva a cada 90 dias, por decisão fundamentada, sob pena de tornar a prisão ilegal. Sem risco atual, a liberdade, com cautelares se necessário, é a única solução compatível com a lei.",
+      "fundamentos_legais": [
+        "art. 312, § 2º, do CPP (Lei 13.964/2019)",
+        "art. 316, caput e parágrafo único, do CPP",
+        "art. 282, § 6º, do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Revogação da preventiva por ausência de contemporaneidade",
+        "Reconhecimento da ilegalidade pela falta de revisão nonagesimal (art. 316, parágrafo único), quando for o caso",
+        "Substituição por cautelares diversas"
+      ],
+      "provas_necessarias": [
+        "Data da decretação e das decisões de manutenção",
+        "Documentos que provem a mudança do quadro fático (nova residência, declarações)"
+      ],
+      "riscos_contra_argumentos": [
+        "A jurisprudência admite que o decurso do prazo de 90 dias sem revisão não gera soltura automática; o pedido deve ser de reavaliação, não de liberdade automática.",
+        "As peças de 2026 mencionam 'entendimento do STF' sem número de precedente: se for citar julgado, conferir e indicar na fonte oficial."
+      ],
+      "palavras_chave": [
+        "contemporaneidade",
+        "periculum libertatis",
+        "art. 312 § 2º",
+        "revisão nonagesimal",
+        "art. 316 parágrafo único",
+        "Pacote Anticrime"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-05-20",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Habeas Corpus- Cliente DV .docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Manifestacao 1.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-004",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Suficiência das medidas cautelares diversas da prisão",
+      "enunciado": "Se a proibição de aproximação e contato, o comparecimento periódico ou outras medidas do art. 319 do CPP bastam para proteger a vítima e o processo, a prisão é desproporcional (art. 282, § 6º).",
+      "polo": "reu",
+      "pecas": [
+        "Habeas corpus",
+        "Pedido de revogação de prisão preventiva",
+        "Pedido de liberdade provisória",
+        "Manifestação em audiência de custódia"
+      ],
+      "quando_usar": "Sempre como pedido subsidiário ao de liberdade plena, indicando qual medida concreta neutraliza o risco apontado pelo juízo.",
+      "argumentacao": "A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, e o não cabimento deve ser justificado de forma fundamentada, com base nos elementos do caso (artigo 282, § 6º, do Código de Processo Penal).\n\nNo caso, o risco apontado pela decisão — [PREENCHER: ex.: reiteração contra a vítima] — é inteiramente neutralizado por medidas menos gravosas: proibição de aproximação e de contato com a vítima, por qualquer meio, com distância mínima de [PREENCHER] metros (artigo 319, III), comparecimento periódico em juízo (artigo 319, I) e, se o juízo entender necessário, monitoração eletrônica (artigo 319, IX).\n\nO Acusado tem residência fixa em [PREENCHER] e ocupação lícita como [PREENCHER] (DOC[PREENCHER]). Responder ao processo em liberdade, sob essas condições, protege a vítima e a instrução sem o sacrifício desnecessário da liberdade.",
+      "fundamentos_legais": [
+        "art. 282, I e II, e § 6º, do CPP",
+        "art. 319 do CPP",
+        "art. 321 do CPP",
+        "art. 22 da Lei 11.340/2006 (quando houver contexto doméstico)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Substituição da prisão pelas cautelares do art. 319, I, III e, se necessário, IX, do CPP",
+        "Fixação de distância mínima e proibição de contato por qualquer meio"
+      ],
+      "provas_necessarias": [
+        "Comprovante de residência",
+        "CTPS, contrato e holerites",
+        "Certidão de antecedentes"
+      ],
+      "riscos_contra_argumentos": [
+        "Se houver descumprimento anterior de protetiva, a substituição tende a ser negada (art. 313, III, e art. 282, § 4º, do CPP).",
+        "Não propor medida que o cliente não consiga cumprir (ex.: recolhimento noturno incompatível com o trabalho)."
+      ],
+      "palavras_chave": [
+        "cautelares diversas",
+        "art. 319 CPP",
+        "art. 282 § 6º",
+        "ultima ratio",
+        "monitoração eletrônica",
+        "proibição de contato"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-05-11",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/MANIFESTACAO HC.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Habeas Corpus- Cliente DV .docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Manifestacao 1.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-005",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Condições pessoais favoráveis, trabalho lícito e apoio familiar como reforço do pedido de liberdade",
+      "enunciado": "Primariedade, bons antecedentes, residência fixa, emprego formal e rede familiar de apoio reforçam a ausência de periculum libertatis e a suficiência das cautelares.",
+      "polo": "reu",
+      "pecas": [
+        "Habeas corpus",
+        "Pedido de revogação de prisão preventiva",
+        "Pedido de liberdade provisória"
+      ],
+      "quando_usar": "Como tópico de apoio em todo pedido de liberdade, sempre com documento juntado (CTPS, holerite, declarações de familiares).",
+      "argumentacao": "O Acusado é primário, não tem antecedentes (certidão, DOC[PREENCHER]) e trabalha de forma registrada como [PREENCHER: função] em [PREENCHER: empresa] desde [PREENCHER] (CTPS, contrato e holerites, DOC[PREENCHER]). Tem residência fixa em [PREENCHER] e conta com o apoio declarado de [PREENCHER: familiares], que atestam sua conduta e se comprometem a auxiliá-lo (DOC[PREENCHER]).\n\nEsses dados não são formais. Mostram inserção social, vínculo com o distrito da culpa e capacidade de se sustentar de forma honesta, o que afasta qualquer indício concreto de fuga ou de reiteração. Somados à [PREENCHER: manifestação da vítima/ao contexto isolado do fato], demonstram que a liberdade, ainda que condicionada às cautelares do artigo 319 do Código de Processo Penal, é suficiente.",
+      "fundamentos_legais": [
+        "art. 312 do CPP",
+        "art. 282, II, do CPP",
+        "art. 319 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Revogação da prisão",
+        "Juntada de CTPS, holerites, comprovante de residência e declarações de familiares"
+      ],
+      "provas_necessarias": [
+        "CTPS, contrato de trabalho e holerites recentes",
+        "Comprovante de residência",
+        "Certidão de antecedentes",
+        "Declarações de familiares com documento de identidade"
+      ],
+      "riscos_contra_argumentos": [
+        "É entendimento firme nos tribunais superiores que condições pessoais favoráveis, isoladamente, não garantem a liberdade: usar sempre como reforço de outra tese (ausência de requisitos, fato novo, contemporaneidade).",
+        "Declarações de familiares têm valor reduzido; preferir documentos objetivos."
+      ],
+      "palavras_chave": [
+        "condições pessoais favoráveis",
+        "primariedade",
+        "trabalho lícito",
+        "residência fixa",
+        "apoio familiar"
+      ],
+      "frequencia": 9,
+      "ultima_utilizacao": "2026-05-20",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Peticao Urgente .docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Habeas Corpus- Cliente DV .docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Manifestacao 1.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Manifestacao 2.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-006",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Homogeneidade: a cautelar não pode ser mais grave que a pena provável",
+      "enunciado": "Se a pena eventualmente aplicada permitirá regime aberto, sursis ou pena alternativa, a prisão cautelar é desproporcional.",
+      "polo": "reu",
+      "pecas": [
+        "Pedido de revogação de prisão preventiva",
+        "Habeas corpus"
+      ],
+      "quando_usar": "Imputações de pena baixa (vias de fato, ameaça, lesão leve, resistência) em que a custódia cautelar já dura semanas.",
+      "argumentacao": "A prisão cautelar não pode ser mais severa que a própria pena a ser aplicada em eventual condenação. As imputações — [PREENCHER: tipos e penas cominadas] — permitem, em tese, regime aberto e suspensão condicional da pena, considerando a primariedade do Acusado.\n\nManter o Acusado em regime fechado, em caráter provisório, quando a condenação final não o levaria ao cárcere, viola a proporcionalidade que orienta toda cautelar (artigo 282, II, do Código de Processo Penal). A liberdade, com as medidas do artigo 319, é a resposta adequada.",
+      "fundamentos_legais": [
+        "art. 282, II, do CPP",
+        "art. 313, I, do CPP",
+        "arts. 33, § 2º, c, e 77 do Código Penal"
+      ],
+      "sumulas_temas": [
+        "Súmula 588 do STJ"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Revogação da preventiva por desproporcionalidade",
+        "Substituição por cautelares diversas"
+      ],
+      "provas_necessarias": [
+        "Denúncia ou APFD com a capitulação",
+        "Certidão de antecedentes",
+        "Tempo de prisão já cumprido"
+      ],
+      "riscos_contra_argumentos": [
+        "Em violência doméstica, o art. 313, III, do CPP admite preventiva para garantir protetivas mesmo em crimes de pena baixa.",
+        "Súmula 588 do STJ veda pena restritiva de direitos em crime com violência ou grave ameaça contra a mulher no ambiente doméstico; ajustar o argumento ao sursis."
+      ],
+      "palavras_chave": [
+        "homogeneidade",
+        "proporcionalidade",
+        "pena provável",
+        "art. 282 II CPP",
+        "prisão desproporcional"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-04-22",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Pedido 2.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-007",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Baixa de mandado de prisão, restrição de passaporte e anotações após o encerramento do processo",
+      "enunciado": "Extinto e arquivado o processo, não subsiste mandado de prisão, impedimento de viagem ou restrição cadastral dele originada; cabe ao juízo determinar a baixa no BNMP e oficiar à Polícia Federal.",
+      "polo": "reu",
+      "pecas": [
+        "Pedido de desarquivamento e cancelamento de restrições",
+        "Pedido de tutela de urgência",
+        "Manifestação"
+      ],
+      "quando_usar": "Cliente com processo findo que descobre mandado ativo, alerta de restrição ou bloqueio de passaporte (ex.: ao tentar emitir passaporte na Polícia Federal).",
+      "argumentacao": "O Requerente respondeu à ação penal nº [PREENCHER], que foi extinta por [PREENCHER: fundamento] e arquivada, com trânsito em julgado certificado em [PREENCHER] (DOC[PREENCHER]). Ainda assim, permanecem ativos [PREENCHER: mandado de prisão no BNMP / alerta no sistema da Polícia Federal / restrição de passaporte] (DOC[PREENCHER]).\n\nEncerrada a persecução penal, não há fundamento para qualquer constrição. O artigo 316 do Código de Processo Penal autoriza a revogação da prisão de ofício ou a pedido quando faltar motivo para que subsista; o artigo 289-A impõe o registro e, por consequência, a baixa dos mandados no banco mantido pelo Conselho Nacional de Justiça; e o artigo 320 vincula a retenção de passaporte à tramitação do processo.\n\nO risco é concreto e atual: o Requerente [PREENCHER: esteve na iminência de ser preso / teve a emissão do passaporte negada]. A demora mantém restrição ilegal à liberdade de locomoção, o que justifica a tutela de urgência.",
+      "fundamentos_legais": [
+        "art. 5º, XV, LVII e LXVIII, da Constituição Federal",
+        "art. 1º, III, da Constituição Federal",
+        "arts. 289-A, 316 e 320 do CPP",
+        "Lei 11.419/2006 (virtualização dos autos)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Desarquivamento e virtualização dos autos físicos",
+        "Expedição de contramandado e baixa no BNMP",
+        "Ofício à Polícia Federal para cancelar alerta/restrição de passaporte",
+        "Certidão de inexistência de mandados e restrições"
+      ],
+      "provas_necessarias": [
+        "Certidão de trânsito em julgado/arquivamento",
+        "Print ou documento da Polícia Federal com a restrição",
+        "Consulta ao BNMP"
+      ],
+      "riscos_contra_argumentos": [
+        "Confirmar o motivo da extinção: se houve condenação com pena não cumprida, o mandado pode ser legítimo.",
+        "A peça de 2026 pediu também cancelamento genérico de bloqueios bancários: só pedir o que estiver comprovado nos autos."
+      ],
+      "palavras_chave": [
+        "mandado de prisão",
+        "BNMP",
+        "contramandado",
+        "passaporte",
+        "Polícia Federal",
+        "desarquivamento",
+        "art. 289-A"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-09-16",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DY/Peticao.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DY/Liminar.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-008",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Atuação urgente sem procuração em pedido de liberdade",
+      "enunciado": "A advogada pode atuar sem procuração, afirmando urgência, para requerer a liberdade do cliente, obrigando-se a juntar o instrumento em 15 dias (art. 5º, § 1º, da Lei 8.906/1994).",
+      "polo": "reu",
+      "pecas": [
+        "Pedido de revogação de prisão preventiva",
+        "Habeas corpus",
+        "Manifestação"
+      ],
+      "quando_usar": "Pedidos de liberdade em feriado, fim de semana ou plantão, antes de colher a assinatura do cliente preso.",
+      "argumentacao": "A advogada signatária atua em caráter de urgência, ainda sem o instrumento de procuração, porque a medida pleiteada — [PREENCHER: revogação da prisão/liberdade provisória] — visa resguardar a liberdade do Acusado, e [PREENCHER: o feriado/plantão] inviabiliza a imediata obtenção do mandato.\n\nO artigo 5º, § 1º, da Lei nº 8.906/1994 permite que o advogado, afirmando urgência, atue sem procuração, obrigando-se a apresentá-la no prazo de 15 dias, prorrogável por igual período. A advogada assume esse compromisso e juntará o instrumento no prazo legal.",
+      "fundamentos_legais": [
+        "art. 5º, § 1º, da Lei 8.906/1994",
+        "art. 266 do CPP (constituição de defensor por indicação no interrogatório)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Recebimento da petição independentemente de procuração",
+        "Prazo de 15 dias para juntada do instrumento"
+      ],
+      "provas_necessarias": [
+        "Procuração a ser juntada no prazo"
+      ],
+      "riscos_contra_argumentos": [
+        "Na peça de 22/04/2026 o texto atribuído ao art. 104 'do CPP' e ao art. 5º, § 1º, do Estatuto está trocado (a redação sobre 'evitar preclusão, decadência ou prescrição' é a do art. 104 do CPC). Corrigir antes de reutilizar.",
+        "Habeas corpus dispensa procuração por natureza (qualquer pessoa pode impetrar — art. 654 do CPP)."
+      ],
+      "palavras_chave": [
+        "procuração",
+        "urgência",
+        "art. 5º § 1º Estatuto da OAB",
+        "plantão",
+        "feriado"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-04-22",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Peticao Urgente .docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "A tese é válida, mas a peça-fonte cita dispositivos com redação trocada (art. 104 do CPC atribuído ao CPP). Conferir e corrigir a citação antes de reutilizar."
+    },
+    {
+      "id": "CRIM-009",
+      "area": "criminal",
+      "materia": "Prisão e liberdade",
+      "titulo": "Liberdade provisória em crimes hediondos e tráfico: inconstitucionalidade da vedação abstrata",
+      "enunciado": "A vedação legal abstrata de liberdade provisória (redação original da Lei 8.072/1990 e art. 44 da Lei 11.343/2006) não impede a soltura quando ausentes os requisitos da preventiva.",
+      "polo": "reu",
+      "pecas": [
+        "Pedido de liberdade provisória"
+      ],
+      "quando_usar": "Apenas como referência histórica: hoje o pedido de liberdade em tráfico/hediondo segue os arts. 310, 312 e 319 do CPP, sem necessidade de enfrentar a vedação.",
+      "argumentacao": "A Lei nº 11.464/2007 retirou do artigo 2º, II, da Lei nº 8.072/1990 a vedação de liberdade provisória para os crimes hediondos e equiparados, mantendo apenas a proibição de fiança. A vedação abstrata do artigo 44 da Lei nº 11.343/2006 também não subsiste diante do dever de fundamentação concreta de toda prisão.\n\nAssim, a manutenção da prisão do Requerente depende, como em qualquer crime, da demonstração concreta dos requisitos do artigo 312 do Código de Processo Penal, que não estão presentes: [PREENCHER: primariedade, pequena quantidade, residência e trabalho].",
+      "fundamentos_legais": [
+        "art. 2º, II, da Lei 8.072/1990, com a redação da Lei 11.464/2007",
+        "art. 310 do CPP (redação atual)",
+        "art. 312 do CPP",
+        "art. 5º, LXVI, da Constituição Federal"
+      ],
+      "sumulas_temas": [
+        "Súmula 697 do STF (citada no acervo antigo; perdeu relevância com a Lei 11.464/2007)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Concessão de liberdade provisória, com ou sem cautelares"
+      ],
+      "provas_necessarias": [
+        "APFD",
+        "Certidão de antecedentes",
+        "Comprovantes de residência e trabalho"
+      ],
+      "riscos_contra_argumentos": [
+        "As peças antigas transcrevem a redação revogada do art. 310 do CPP (anterior à Lei 12.403/2011); não reaproveitar.",
+        "O debate sobre a vedação está superado; o foco hoje é a fundamentação concreta da preventiva."
+      ],
+      "palavras_chave": [
+        "liberdade provisória",
+        "hediondo",
+        "tráfico",
+        "Lei 11.464/2007",
+        "art. 44 Lei de Drogas",
+        "vedação abstrata"
+      ],
+      "frequencia": 16,
+      "ultima_utilizacao": "2011-12-16",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Cliente AS/Clientes/Cliente DZ/Liberade provisória Cliente I.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/AÇÕES Criminal/Processo Crime/aCliente EA/Cópia de ped de liber provis Cliente EB.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/AÇÕES Criminal/Processo Crime/aCliente EC/ped de liber prov familia Cliente ED.doc"
+      ],
+      "status": "superada",
+      "observacao_status": "Tese do acervo antigo (2010-2011), anterior à Lei 12.403/2011 e já resolvida pela Lei 11.464/2007 e pela jurisprudência do STF que afastou a vedação abstrata. Usar CRIM-002 a CRIM-005 para pedidos atuais."
+    },
+    {
+      "id": "CRIM-010",
+      "area": "criminal",
+      "materia": "Investigação e prova ilícita",
+      "titulo": "Ilicitude da apreensão de celular sem mandado e do acesso aos dados sem autorização judicial",
+      "enunciado": "Apreensão de aparelho celular fora de flagrante e sem ordem judicial, sem auto de apreensão, torna ilícita a prova e as derivadas (art. 157 do CPP), cabendo habeas corpus para restituição e salvo-conduto.",
+      "polo": "reu",
+      "pecas": [
+        "Habeas corpus preventivo",
+        "Pedido de restituição",
+        "Manifestação no inquérito"
+      ],
+      "quando_usar": "Investigado(a) que teve o celular recolhido pela polícia sem mandado, sem flagrante e sem lavratura de auto de apreensão, com risco de extração de dados.",
+      "argumentacao": "A Paciente figura como investigada no inquérito nº [PREENCHER]. Em [PREENCHER: data], a autoridade policial recolheu seu aparelho celular sem mandado judicial e sem situação de flagrante, e não lavrou auto de apreensão nem forneceu recibo (DOC[PREENCHER]). Até hoje não há nos autos termo de apreensão nem relatório de extração.\n\nA intimidade e o sigilo de dados são garantias do artigo 5º, X e XII, da Constituição Federal. O acesso ao conteúdo de um celular depende de prévia e fundamentada autorização judicial. Sem ela, a prova é ilícita e contamina as que dela derivarem, devendo ser desentranhada (artigo 157 do Código de Processo Penal).\n\nO perigo é atual: a qualquer momento os dados podem ser acessados de forma irreversível. Por isso, pede-se liminar para a restituição imediata do aparelho, a proibição de acesso aos dados até o julgamento e salvo-conduto para que a Paciente não seja submetida a novas medidas invasivas sem a presença de sua advogada.",
+      "fundamentos_legais": [
+        "art. 5º, X, XII, LIV, LV, LVI e LXVIII, da Constituição Federal",
+        "art. 157 do CPP",
+        "arts. 6º, II, e 240 e seguintes do CPP",
+        "arts. 647 e seguintes do CPP",
+        "art. 118 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STF, HC 190.089 (citado na peça de 05/05/2026 — conferir número e teor)"
+      ],
+      "pedidos_tipicos": [
+        "Liminar para restituição do celular e proibição de acesso aos dados",
+        "Salvo-conduto contra novas oitivas/conduções sem a defesa",
+        "Requisição de informações à autoridade coatora",
+        "Concessão da ordem para declarar nula a apreensão e desentranhar a prova"
+      ],
+      "provas_necessarias": [
+        "Declaração da cliente sobre a apreensão (data, local, agentes)",
+        "Prova da ausência de auto de apreensão (certidão, cópia dos autos)",
+        "Comprovante de propriedade do aparelho (nota fiscal)"
+      ],
+      "riscos_contra_argumentos": [
+        "Se o aparelho foi entregue voluntariamente com a senha (como ocorreu no caso-fonte), a polícia alegará consentimento; delimitar que consentimento para entrega não equivale a autorização para extração.",
+        "Conferir na fonte oficial o precedente do STF citado (HC 190.089) antes de reutilizar.",
+        "Habeas corpus contra ato de delegado é dirigido ao juiz de primeiro grau; contra ato do juiz, ao tribunal."
+      ],
+      "palavras_chave": [
+        "apreensão de celular",
+        "prova ilícita",
+        "sigilo de dados",
+        "art. 157 CPP",
+        "habeas corpus preventivo",
+        "salvo-conduto",
+        "frutos da árvore envenenada"
+      ],
+      "frequencia": 5,
+      "ultima_utilizacao": "2026-05-20",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EE/HABEAS CORPUS.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EE/Manifestacao Restituicao de Celular.docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "Tese ativa no escritório, mas o precedente citado (STF, HC 190.089) precisa ser conferido na fonte oficial antes de nova utilização."
+    },
+    {
+      "id": "CRIM-011",
+      "area": "criminal",
+      "materia": "Investigação e prova ilícita",
+      "titulo": "Quebra da cadeia de custódia da prova digital",
+      "enunciado": "Sem auto de apreensão, lacre e registro das condições de coleta (hash), a integridade da prova digital não é demonstrada, violando os arts. 158-A a 158-F do CPP.",
+      "polo": "reu",
+      "pecas": [
+        "Habeas corpus",
+        "Resposta à acusação",
+        "Alegações finais",
+        "Manifestação no inquérito"
+      ],
+      "quando_usar": "Prova extraída de celular, computador, mídia ou objeto apreendido sem documentação de cada etapa (coleta, acondicionamento, lacre, transporte, extração).",
+      "argumentacao": "O Pacote Anticrime (Lei nº 13.964/2019) introduziu nos artigos 158-A a 158-F do Código de Processo Penal o dever de documentar a cadeia de custódia, isto é, a história cronológica do vestígio desde a coleta até o descarte.\n\nNo caso, não há auto de apreensão, termo de lacre, registro do código hash nem relatório da extração de [PREENCHER: aparelho/mídia]. A defesa não tem como verificar se o conteúdo apresentado é o mesmo que estava no aparelho no momento da apreensão.\n\nSem a demonstração da integridade, a prova perde a confiabilidade e não pode fundamentar decisão contra a Acusada. Requer-se o reconhecimento da quebra da cadeia de custódia e o desentranhamento do material, ou, ao menos, que lhe seja negado valor probatório.",
+      "fundamentos_legais": [
+        "arts. 158-A a 158-F do CPP (Lei 13.964/2019)",
+        "art. 157 do CPP",
+        "art. 5º, LV e LVI, da Constituição Federal"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, RHC 158.580 (citado na peça de 05/05/2026 — conferir: o número pode corresponder a precedente sobre outro tema)"
+      ],
+      "pedidos_tipicos": [
+        "Reconhecimento da quebra da cadeia de custódia",
+        "Desentranhamento da prova ou declaração de imprestabilidade",
+        "Requisição de todos os registros de coleta, lacre e extração"
+      ],
+      "provas_necessarias": [
+        "Cópia integral dos autos do inquérito",
+        "Ofício requisitando auto de apreensão, termo de lacre, hash e laudo de extração"
+      ],
+      "riscos_contra_argumentos": [
+        "Parte da jurisprudência trata a quebra da cadeia de custódia como questão de valoração (peso da prova), não de nulidade automática; pedir as duas consequências em ordem subsidiária.",
+        "Conferir o RHC 158.580 antes de citar — há risco de o número não corresponder ao tema."
+      ],
+      "palavras_chave": [
+        "cadeia de custódia",
+        "art. 158-A",
+        "prova digital",
+        "hash",
+        "lacre",
+        "Pacote Anticrime"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-05-20",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EE/HABEAS CORPUS.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/HC/HABEAS_CORPUS.pdf"
+      ],
+      "status": "revisar",
+      "observacao_status": "Precedente citado no material (STJ, RHC 158.580) precisa de conferência; a tese em si é atual."
+    },
+    {
+      "id": "CRIM-012",
+      "area": "criminal",
+      "materia": "Investigação e prova ilícita",
+      "titulo": "Prerrogativas da defesa no inquérito: acesso aos autos e oitiva sem advogada",
+      "enunciado": "É nulo o depoimento do investigado colhido sem a presença da advogada constituída, e a negativa de acesso aos elementos já documentados viola a Súmula Vinculante 14.",
+      "polo": "reu",
+      "pecas": [
+        "Habeas corpus",
+        "Manifestação no inquérito",
+        "Reclamação/representação por violação de prerrogativa"
+      ],
+      "quando_usar": "Cliente ouvido(a) na delegacia sem a advogada já constituída, ou advogada impedida de ver termo de depoimento, auto de apreensão ou outras peças já documentadas.",
+      "argumentacao": "A Paciente foi ouvida em [PREENCHER: data] na unidade policial sem a presença de sua advogada, embora já tivesse defesa constituída. Em seguida, a Impetrante teve negado o acesso ao termo de depoimento e ao [PREENCHER: auto de apreensão] (DOC[PREENCHER]).\n\nO artigo 7º, XXI, da Lei nº 8.906/1994 assegura ao advogado assistir seus clientes investigados durante a apuração, sob pena de nulidade absoluta do interrogatório ou depoimento. O inciso XIV do mesmo artigo garante o exame dos autos de investigação, e a Súmula Vinculante 14 do Supremo Tribunal Federal reconhece o direito de acesso amplo aos elementos de prova já documentados que digam respeito ao exercício do direito de defesa.\n\nA investigação não pode tramitar à margem da defesa técnica. Requer-se o reconhecimento da nulidade do depoimento, com o seu desentranhamento, e a garantia de acesso imediato aos autos.",
+      "fundamentos_legais": [
+        "art. 7º, XIV e XXI, da Lei 8.906/1994",
+        "art. 5º, LIV, LV e LXIII, da Constituição Federal",
+        "art. 14 do CPP"
+      ],
+      "sumulas_temas": [
+        "Súmula Vinculante 14 do STF"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Declaração de nulidade do depoimento colhido sem advogada",
+        "Acesso integral aos elementos já documentados",
+        "Salvo-conduto para que novos atos só ocorram com intimação prévia da defesa"
+      ],
+      "provas_necessarias": [
+        "Procuração com data anterior ao depoimento",
+        "Registro da negativa de acesso (certidão, e-mail, petição protocolada)"
+      ],
+      "riscos_contra_argumentos": [
+        "A Súmula Vinculante 14 não alcança diligências em andamento (ex.: interceptação em curso).",
+        "Se a cliente foi ouvida como testemunha, a polícia alegará que não havia condição de investigada; provar que já era tratada como suspeita."
+      ],
+      "palavras_chave": [
+        "prerrogativas",
+        "Súmula Vinculante 14",
+        "art. 7º XXI Estatuto",
+        "acesso aos autos",
+        "inquérito",
+        "nulidade do depoimento"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-05-05",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EE/HABEAS CORPUS.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EE/COMPLETO/MANIFESTACAO .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-013",
+      "area": "criminal",
+      "materia": "Investigação e prova ilícita",
+      "titulo": "Manifestação defensiva no inquérito: ausência de dolo, falha sistêmica e isonomia com coinvestigado",
+      "enunciado": "Funcionária sem poder decisório cuja conduta se resume a erro administrativo não pode ser tratada como coautora de crime organizado; a defesa requer diligências e a não inclusão na denúncia.",
+      "polo": "reu",
+      "pecas": [
+        "Manifestação defensiva no inquérito com pedido de diligências"
+      ],
+      "quando_usar": "Investigado(a) vinculado(a) ao crime apenas por função subalterna na empresa vítima, sem contato com os executores, e com tratamento desigual em relação a colega na mesma situação.",
+      "argumentacao": "A tese acusatória de que [PREENCHER: cargo e salário da cliente] teria participado de [PREENCHER: crime e valor] desafia a lógica e a experiência comum. A investigada não tinha autonomia gerencial, não tinha acesso ao [PREENCHER: sistema], não participou da [PREENCHER] e não conhecia os demais investigados.\n\nOs depoimentos colhidos confirmam que [PREENCHER: a decisão relevante partiu de terceiro; a falha foi de procedimento inexistente na empresa]. Esquecer de [PREENCHER: enviar um e-mail] é erro administrativo, não dolo. Além disso, o coinvestigado [PREENCHER], na mesma situação, foi [PREENCHER: promovido], o que mostra tratamento desigual e enfraquece a suspeita.\n\nO investigado pode requerer diligências à autoridade (artigo 14 do Código de Processo Penal). A defesa requer a requisição de [PREENCHER: manuais, escalas, registros internos] e, ao final, que a investigada não seja incluída em eventual denúncia, por ausência de justa causa.",
+      "fundamentos_legais": [
+        "art. 14 do CPP",
+        "art. 5º, caput, LIV e LV, da Constituição Federal",
+        "art. 7º, XIV, da Lei 8.906/1994",
+        "art. 18 do Código Penal (dolo)",
+        "art. 395, III, do CPP (como parâmetro de justa causa)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Juntada da manifestação aos autos do inquérito",
+        "Ofício à empresa para apresentação de manuais, escalas, registros internos e documentos funcionais",
+        "Reconhecimento da ausência de dolo e de nexo",
+        "Não inclusão da investigada em eventual denúncia"
+      ],
+      "provas_necessarias": [
+        "Depoimentos já colhidos no inquérito",
+        "Documentos funcionais (cargo, salário, atribuições)",
+        "Extratos bancários compatíveis com a renda",
+        "Auto de busca negativo"
+      ],
+      "riscos_contra_argumentos": [
+        "Os arts. 395 e 397 do CPP tratam de rejeição da denúncia e absolvição sumária; no inquérito, o pedido técnico é de diligências e de arquivamento pelo Ministério Público (art. 28 do CPP), não de absolvição.",
+        "Evitar acusações à empresa vítima sem prova; o tom deve ser firme e documental."
+      ],
+      "palavras_chave": [
+        "inquérito",
+        "diligências",
+        "art. 14 CPP",
+        "ausência de dolo",
+        "isonomia",
+        "manifestação defensiva",
+        "roubo de carga"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-05-29",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EE/COMPLETO/MANIFESTACAO .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-014",
+      "area": "criminal",
+      "materia": "Restituição e constrição de bens",
+      "titulo": "Restituição de bem apreendido que não interessa mais ao processo",
+      "enunciado": "Coisa apreendida deve ser restituída quando não interessa mais ao processo (art. 118 do CPP), sobretudo após trânsito em julgado sem decretação de perdimento.",
+      "polo": "reu",
+      "pecas": [
+        "Pedido de restituição de coisa apreendida",
+        "Manifestação"
+      ],
+      "quando_usar": "Arma, veículo, celular ou outro bem lícito apreendido, com laudo já produzido ou processo encerrado sem perdimento (art. 91, II, do Código Penal).",
+      "argumentacao": "Em [PREENCHER: data], foi apreendido [PREENCHER: bem, marca, série, registro], de propriedade da Requerente, conforme [PREENCHER: documento de propriedade/registro] (DOC[PREENCHER]). A ação penal nº [PREENCHER] transitou em julgado em [PREENCHER] sem decretar o perdimento do bem.\n\nO artigo 118 do Código de Processo Penal só autoriza a retenção da coisa enquanto interessar ao processo. O laudo de [PREENCHER: eficácia/perícia] já foi produzido e o processo terminou: não há interesse probatório nem cautelar. O perdimento do artigo 91, II, do Código Penal recai sobre instrumentos cujo fabrico, uso ou porte constitua fato ilícito e sobre produto ou proveito do crime, o que não é o caso de bem de origem lícita e regularmente registrado.\n\nManter a apreensão, sem sentença que a determine, equivale a confisco sem título. Requer-se a restituição imediata, com expedição de mandado de entrega.",
+      "fundamentos_legais": [
+        "arts. 118, 119 e 120 do CPP",
+        "art. 91, II, do Código Penal",
+        "art. 5º, XXII, XXXVI, XLV e LIV, da Constituição Federal",
+        "Lei 10.826/2003 (quando arma registrada)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STF, HC 91.952/SP e STJ, AgRg no REsp 1.866.444 (citados na peça de 13/05/2026 — conferir: o HC 91.952 é conhecido por tratar de outro tema)"
+      ],
+      "pedidos_tipicos": [
+        "Restituição do bem com expedição de mandado/termo de entrega",
+        "Oitiva do Ministério Público",
+        "Liminar quando houver risco de deterioração"
+      ],
+      "provas_necessarias": [
+        "Documento de propriedade (nota fiscal, CRV, CRAF/SIGMA)",
+        "Certidão de trânsito em julgado e cópia da sentença sem perdimento",
+        "Laudo já produzido"
+      ],
+      "riscos_contra_argumentos": [
+        "Arma de uso restrito: a entrega pode depender de regularidade atual do registro e do Exército; juntar CRAF válido.",
+        "O STF, HC 91.952/SP, citado na peça-fonte, é precedente sobre uso de algemas; retirar ou substituir antes de reutilizar.",
+        "Na peça-fonte, o pedido de restituição foi distribuído como ação autônoma com valor da causa; o rito é incidental (arts. 118 a 120 do CPP)."
+      ],
+      "palavras_chave": [
+        "restituição",
+        "coisa apreendida",
+        "art. 118 CPP",
+        "perdimento",
+        "terceiro de boa-fé",
+        "arma registrada",
+        "CAC"
+      ],
+      "frequencia": 6,
+      "ultima_utilizacao": "2026-05-13",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EF/Peticao Inicial.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EE/Manifestacao Restituicao de Celular.docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "Tese ativa, mas a peça-fonte cita precedentes que precisam ser conferidos (HC 91.952/SP do STF trata de algemas). Corrigir a jurisprudência antes de reutilizar."
+    },
+    {
+      "id": "CRIM-015",
+      "area": "criminal",
+      "materia": "Restituição e constrição de bens",
+      "titulo": "Terceiro de boa-fé: restrição administrativa sem ordem judicial e controle pelo juiz das garantias",
+      "enunciado": "Restrição lançada em cadastro de trânsito sem auto de apreensão nem decisão judicial, sobre bem de terceiro adquirente de boa-fé, deve ser levantada pelo juiz das garantias (art. 3º-B do CPP).",
+      "polo": "reu",
+      "pecas": [
+        "Pedido de liberação de bem/levantamento de restrição",
+        "Manifestação no inquérito"
+      ],
+      "quando_usar": "Veículo do cliente com alerta de 'queixa de estelionato' ou similar no Detran, lançado pela polícia em inquérito do qual ele não é investigado, sem apreensão formal.",
+      "argumentacao": "O veículo [PREENCHER: placa/modelo] está, desde [PREENCHER], com alerta de [PREENCHER] no cadastro do Detran, lançado pela autoridade policial (BO nº [PREENCHER], fl. [PREENCHER]). Não há auto de apreensão, termo de depósito ou decisão judicial que autorize a constrição.\n\nCompete ao juiz das garantias o controle da legalidade da investigação e a salvaguarda dos direitos individuais (artigo 3º-B do Código de Processo Penal). Ninguém será privado de seus bens sem o devido processo legal (artigo 5º, LIV, da Constituição Federal). O Requerente é terceiro de boa-fé e proprietário registral: adquiriu o bem da titular, em ato com firma reconhecida por autenticidade, e pagou o preço (DOC[PREENCHER]). O artigo 120, § 2º, do Código de Processo Penal tutela expressamente a coisa apreendida em poder de terceiro de boa-fé.\n\nO bem não é instrumento nem produto de crime e toda a prova que lhe diz respeito já está documentada. A restrição não serve à investigação e apenas impõe prejuízo a quem nada tem a ver com os fatos. Subsidiariamente, o próprio artigo 120 admite que o bem fique em depósito com o terceiro idôneo, mediante termo de responsabilidade (§§ 4º e 5º).",
+      "fundamentos_legais": [
+        "art. 3º-B do CPP (Lei 13.964/2019)",
+        "arts. 118 e 120, §§ 2º, 4º e 5º, do CPP",
+        "art. 5º, XXII e LIV, da Constituição Federal",
+        "art. 148 do Código Civil",
+        "art. 180, § 3º, do Código Penal (para afastar receptação culposa)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Levantamento da restrição com ofício ao Detran",
+        "Subsidiariamente, depósito do bem com o requerente mediante termo de responsabilidade"
+      ],
+      "provas_necessarias": [
+        "CRV/CRLV em nome do cliente",
+        "ATPV-e com firma reconhecida e ofício do cartório",
+        "Comprovantes de pagamento",
+        "Cópia do inquérito com o lançamento da restrição"
+      ],
+      "riscos_contra_argumentos": [
+        "Se houver dúvida séria sobre a propriedade, o juiz pode remeter a questão ao juízo cível (art. 120, § 4º, do CPP).",
+        "Verificar se o juiz das garantias já foi implantado na comarca; se não, dirigir o pedido ao juízo competente para o inquérito."
+      ],
+      "palavras_chave": [
+        "juiz das garantias",
+        "art. 3º-B",
+        "terceiro de boa-fé",
+        "restrição Detran",
+        "veículo",
+        "art. 120 CPP"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-22",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Liberacao_Moto_Cliente AC.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-016",
+      "area": "criminal",
+      "materia": "Restituição e constrição de bens",
+      "titulo": "Duração desproporcional da constrição na fase investigativa",
+      "enunciado": "Medida constritiva sobre bem na investigação deve observar razoabilidade; se nem o sequestro judicial subsiste além de 60 dias sem ação penal (art. 131, I, do CPP), restrição informal não pode durar indefinidamente.",
+      "polo": "reu",
+      "pecas": [
+        "Pedido de liberação de bem",
+        "Pedido de restituição",
+        "Manifestação no inquérito"
+      ],
+      "quando_usar": "Inquérito prorrogado várias vezes, sem denúncia, com bem do cliente retido ou restrito há meses.",
+      "argumentacao": "O inquérito foi instaurado em [PREENCHER] e já recebeu [PREENCHER] prorrogações, sem previsão de conclusão. A restrição sobre o bem remonta a [PREENCHER], ou seja, perdura há [PREENCHER] meses.\n\nO próprio Código de Processo Penal oferece parâmetro objetivo: o sequestro, medida mais grave e dependente de decisão judicial, deve ser levantado se a ação penal não for intentada em 60 dias (artigo 131, I). Se nem a constrição judicial pode se prolongar indefinidamente, com mais razão não pode subsistir uma restrição lançada sem ordem judicial. A demora estatal não pode recair sobre o titular do bem.",
+      "fundamentos_legais": [
+        "art. 131, I, do CPP",
+        "art. 5º, LIV e LXXVIII, da Constituição Federal"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, 6ª Turma, RMS 68.735, Rel. Des. Convocado Jesuíno Rissato, 2023 (excesso de prazo de medidas assecuratórias)"
+      ],
+      "pedidos_tipicos": [
+        "Levantamento da restrição por excesso de prazo",
+        "Fixação de prazo para conclusão da diligência que justifique a retenção"
+      ],
+      "provas_necessarias": [
+        "Datas de instauração, prorrogações e lançamento da restrição"
+      ],
+      "riscos_contra_argumentos": [
+        "A analogia com o art. 131, I, é argumento de reforço; o tribunal pode afirmar que o prazo não se aplica a apreensão (art. 118).",
+        "Conferir a ementa do RMS 68.735 na fonte oficial antes de transcrever."
+      ],
+      "palavras_chave": [
+        "excesso de prazo",
+        "constrição",
+        "sequestro",
+        "art. 131 CPP",
+        "razoabilidade",
+        "inquérito prorrogado"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-22",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Peticao_Liberacao_Moto_Cliente AC.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-017",
+      "area": "criminal",
+      "materia": "Resposta à acusação",
+      "titulo": "Rejeição parcial da denúncia por falta de justa causa: crime que deixa vestígios sem exame de corpo de delito",
+      "enunciado": "Imputação de crime que deixa vestígios (ex.: dano) sem laudo nem prova da materialidade carece de justa causa (art. 395, III, c/c art. 158 do CPP).",
+      "polo": "reu",
+      "pecas": [
+        "Resposta à acusação"
+      ],
+      "quando_usar": "Denúncia que descreve dano, lesão ou outro crime material sem perícia, sem fotos e sem auto de apreensão, com vestígios que poderiam ter sido periciados.",
+      "argumentacao": "A denúncia imputa ao Acusado o crime de [PREENCHER: dano qualificado], alegando que teria danificado [PREENCHER: bens]. A materialidade de crimes que deixam vestígios é regida pelo artigo 158 do Código de Processo Penal, que exige o exame de corpo de delito, direto ou indireto, e não admite que a confissão o supra.\n\nNos autos não há laudo, fotografia, auto de apreensão nem qualquer prova técnica dos danos. O próprio boletim de ocorrência registra que não houve perícia (DOC/ID [PREENCHER]), e a cota do Ministério Público afirma não haver laudos pendentes.\n\nSem lastro mínimo de materialidade, falta justa causa para a ação penal quanto a esse fato. Requer-se a rejeição da denúncia nesse ponto (artigo 395, III, do Código de Processo Penal) ou a absolvição sumária.",
+      "fundamentos_legais": [
+        "art. 395, III, do CPP",
+        "art. 158 do CPP",
+        "art. 167 do CPP",
+        "arts. 396 e 396-A do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Rejeição da denúncia quanto ao crime sem materialidade",
+        "Subsidiariamente, absolvição sumária ou desclassificação"
+      ],
+      "provas_necessarias": [
+        "Boletim de ocorrência indicando ausência de perícia",
+        "Cota do MP",
+        "Prova de que os bens foram liberados (vestígios não desapareceram)"
+      ],
+      "riscos_contra_argumentos": [
+        "Após o recebimento da denúncia, parte dos juízes entende preclusa a rejeição e só aprecia a tese na sentença; repetir em alegações finais (CRIM-027).",
+        "No caso-fonte, a absolvição sumária foi rejeitada; a tese foi mantida e reforçada na instrução."
+      ],
+      "palavras_chave": [
+        "justa causa",
+        "art. 395 III",
+        "exame de corpo de delito",
+        "art. 158 CPP",
+        "materialidade",
+        "rejeição da denúncia"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-03-20",
+      "fontes": [
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/RESPOSTA A ACUSACAO.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-018",
+      "area": "criminal",
+      "materia": "Resposta à acusação",
+      "titulo": "Absolvição sumária por atipicidade manifesta (art. 397, III, do CPP)",
+      "enunciado": "Quando a própria denúncia e os elementos do inquérito mostram conduta sem dolo ou sem seriedade (ex.: ameaça genérica, vias de fato sem laudo), cabe absolvição sumária.",
+      "polo": "reu",
+      "pecas": [
+        "Resposta à acusação"
+      ],
+      "quando_usar": "Imputações de ameaça, vias de fato, resistência ou qualificadora de gênero em que a atipicidade aparece já nos documentos do inquérito.",
+      "argumentacao": "A resposta à acusação não é peça meramente formal. O artigo 397 do Código de Processo Penal autoriza a absolvição sumária quando o fato narrado evidentemente não constitui crime.\n\nÉ o caso de [PREENCHER: imputação]. Os elementos do próprio inquérito mostram [PREENCHER: que a frase atribuída ao Acusado é genérica / que não há laudo de vias de fato / que não há testemunha independente / que a vítima não demonstrou temor]. Não há promessa séria de mal injusto e grave, nem dolo de intimidar, nem materialidade mínima.\n\nRequer-se, por isso, a absolvição sumária quanto a [PREENCHER], e, subsidiariamente, o prosseguimento com a produção das provas requeridas, arrolando-se desde já as testemunhas [PREENCHER].",
+      "fundamentos_legais": [
+        "arts. 396, 396-A e 397, III, do CPP",
+        "art. 5º, LVII, da Constituição Federal",
+        "art. 147 do Código Penal",
+        "art. 21 do Decreto-Lei 3.688/1941",
+        "art. 329 do Código Penal"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Absolvição sumária (art. 397, III, do CPP)",
+        "Subsidiariamente, desclassificação",
+        "Rol de testemunhas e requerimento de provas"
+      ],
+      "provas_necessarias": [
+        "APFD e depoimentos do inquérito",
+        "Laudo (ou ausência de laudo)",
+        "Declarações de familiares e da vítima"
+      ],
+      "riscos_contra_argumentos": [
+        "A absolvição sumária exige atipicidade evidente; dúvida probatória se resolve na instrução. No caso Cliente X, o juízo rejeitou a absolvição sumária (decisão de 03/09/2026).",
+        "Não esquecer o rol de testemunhas: é o momento preclusivo (art. 396-A do CPP)."
+      ],
+      "palavras_chave": [
+        "absolvição sumária",
+        "art. 397 III",
+        "atipicidade",
+        "resposta à acusação",
+        "rol de testemunhas"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-07-02",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/RESPOSTA A ACUSACAO.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/RESPOSTA A ACUSACAO 2.docx",
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-019",
+      "area": "criminal",
+      "materia": "Resposta à acusação",
+      "titulo": "Requerimento de provas defensivas: depoimento especial de criança e perícia de dinâmica dos fatos",
+      "enunciado": "A defesa pode requerer a oitiva de criança presente aos fatos por depoimento especial (Lei 13.431/2017) e perícia de dinâmica para demonstrar lesão acidental.",
+      "polo": "reu",
+      "pecas": [
+        "Resposta à acusação"
+      ],
+      "quando_usar": "Casos com criança presente no local e versão defensiva de que a vítima se feriu ao intervir em briga entre terceiros.",
+      "argumentacao": "A denúncia menciona a presença de [PREENCHER: filho(a) menor] no local dos fatos. Para que a realidade seja apurada e, ao mesmo tempo, preservada a integridade psicológica da criança, a defesa requer sua oitiva por depoimento especial, conduzido por profissional especializado, em ambiente adequado, na forma da Lei nº 13.431/2017.\n\nA defesa requer ainda perícia de dinâmica dos fatos, para reconstruir a sequência do episódio a partir do local, das lesões registradas e dos relatos, e demonstrar que [PREENCHER: a agressão se deu entre os dois homens e a vítima se feriu ao intervir].",
+      "fundamentos_legais": [
+        "art. 396-A do CPP",
+        "Lei 13.431/2017",
+        "art. 159 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Depoimento especial da criança",
+        "Perícia de dinâmica dos fatos",
+        "Requisição de prontuários médicos de todos os envolvidos"
+      ],
+      "provas_necessarias": [
+        "Fichas de atendimento médico de todos os envolvidos",
+        "Fotografias do local"
+      ],
+      "riscos_contra_argumentos": [
+        "No caso-fonte, o juízo indeferiu o depoimento especial e a perícia de dinâmica (decisão de 03/09/2026). Pedir de forma fundamentada e registrar o indeferimento para eventual nulidade.",
+        "Avaliar com o cliente o risco de a criança confirmar a versão acusatória antes de arrolá-la.",
+        "No processo cível conexo, a defesa se opôs à oitiva da mesma criança: manter coerência estratégica entre os processos."
+      ],
+      "palavras_chave": [
+        "depoimento especial",
+        "Lei 13.431/2017",
+        "perícia de dinâmica",
+        "criança testemunha",
+        "produção de provas"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-03-20",
+      "fontes": [
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/RESPOSTA A ACUSACAO.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-020",
+      "area": "criminal",
+      "materia": "Prova e instrução",
+      "titulo": "Palavra da vítima: especial relevância exige coerência e corroboração",
+      "enunciado": "Em violência doméstica a palavra da vítima tem especial relevância, mas não valor absoluto: relato que muda entre as fases, se agrava com o tempo e não encontra apoio nos laudos não sustenta condenação (art. 386, VII, do CPP).",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Apelação criminal",
+        "Resposta à acusação"
+      ],
+      "quando_usar": "Acusação apoiada essencialmente na palavra da ofendida, com divergências entre BO, delegacia e juízo, ou incompatibilidade com a ficha médica.",
+      "argumentacao": "A defesa reconhece que, nos crimes praticados no ambiente doméstico, a palavra da vítima tem especial relevância. Esse entendimento é correto e protege mulheres que sofrem violência longe de testemunhas. Mas especial relevância não quer dizer valor absoluto: para sustentar condenação, o relato precisa ser firme, coerente ao longo do tempo e confirmado por outras provas.\n\nNo caso, a versão da ofendida se transformou. Na delegacia, disse [PREENCHER: versão 1, com ID e página]; em juízo, [PREENCHER: versão 2]. [PREENCHER: fato novo — ex.: chutes] apareceu pela primeira vez [PREENCHER: tempo] depois dos fatos. E a ficha médica, feita na mesma noite, registra apenas [PREENCHER: lesões], incompatíveis com a agressão narrada (ID [PREENCHER]). O relato não ficou apenas diferente; ficou mais grave a cada vez que foi contado.\n\nHavendo dúvida razoável, ela se resolve a favor do acusado. Impõe-se a absolvição com fundamento no artigo 386, VII, do Código de Processo Penal, ou, ao menos, no inciso V.",
+      "fundamentos_legais": [
+        "art. 386, V e VII, do CPP",
+        "art. 155 do CPP",
+        "art. 5º, LVII, da Constituição Federal"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, AgRg no AgRg no HC 905.556/PR, Rel. Min. Reynaldo Soares da Fonseca, Quinta Turma, j. 11/06/2024, DJe 18/06/2024 (palavra da vítima sem corroboração; in dubio pro reo)"
+      ],
+      "pedidos_tipicos": [
+        "Absolvição (art. 386, VII ou V, do CPP)",
+        "Registro em ata das contradições apontadas na audiência"
+      ],
+      "provas_necessarias": [
+        "Termo de declarações da vítima na delegacia (ID e página)",
+        "Mídia do depoimento judicial",
+        "Fichas médicas e laudos",
+        "Boletim de ocorrência"
+      ],
+      "riscos_contra_argumentos": [
+        "O MP sustentará a especial relevância da palavra da vítima; responder com a prova técnica que a contradiz, não com ataque à vítima.",
+        "Lei Mariana Ferrer (art. 400-A do CPP): não explorar vida pessoal ou conduta moral da vítima; tom respeitoso.",
+        "Não trazer fatos anteriores do relacionamento que não estão na denúncia."
+      ],
+      "palavras_chave": [
+        "palavra da vítima",
+        "in dubio pro reo",
+        "contradições",
+        "art. 386 VII",
+        "corroboração",
+        "violência doméstica"
+      ],
+      "frequencia": 12,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Downloads/DOC01_Alegacoes_Finais_Cliente EH_3.pdf",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/RESPOSTA A ACUSACAO.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-021",
+      "area": "criminal",
+      "materia": "Prova e instrução",
+      "titulo": "Elementos do inquérito não confirmados em juízo e testemunho policial de 'ouvir dizer'",
+      "enunciado": "A condenação não pode se fundar exclusivamente em elementos do inquérito (art. 155 do CPP), nem em depoimento de policial que nada presenciou e apenas repete o que ouviu.",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Apelação criminal",
+        "Requerimento em audiência"
+      ],
+      "quando_usar": "Policiais que chegaram depois dos fatos; testemunha de acusação ausente cujo depoimento policial o MP quer aproveitar; depoimentos policiais com texto idêntico.",
+      "argumentacao": "O policial [PREENCHER: nome], única testemunha ouvida em juízo além da ofendida, não presenciou os fatos: chegou ao local depois e registrou o que lhe foi contado. Seu depoimento é indireto e, por si só, não prova nenhum elemento do crime.\n\nMais: em juízo, sob contraditório, o policial esclareceu que o Acusado [PREENCHER: falou apenas em briga, sem admitir agressão à vítima], o que desmente a afirmação do boletim de ocorrência de que ele teria 'confirmado os fatos'. Os demais elementos em sentido contrário foram colhidos apenas na fase policial, e o artigo 155 do Código de Processo Penal veda que a decisão se funde exclusivamente nos elementos informativos da investigação.\n\nRegistre-se que [PREENCHER: o MP desistiu da oitiva de X / a testemunha Y não foi ouvida]: a acusação abriu mão de produzir em juízo a prova que poderia confirmar sua versão.",
+      "fundamentos_legais": [
+        "art. 155 do CPP",
+        "art. 386, VII, do CPP",
+        "art. 5º, LV, da Constituição Federal"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, HC 978.134/PE (testemunho indireto não comprova elemento do crime — citado no roteiro de 03/11/2026; conferir na fonte oficial)"
+      ],
+      "pedidos_tipicos": [
+        "Oposição, em audiência, ao uso do depoimento policial de testemunha ausente",
+        "Absolvição por insuficiência de prova judicializada"
+      ],
+      "provas_necessarias": [
+        "Depoimentos do APFD (para mostrar textos idênticos)",
+        "Mídia da audiência"
+      ],
+      "riscos_contra_argumentos": [
+        "A jurisprudência admite o depoimento policial como prova válida quando harmônico com outras provas; o ponto é mostrar que ele é indireto e não corroborado.",
+        "Conferir o HC 978.134/PE na fonte oficial (o roteiro cita link de blog)."
+      ],
+      "palavras_chave": [
+        "art. 155 CPP",
+        "testemunho indireto",
+        "ouvir dizer",
+        "depoimento policial",
+        "prova judicializada"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Resumo_e_Pedidos.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-022",
+      "area": "criminal",
+      "materia": "Prova e instrução",
+      "titulo": "Inadmissibilidade da confissão informal aos policiais",
+      "enunciado": "A suposta confissão feita a policiais na abordagem, sem aviso do direito ao silêncio e sem registro formal, é inadmissível como prova.",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Protesto em audiência",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Boletim de ocorrência ou depoimento policial que afirma que o acusado 'confirmou os fatos' no momento da abordagem.",
+      "argumentacao": "O boletim de ocorrência e a denúncia afirmam que o Acusado teria 'confirmado os fatos' aos policiais no momento da abordagem. Essa suposta confissão foi colhida de modo informal, sem aviso do direito ao silêncio (artigo 5º, LXIII, da Constituição Federal) e sem registro.\n\nO Superior Tribunal de Justiça, no AREsp 2.123.334/MG, firmou que a confissão extrajudicial só pode ser admitida quando formal, documentada e prestada em estabelecimento oficial, com as garantias legais. A conversa informal com os policiais não atende a nenhum desses requisitos.\n\nAlém disso, na delegacia, já com a advertência de seus direitos, o Acusado [PREENCHER: negou a agressão à vítima], versão que manteve em juízo. A confissão informal deve ser desconsiderada.",
+      "fundamentos_legais": [
+        "art. 5º, LXIII, da Constituição Federal",
+        "art. 186 do CPP",
+        "arts. 155 e 157 do CPP",
+        "art. 199 do CPP"
+      ],
+      "sumulas_temas": [
+        "STF, Tema 1185 (aviso do direito ao silêncio na abordagem — julgamento pendente, conforme o roteiro de 03/11/2026; conferir andamento)"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, AREsp 2.123.334/MG (confissão extrajudicial: requisitos de formalidade; o roteiro anota aplicação a fatos posteriores a junho/2024)"
+      ],
+      "pedidos_tipicos": [
+        "Protesto em ata contra perguntas sobre a 'confissão' informal",
+        "Desconsideração da confissão informal na sentença"
+      ],
+      "provas_necessarias": [
+        "BO e depoimentos policiais com a menção à confirmação",
+        "Termo de interrogatório policial com a versão do acusado"
+      ],
+      "riscos_contra_argumentos": [
+        "O roteiro registra que as teses do AREsp 2.123.334/MG foram moduladas para fatos posteriores a junho de 2024; conferir a data do fato.",
+        "O Tema 1185 do STF estava pendente; acompanhar o resultado antes de citar como precedente firmado."
+      ],
+      "palavras_chave": [
+        "confissão informal",
+        "direito ao silêncio",
+        "aviso de Miranda",
+        "AREsp 2.123.334",
+        "abordagem policial"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-11-03",
+      "fontes": [
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Resumo_e_Pedidos.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-023",
+      "area": "criminal",
+      "materia": "Prova e instrução",
+      "titulo": "Silêncio seletivo no interrogatório",
+      "enunciado": "O acusado pode responder apenas às perguntas da defesa e silenciar quanto às do juízo e do Ministério Público, sem que isso autorize o encerramento do ato ou prejuízo.",
+      "polo": "reu",
+      "pecas": [
+        "Requerimento em audiência",
+        "Alegações finais"
+      ],
+      "quando_usar": "Interrogatório em que o cliente tem versão a apresentar, mas há temas perigosos que o MP exploraria.",
+      "argumentacao": "O Acusado exercerá o direito ao silêncio quanto às perguntas do Juízo e do Ministério Público e responderá apenas às perguntas da defesa. O direito ao silêncio é garantia constitucional (artigo 5º, LXIII, da Constituição Federal) e o silêncio não importa confissão nem pode ser interpretado em prejuízo da defesa (artigo 186, parágrafo único, do Código de Processo Penal).\n\nO Superior Tribunal de Justiça reconheceu a legitimidade do silêncio seletivo no HC 703.978/SC. Encerrar o interrogatório por esse motivo viola a ampla defesa; caso ocorra, a defesa requer o registro em ata.",
+      "fundamentos_legais": [
+        "art. 5º, LXIII e LV, da Constituição Federal",
+        "arts. 185, 186 e 188 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, HC 703.978/SC (silêncio seletivo)"
+      ],
+      "pedidos_tipicos": [
+        "Consignação em ata do exercício do silêncio seletivo",
+        "Registro em ata de eventual encerramento do interrogatório"
+      ],
+      "provas_necessarias": [
+        "Ata da audiência"
+      ],
+      "riscos_contra_argumentos": [
+        "Alguns juízes resistem; registrar tudo em ata para eventual nulidade.",
+        "Preparar o cliente: a resposta à defesa deve ser coerente com a versão dada na delegacia."
+      ],
+      "palavras_chave": [
+        "silêncio seletivo",
+        "interrogatório",
+        "HC 703.978",
+        "direito ao silêncio",
+        "art. 186 CPP"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-11-03",
+      "fontes": [
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Resumo_e_Pedidos.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-024",
+      "area": "criminal",
+      "materia": "Prova e instrução",
+      "titulo": "Condução técnica da audiência de instrução: requerimentos, protestos e registro em ata",
+      "enunciado": "A advogada deve requerer oitiva separada, registrar contradições e indeferimentos, controlar perguntas fora da denúncia (art. 400-A) e pedir memoriais (art. 403, § 3º), preservando nulidades.",
+      "polo": "ambos",
+      "pecas": [
+        "Roteiro de audiência",
+        "Requerimentos orais em audiência",
+        "Alegações finais"
+      ],
+      "quando_usar": "Toda audiência de instrução criminal (defesa ou assistência de acusação).",
+      "argumentacao": "Na abertura da audiência, requer-se que as vítimas sejam ouvidas separadamente, sem que uma assista ao depoimento da outra, e que as testemunhas não assistam aos depoimentos anteriores (artigo 210 do Código de Processo Penal). Se a ofendida pedir a retirada do acusado (artigo 217), a defesa não se opõe, mas requer que o motivo conste do termo.\n\nAs partes perguntam diretamente, e o juiz complementa (artigo 212). Toda divergência entre o depoimento em juízo e o prestado na delegacia deve ser registrada: 'Requer que conste em ata que a depoente, na fase policial (ID [PREENCHER]), declarou [PREENCHER], divergindo do que afirma hoje'. Perguntas sobre fatos alheios à denúncia ou que ofendam a dignidade da vítima são vedadas (artigo 400-A) e devem ser objeto de protesto. Pergunta indeferida pelo juiz deve constar da ata com o indeferimento.\n\nAo final, as diligências do artigo 402 só cabem se a necessidade surgir da instrução, e, diante da complexidade, requer-se a substituição dos debates por memoriais escritos (artigo 403, § 3º).",
+      "fundamentos_legais": [
+        "arts. 201, 203, 204, 208, 210, 212, 214, 217, 400, 400-A, 401, 402 e 403 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Oitiva separada de vítimas e testemunhas",
+        "Registro de contradições e de perguntas indeferidas em ata",
+        "Contradita de testemunha (art. 214)",
+        "Memoriais escritos em 5 dias (art. 403, § 3º)"
+      ],
+      "provas_necessarias": [
+        "Cópia impressa dos depoimentos policiais com os trechos marcados",
+        "Fichas médicas e BO"
+      ],
+      "riscos_contra_argumentos": [
+        "Testemunha de defesa que afirma o que não viu perde credibilidade e pode responder por falso testemunho (art. 342 do CP): orientar a falar apenas do que sabe.",
+        "Perguntas abertas à vítima ampliam a narrativa; preferir perguntas fechadas.",
+        "Roteiros do acervo antigo (2018) usam perguntas extensas e repetitivas; adotar a técnica atual de 'travar e confrontar'."
+      ],
+      "palavras_chave": [
+        "audiência de instrução",
+        "art. 212 CPP",
+        "art. 400-A",
+        "Lei Mariana Ferrer",
+        "contradita",
+        "memoriais",
+        "registro em ata"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-11-03",
+      "fontes": [
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Resumo_e_Pedidos.docx",
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Dra Cliente AX/Doutora Cliente CV/ROTEIRO DEFENSIVO Cliente EJ/ROTEIRO DEFENSIVO Cliente EJ FATO II.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-025",
+      "area": "criminal",
+      "materia": "Prova e instrução",
+      "titulo": "Impugnação de declarações escritas de testemunhas e contradita",
+      "enunciado": "Declarações escritas e padronizadas não substituem o testemunho oral (art. 204 do CPP); testemunha com vínculo ou interesse deve ser contraditada e ouvida como informante (art. 214).",
+      "polo": "ambos",
+      "pecas": [
+        "Requerimento em audiência",
+        "Alegações finais/debates orais"
+      ],
+      "quando_usar": "A parte contrária junta formulários assinados por moradores, vizinhos ou familiares, ou arrola testemunhas com vínculo de amizade, trabalho ou interesse.",
+      "argumentacao": "Requer-se que as declarações de fls. [PREENCHER] não sejam valoradas como prova testemunhal. O depoimento deve ser prestado oralmente, não sendo permitido trazê-lo por escrito (artigo 204 do Código de Processo Penal). São formulários padronizados, unilaterais, sem contraditório, assinados entre [PREENCHER] e [PREENCHER], e nenhum dos declarantes afirma ter presenciado os fatos.\n\nQuanto à testemunha [PREENCHER], apresenta-se contradita (artigo 214): [PREENCHER: vínculo — atua na administração ligada ao réu / pressionou a vítima a assinar documento]. Requer-se que seja ouvida, se for o caso, como informante, sem compromisso.",
+      "fundamentos_legais": [
+        "arts. 202, 203, 204, 208 e 214 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Desconsideração das declarações escritas como prova testemunhal",
+        "Contradita e oitiva como informante",
+        "Conferência de documento de identidade da testemunha"
+      ],
+      "provas_necessarias": [
+        "Cópia das declarações com datas",
+        "Prova do vínculo da testemunha com a parte"
+      ],
+      "riscos_contra_argumentos": [
+        "Declarações escritas podem ser admitidas como prova documental de valor reduzido; o pedido é de que não valham como testemunho.",
+        "A contradita deve ser feita antes do compromisso da testemunha."
+      ],
+      "palavras_chave": [
+        "art. 204 CPP",
+        "declarações escritas",
+        "contradita",
+        "art. 214 CPP",
+        "informante",
+        "testemunha"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-19",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EK/Roteiro_Audiencia_19-10-2026_Cliente EI.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-026",
+      "area": "criminal",
+      "materia": "Prova e instrução",
+      "titulo": "Preservação e juntada de prova digital (links de mídia, prints e ata notarial)",
+      "enunciado": "Prova digital deve ser juntada de forma íntegra e acessível; falha técnica dos links justifica nova juntada ou depósito físico da mídia, em respeito ao contraditório.",
+      "polo": "ambos",
+      "pecas": [
+        "Manifestação de juntada de mídia",
+        "Queixa-crime",
+        "Notícia-crime"
+      ],
+      "quando_usar": "Prova de crimes contra a honra, ameaça ou perseguição por WhatsApp, Instagram, TikTok, áudios e vídeos.",
+      "argumentacao": "A [PREENCHER: Querelante/Autora] instruiu a inicial com links de mídias (áudios, imagens e vídeos) hospedados em plataforma de armazenamento. Após o protocolo, [PREENCHER: X] links passaram a apresentar erro de acesso no sistema eletrônico, por falha técnica alheia à vontade da parte.\n\nPara assegurar o contraditório e a paridade de armas, requer-se a desconsideração dos links inoperantes e a juntada dos novos endereços, abaixo indicados, previamente testados. Subsidiariamente, requer-se autorização para o depósito físico da mídia em cartório, com termo de entrega.",
+      "fundamentos_legais": [
+        "art. 5º, LV, da Constituição Federal",
+        "art. 231 do CPP",
+        "art. 4º, § 1º, da Lei 11.419/2006",
+        "art. 384 do CPC, por analogia (ata notarial)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Desconsideração dos links inoperantes e juntada de novos",
+        "Depósito físico de mídia (pendrive) em cartório",
+        "Lavratura de ata notarial do conteúdo"
+      ],
+      "provas_necessarias": [
+        "Ata notarial das publicações e conversas",
+        "Arquivos originais com metadados",
+        "Prints com data, hora e identificação do perfil"
+      ],
+      "riscos_contra_argumentos": [
+        "Links de nuvem podem ser alterados depois do protocolo; preferir ata notarial e arquivos anexados ao processo.",
+        "Prints isolados são frequentemente impugnados; reforçar com ata notarial ou perícia."
+      ],
+      "palavras_chave": [
+        "prova digital",
+        "links",
+        "mídia",
+        "ata notarial",
+        "prints",
+        "Google Drive",
+        "depósito de mídia"
+      ],
+      "frequencia": 8,
+      "ultima_utilizacao": "2026-05-14",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/queixa crime/manifestacao link.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/INDENIZACAO /manifestacao link 3docx.pdf",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/QUEIXA CRIME .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-027",
+      "area": "criminal",
+      "materia": "Prova e instrução",
+      "titulo": "Materialidade: crime que deixa vestígios exige exame de corpo de delito",
+      "enunciado": "Se os vestígios não desapareceram e a perícia era possível, a falta do exame impede a condenação; a prova testemunhal só supre o exame quando os vestígios desaparecem (arts. 158 e 167 do CPP).",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Apelação criminal",
+        "Resposta à acusação"
+      ],
+      "quando_usar": "Dano, lesão corporal, incêndio, arrombamento etc. sem laudo, com bens liberados aos donos no mesmo dia.",
+      "argumentacao": "O crime de [PREENCHER: dano] deixa vestígios. Por isso, o artigo 158 do Código de Processo Penal exige o exame de corpo de delito, direto ou indireto, e não admite que a confissão o supra.\n\nNos autos não há perícia. O boletim de ocorrência registra que [PREENCHER: a perícia não compareceu e não foi possível definir a gravidade do dano]. [PREENCHER: Os bens foram liberados no mesmo dia e permaneceram com seus donos.] Os vestígios não desapareceram: a perícia era possível e simplesmente não foi feita. Por isso, não se aplica a exceção do artigo 167, que só admite a prova testemunhal quando os vestígios desaparecem.\n\nHá ainda [PREENCHER: dúvida sobre a propriedade do bem — o BO registra como proprietário terceiro nunca ouvido]. Impõe-se a absolvição com fundamento no artigo 386, II, do Código de Processo Penal, ou, ao menos, no inciso VII.",
+      "fundamentos_legais": [
+        "arts. 158 e 167 do CPP",
+        "art. 386, II e VII, do CPP",
+        "art. 163 do Código Penal"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Absolvição por ausência de prova da existência do fato (art. 386, II)",
+        "Subsidiariamente, absolvição por insuficiência de provas (art. 386, VII)"
+      ],
+      "provas_necessarias": [
+        "BO com registro de ausência de perícia",
+        "Documento de propriedade do bem (CRLV) divergente da denúncia",
+        "Cota do MP sobre laudos"
+      ],
+      "riscos_contra_argumentos": [
+        "O MP pode sustentar que fotos e depoimentos suprem a perícia (exame indireto); mostrar que nem fotos existem.",
+        "Em lesão corporal, o prontuário médico pode ser aceito como exame indireto."
+      ],
+      "palavras_chave": [
+        "materialidade",
+        "exame de corpo de delito",
+        "art. 158",
+        "art. 167",
+        "dano",
+        "vestígios"
+      ],
+      "frequencia": 8,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Downloads/DOC01_Alegacoes_Finais_Cliente EH_3.pdf",
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-028",
+      "area": "criminal",
+      "materia": "Violência doméstica (Lei Maria da Penha)",
+      "titulo": "Afastamento do § 13 do art. 129 do CP e da Lei Maria da Penha: violência não dirigida à mulher",
+      "enunciado": "O § 13 do art. 129 do CP (Lei 14.994/2024) exige lesão contra a mulher por razões da condição do sexo feminino; se o alvo era outro homem e a mulher foi atingida acidentalmente na confusão, não incide a qualificadora (art. 73 do CP).",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Resposta à acusação",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Briga entre homens (ex.: ex-marido e atual companheiro) em que a mulher se feriu ao intervir, sem prova de golpe dirigido a ela.",
+      "argumentacao": "A Lei Maria da Penha é uma conquista importante e deve ser aplicada com rigor sempre que houver violência contra a mulher. Justamente por isso, não pode ser usada para fatos que não se encaixam nela.\n\nO artigo 129, § 13, do Código Penal, com a redação da Lei nº 14.994/2024, exige que a lesão seja praticada contra a mulher por razões da condição do sexo feminino, nos termos do § 1º do artigo 121-A. Não basta que a pessoa ferida seja mulher: é preciso que ela seja o alvo e que a violência seja dirigida a ela. No caso, o alvo do Acusado era [PREENCHER]; o motivo era [PREENCHER]; a briga foi entre dois homens. Se houve contato com a ofendida, foi acidental, quando ela se colocou no meio da confusão.\n\nSe algum golpe dirigido a [PREENCHER] atingiu a ofendida, aplica-se o artigo 73 do Código Penal (erro na execução): responde-se como se o crime tivesse sido praticado contra a pessoa visada, consideradas as condições desta (artigo 20, § 3º). Sem dolo dirigido à mulher, não há como reconhecer o § 13 nem o contexto do artigo 7º, I, da Lei nº 11.340/2006.",
+      "fundamentos_legais": [
+        "art. 129, § 13, do Código Penal (redação da Lei 14.994/2024)",
+        "art. 121-A, § 1º, do Código Penal",
+        "arts. 20, § 3º, e 73 do Código Penal",
+        "arts. 5º e 7º, I, da Lei 11.340/2006"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Afastamento da qualificadora do § 13 e da Lei 11.340/2006",
+        "Desclassificação para lesão corporal simples (art. 129, caput) ou vias de fato",
+        "Absolvição por falta de dolo quanto à mulher"
+      ],
+      "provas_necessarias": [
+        "Fichas médicas de todos os envolvidos (mesma noite)",
+        "Depoimentos sobre a dinâmica (quem partiu para cima de quem)",
+        "Decisão da audiência de custódia descrevendo a briga",
+        "Interrogatório coerente desde o APFD"
+      ],
+      "riscos_contra_argumentos": [
+        "Parte da jurisprudência presume a motivação de gênero quando a violência ocorre no âmbito doméstico ou em relação íntima de afeto; demonstrar com fatos que a mulher não era o alvo.",
+        "A tese do art. 73 pressupõe admitir golpe contra o homem: alinhar com o cliente e manter coerência com o interrogatório."
+      ],
+      "palavras_chave": [
+        "art. 129 § 13",
+        "Lei 14.994/2024",
+        "razões da condição do sexo feminino",
+        "erro na execução",
+        "art. 73 CP",
+        "Lei Maria da Penha",
+        "desclassificação"
+      ],
+      "frequencia": 11,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Resumo_e_Pedidos.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-029",
+      "area": "criminal",
+      "materia": "Violência doméstica (Lei Maria da Penha)",
+      "titulo": "Desclassificação para lesão simples ou contravenção de vias de fato",
+      "enunciado": "Lesões apenas avermelhadas, sem ofensa relevante à integridade corporal, não configuram lesão qualificada; no máximo, vias de fato (art. 21 do Decreto-Lei 3.688/1941) ou lesão simples.",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Resposta à acusação",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Subsidiariamente à absolvição, quando o laudo/ficha médica registra apenas marcas leves ou nenhuma lesão.",
+      "argumentacao": "Subsidiariamente, caso Vossa Excelência entenda que houve contato físico relevante com a ofendida, requer-se o afastamento do § 13 do artigo 129 do Código Penal, com enquadramento, no máximo, na contravenção de vias de fato (artigo 21 do Decreto-Lei nº 3.688/1941).\n\nA ficha de atendimento registra apenas [PREENCHER: lesões avermelhadas / escoriações em braço e pé], sem sangramento, corte ou hematoma (ID [PREENCHER]). Essas marcas não demonstram ofensa relevante à integridade corporal e são incompatíveis com a agressão narrada por um homem do porte do Acusado.",
+      "fundamentos_legais": [
+        "art. 21 do Decreto-Lei 3.688/1941",
+        "art. 129, caput, do Código Penal",
+        "art. 383 do CPP (emendatio libelli)"
+      ],
+      "sumulas_temas": [
+        "Súmula 536 do STJ"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Desclassificação para vias de fato ou para lesão corporal simples"
+      ],
+      "provas_necessarias": [
+        "Ficha de atendimento/laudo do IML",
+        "Fotografias"
+      ],
+      "riscos_contra_argumentos": [
+        "Mesmo na desclassificação para vias de fato, se mantido o contexto doméstico contra a mulher, continuam vedados os institutos da Lei 9.099/1995 (art. 41 da Lei 11.340/2006 e Súmula 536 do STJ).",
+        "Laudo que registre lesão, ainda que leve, dificulta a tese de vias de fato."
+      ],
+      "palavras_chave": [
+        "vias de fato",
+        "desclassificação",
+        "lesão leve",
+        "art. 21 LCP",
+        "lesão simples"
+      ],
+      "frequencia": 7,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Downloads/DOC01_Alegacoes_Finais_Cliente EH_3.pdf",
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-030",
+      "area": "criminal",
+      "materia": "Violência doméstica (Lei Maria da Penha)",
+      "titulo": "Lesão em briga entre homens parentes: fora do § 9º do art. 129 e da Lei Maria da Penha, com direito aos benefícios da Lei 9.099/1995",
+      "enunciado": "Afastada a Lei Maria da Penha, a lesão leve contra homem (primo, sem convivência) é infração de menor potencial ofensivo; havendo desclassificação ou procedência parcial, cabe vista ao MP para suspensão condicional do processo (Súmula 337 do STJ).",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Quando a defesa admite a briga com outro homem e busca limitar a responsabilidade à lesão leve, fora do contexto doméstico.",
+      "argumentacao": "A defesa é honesta com o juízo. Houve uma briga entre o Acusado e [PREENCHER], e ele assumiu isso desde a delegacia. Se alguma responsabilidade penal deve ser reconhecida, ela se limita à lesão corporal leve do artigo 129, caput, do Código Penal (detenção de três meses a um ano).\n\nEssa conduta não tem relação com a Lei Maria da Penha: a vítima é um homem e a briga nasceu de conflito entre os dois. Também não se aplica o § 9º do artigo 129, pois [PREENCHER: primo] não está entre as pessoas ali previstas e não havia relação de convivência.\n\nAfastada a Lei nº 11.340/2006, a lesão leve passa a ser infração de menor potencial ofensivo (artigo 61 da Lei nº 9.099/1995), de ação pública condicionada à representação (artigo 88), e sua pena mínima permite a suspensão condicional do processo (artigo 89). Nos termos da Súmula 337 do Superior Tribunal de Justiça, é cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva. Requer-se, nesse caso, vista ao Ministério Público antes da sentença.",
+      "fundamentos_legais": [
+        "art. 129, caput e § 9º, do Código Penal",
+        "arts. 61, 88 e 89 da Lei 9.099/1995",
+        "art. 41 da Lei 11.340/2006",
+        "art. 383 do CPP"
+      ],
+      "sumulas_temas": [
+        "Súmula 337 do STJ",
+        "Súmula 536 do STJ (vedação dos institutos da Lei 9.099/1995 na Lei Maria da Penha)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Reconhecimento apenas da lesão leve contra o homem, sem Lei Maria da Penha",
+        "Vista ao MP para proposta de suspensão condicional do processo",
+        "Verificação da representação da vítima (art. 88 da Lei 9.099/1995)"
+      ],
+      "provas_necessarias": [
+        "Prova do parentesco e da ausência de convivência",
+        "Certidão de antecedentes (requisitos do art. 89)"
+      ],
+      "riscos_contra_argumentos": [
+        "Se a lesão contra o homem não foi capitulada na denúncia, o juiz pode aplicar o art. 383 do CPP; preparar a tese de agressões recíprocas.",
+        "ANPP, transação e suspensão são vedados enquanto mantido o contexto de violência contra a mulher (art. 28-A, § 2º, IV, do CPP; art. 41 da Lei 11.340/2006)."
+      ],
+      "palavras_chave": [
+        "Súmula 337",
+        "suspensão condicional do processo",
+        "menor potencial ofensivo",
+        "art. 89 Lei 9.099",
+        "lesão leve",
+        "art. 129 § 9º"
+      ],
+      "frequencia": 5,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Downloads/DOC01_Alegacoes_Finais_Cliente EH_3.pdf",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-031",
+      "area": "criminal",
+      "materia": "Violência doméstica (Lei Maria da Penha)",
+      "titulo": "Ameaça: ausência de promessa séria de mal injusto e grave",
+      "enunciado": "Frase genérica, dita em estado de ira, dirigida a homem ou já sob custódia policial, sem anunciar mal determinado, não configura ameaça; e o § 1º do art. 147 do CP só incide quando o crime é contra a mulher por razões da condição do sexo feminino.",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Resposta à acusação",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Imputação de ameaça apoiada em 'xingamentos e ameaças' genéricos, sem palavras concretas, ou em frase dita a outro homem; também ameaça a criança sem corroboração.",
+      "argumentacao": "O crime de ameaça exige a promessa séria de um mal injusto e grave, capaz de causar real temor. Não há nos autos uma única palavra concreta dirigida à ofendida [PREENCHER: ou à criança]: há apenas a afirmação genérica de 'xingamentos e ameaças', sem conteúdo e sem confirmação por testemunha.\n\nA única frase concreta atribuída ao Acusado é '[PREENCHER]' (ID [PREENCHER]). Ela foi dirigida a [PREENCHER: um homem], e não à ofendida; segundo a própria vítima, foi dita [PREENCHER: durante a condução à delegacia], já com o Acusado sob custódia e sem possibilidade de cumprir mal algum; e não anuncia mal determinado. É desabafo em estado de raiva, não promessa séria. [PREENCHER, se for o caso: a postura posterior da vítima, que pediu a revogação das protetivas, é incompatível com temor real.]\n\nPor não ter sido dirigida à mulher, a frase também não poderia atrair o § 1º do artigo 147 do Código Penal. Requer-se a absolvição com fundamento no artigo 386, III, do Código de Processo Penal, ou, ao menos, no inciso VII.",
+      "fundamentos_legais": [
+        "art. 147, caput e § 1º, do Código Penal (Lei 14.994/2024)",
+        "art. 386, III e VII, do CPP",
+        "art. 397, III, do CPP (na resposta à acusação)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Absolvição pela atipicidade (art. 386, III)",
+        "Subsidiariamente, absolvição por insuficiência de prova (art. 386, VII)",
+        "Afastamento do § 1º do art. 147"
+      ],
+      "provas_necessarias": [
+        "Termos de declaração com as palavras exatas atribuídas",
+        "Relatório policial (ex.: delegado que não indiciou por ameaça)",
+        "Manifestações posteriores da vítima"
+      ],
+      "riscos_contra_argumentos": [
+        "O MP dirá que ameaça é crime formal e dispensa temor efetivo; responder que a seriedade e a idoneidade da promessa são exigidas pelo tipo.",
+        "Fora do contexto de gênero, a ameaça depende de representação; verificar decadência."
+      ],
+      "palavras_chave": [
+        "ameaça",
+        "art. 147",
+        "promessa séria",
+        "mal injusto e grave",
+        "art. 147 § 1º",
+        "ameaça a criança",
+        "atipicidade"
+      ],
+      "frequencia": 10,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/RESPOSTA A ACUSACAO.docx",
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-032",
+      "area": "criminal",
+      "materia": "Violência doméstica (Lei Maria da Penha)",
+      "titulo": "Conflito episódico entre irmãos adultos sem relação de dominação: intervenção mínima",
+      "enunciado": "Discussão isolada entre irmãos adultos, sem violência física comprovada, sem controle familiar ou subordinação, não deve ser tratada com o rigor reservado à violência de gênero.",
+      "polo": "reu",
+      "pecas": [
+        "Resposta à acusação",
+        "Alegações finais"
+      ],
+      "quando_usar": "Denúncia sob o rito da Lei Maria da Penha envolvendo irmão e irmã adultos, em imóvel de terceiro (ex.: mãe), sem histórico de violência.",
+      "argumentacao": "A aplicação da Lei nº 11.340/2006 visa proteger a mulher em situação de vulnerabilidade, objetivo que a defesa respeita. Justamente por isso, ela não pode ser banalizada para alcançar discussões domésticas em que não houve violência física nem psicológica comprovada.\n\nNo caso, [PREENCHER: o imóvel pertence à genitora; a irmã sempre teve livre acesso; nunca houve tentativa de expulsão nem ambiente de controle]. Os demais irmãos e a mãe, presentes ao fato, negam agressão (DOC[PREENCHER]). O que os autos revelam é um conflito episódico entre irmãos adultos, por motivo [PREENCHER: banal], e não violência estrutural de gênero.",
+      "fundamentos_legais": [
+        "arts. 5º e 7º da Lei 11.340/2006",
+        "art. 5º, LVII, da Constituição Federal",
+        "art. 386, VII, do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Absolvição por insuficiência de provas",
+        "Afastamento do rito e dos efeitos da Lei 11.340/2006"
+      ],
+      "provas_necessarias": [
+        "Declarações dos familiares presentes",
+        "Prova da propriedade do imóvel",
+        "Laudo (ou ausência de laudo)"
+      ],
+      "riscos_contra_argumentos": [
+        "O STJ admite a aplicação da Lei Maria da Penha a violência entre irmãos no âmbito familiar, independentemente de coabitação; a tese precisa de fatos concretos e não pode soar como negação da proteção legal.",
+        "Usar com moderação; o argumento central deve ser probatório (CRIM-020 e CRIM-031)."
+      ],
+      "palavras_chave": [
+        "irmãos",
+        "conflito familiar",
+        "intervenção mínima",
+        "banalização",
+        "Lei Maria da Penha",
+        "âmbito familiar"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-07-02",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/RESPOSTA A ACUSACAO.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-033",
+      "area": "criminal",
+      "materia": "Crimes em espécie",
+      "titulo": "Resistência: reação passiva à contenção sem dolo de impedir ato legal",
+      "enunciado": "Reação instintiva ou passiva à contenção física, no calor de um conflito familiar, sem violência ou ameaça deliberada contra os agentes, não configura resistência (art. 329 do CP).",
+      "polo": "reu",
+      "pecas": [
+        "Resposta à acusação",
+        "Alegações finais",
+        "Habeas corpus"
+      ],
+      "quando_usar": "Imputação de resistência acessória a ocorrência doméstica, com descrição genérica de 'oposição' à abordagem.",
+      "argumentacao": "O crime de resistência exige oposição à execução de ato legal mediante violência ou ameaça ao funcionário (artigo 329 do Código Penal), com dolo de impedir o ato.\n\nNo caso, [PREENCHER: o Acusado estava em estado de exaltação emocional decorrente da discussão familiar e reagiu de forma passiva à contenção física]. Não há descrição de golpe, ameaça ou violência dirigida aos policiais, nem lesão neles registrada. A irregularidade de postura diante da abordagem não pode contaminar a análise dos demais fatos, sob pena de punir o Acusado por seu comportamento momentâneo.",
+      "fundamentos_legais": [
+        "art. 329 do Código Penal",
+        "art. 386, III e VII, do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Absolvição quanto à resistência"
+      ],
+      "provas_necessarias": [
+        "Depoimentos dos policiais",
+        "Laudos dos policiais (ou ausência)"
+      ],
+      "riscos_contra_argumentos": [
+        "Se houver laudo de lesão em policial, a tese perde força; avaliar confissão parcial e pena mínima.",
+        "Resistência à prisão em flagrante legítima é crime ainda que o agente se julgue inocente do fato principal."
+      ],
+      "palavras_chave": [
+        "resistência",
+        "art. 329",
+        "abordagem policial",
+        "dolo",
+        "contenção física"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-07-02",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/RESPOSTA A ACUSACAO.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Habeas Corpus- Cliente DV .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-034",
+      "area": "criminal",
+      "materia": "Violência doméstica (Lei Maria da Penha)",
+      "titulo": "Revogação ou flexibilização de medidas protetivas a pedido da vítima",
+      "enunciado": "Quando a própria vítima, de forma livre, comparece em juízo para pedir a revogação das protetivas e não há mais coabitação, o juízo deve reavaliar a necessidade das medidas.",
+      "polo": "reu",
+      "pecas": [
+        "Manifestação",
+        "Pedido de revogação de medidas protetivas"
+      ],
+      "quando_usar": "Vítima que procura o fórum para pedir revogação das protetivas, com mudança de endereço e reconciliação familiar comprovadas.",
+      "argumentacao": "A vítima compareceu espontaneamente ao fórum em [PREENCHER] para solicitar a revogação das medidas protetivas, declarando que não tem temor em relação ao Requerente (DOC[PREENCHER]). Em nova declaração de próprio punho, esclareceu que [PREENCHER: estava em estado emocional fragilizado no dia do fato] e que o Requerente não representa risco à sua vida ou integridade.\n\nAlém disso, a vítima mudou de endereço (ID [PREENCHER]) e as partes não residem mais no mesmo imóvel. As medidas protetivas vigoram enquanto persistir o risco (artigo 19, § 6º, da Lei nº 11.340/2006). Cessado o risco, pela palavra da própria ofendida e pelos fatos objetivos, impõe-se a revogação ou, ao menos, a flexibilização das medidas.",
+      "fundamentos_legais": [
+        "art. 19, §§ 3º e 6º, da Lei 11.340/2006",
+        "art. 22 da Lei 11.340/2006"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Revogação das medidas protetivas",
+        "Subsidiariamente, redução da distância/flexibilização para contato familiar"
+      ],
+      "provas_necessarias": [
+        "Termo de comparecimento da vítima ou certidão do fórum",
+        "Declaração da vítima",
+        "Comprovante de nova residência"
+      ],
+      "riscos_contra_argumentos": [
+        "O juízo costuma ouvir a vítima pessoalmente, sem a presença do acusado, antes de revogar; preparar a cliente-vítima para a audiência se for o caso.",
+        "Qualquer contato antes da revogação formal configura descumprimento (art. 24-A da Lei 11.340/2006): orientar o cliente a manter distância até a decisão."
+      ],
+      "palavras_chave": [
+        "medidas protetivas",
+        "revogação",
+        "art. 19 Lei Maria da Penha",
+        "pedido da vítima",
+        "art. 24-A"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-05-05",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Manifestacao 1.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Peticao Urgente .docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente DV/Pedido 2.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-035",
+      "area": "criminal",
+      "materia": "Violência doméstica (Lei Maria da Penha)",
+      "titulo": "Pedido de medidas protetivas de urgência em favor da ofendida",
+      "enunciado": "Havendo violência doméstica e familiar, a ofendida pode requerer diretamente as medidas do art. 22 da Lei 11.340/2006, que independem de inquérito, ação penal ou boletim de ocorrência (art. 19, § 5º).",
+      "polo": "autor",
+      "pecas": [
+        "Pedido de medidas protetivas de urgência"
+      ],
+      "quando_usar": "Cliente vítima de violência física, psicológica, moral ou patrimonial por parceiro, ex-parceiro ou familiar, com risco atual.",
+      "argumentacao": "A Requerente é vítima de violência [PREENCHER: física/psicológica/moral/patrimonial] praticada pelo Requerido, [PREENCHER: vínculo], conforme [PREENCHER: BO, prints, áudios, laudos] (DOC[PREENCHER]). O episódio mais recente ocorreu em [PREENCHER], e as condutas são reiteradas.\n\nAs medidas protetivas de urgência são concedidas independentemente da tipificação penal, do ajuizamento de ação penal ou cível, da existência de inquérito ou do registro de boletim de ocorrência (artigo 19, § 5º, da Lei nº 11.340/2006), e vigoram enquanto persistir o risco (§ 6º). O risco é concreto: [PREENCHER].\n\nRequer-se a concessão imediata do afastamento do Requerido do lar, da proibição de aproximação da ofendida, de seus familiares e testemunhas, com distância mínima de [PREENCHER] metros, e da proibição de contato por qualquer meio, inclusive redes sociais e interposta pessoa (artigo 22, II e III).",
+      "fundamentos_legais": [
+        "arts. 5º, 7º, 18, 19 e 22 da Lei 11.340/2006",
+        "art. 24-A da Lei 11.340/2006 (crime de descumprimento)",
+        "arts. 297, 536 e 537 do CPC (multa)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Afastamento do lar",
+        "Proibição de aproximação com distância mínima",
+        "Proibição de contato por qualquer meio",
+        "Proibição de frequentar lugares",
+        "Fixação de multa por descumprimento",
+        "Comunicação à ofendida dos atos processuais"
+      ],
+      "provas_necessarias": [
+        "Boletim de ocorrência (se houver)",
+        "Prints, áudios e vídeos",
+        "Laudos ou fichas médicas",
+        "Testemunhas"
+      ],
+      "riscos_contra_argumentos": [
+        "A multa civil é complementar: o descumprimento já é crime (art. 24-A), o que deve ser explicado à cliente.",
+        "Pedido muito amplo (ex.: proibir menção nas redes) pode ser indeferido; fundamentar cada medida."
+      ],
+      "palavras_chave": [
+        "medidas protetivas de urgência",
+        "art. 22 Lei Maria da Penha",
+        "afastamento do lar",
+        "proibição de contato",
+        "violência doméstica"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2025-08-15",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/PDF/2025/Peticao Inicial-1.pdf",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/AÇÕES Criminal/Cliente BL dentista/cautelar Cliente EL.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-036",
+      "area": "criminal",
+      "materia": "Crimes em espécie",
+      "titulo": "Dano qualificado: a violência deve ser o meio do dano; desclassificado, o dano simples exige queixa",
+      "enunciado": "A qualificadora do art. 163, parágrafo único, I, do CP exige violência ou grave ameaça como meio para causar o dano; afastada, o dano simples é de ação privada (art. 167) e, sem queixa em seis meses, extingue-se a punibilidade pela decadência.",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Resposta à acusação",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Denúncia de dano qualificado em que os danos ocorreram antes ou independentemente da violência contra a pessoa.",
+      "argumentacao": "A qualificadora do inciso I do parágrafo único do artigo 163 do Código Penal exige que a violência à pessoa ou a grave ameaça seja o meio usado para causar o dano. Não basta que os fatos tenham ocorrido no mesmo contexto.\n\nPela própria narrativa da ofendida, [PREENCHER: o barulho de vidro quebrado veio antes da entrada na casa e da briga] (ID [PREENCHER]). A violência, portanto, não foi o meio do dano. Quanto aos objetos da casa, foram quebrados durante a luta corporal, sem dolo específico de danificar.\n\nAfastada a qualificadora, resta o dano simples (artigo 163, caput), que somente se procede mediante queixa (artigo 167). Nenhuma queixa foi oferecida no prazo de seis meses (artigo 103), o que impõe o reconhecimento da decadência e a extinção da punibilidade (artigo 107, IV, do Código Penal).",
+      "fundamentos_legais": [
+        "art. 163, caput e parágrafo único, I, do Código Penal",
+        "art. 167 do Código Penal",
+        "arts. 103 e 107, IV, do Código Penal",
+        "art. 38 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Afastamento da qualificadora",
+        "Desclassificação para dano simples",
+        "Extinção da punibilidade pela decadência"
+      ],
+      "provas_necessarias": [
+        "Depoimento da vítima com a ordem cronológica dos fatos",
+        "Data do fato e ausência de queixa"
+      ],
+      "riscos_contra_argumentos": [
+        "Há julgados do TJMG admitindo a qualificadora quando tudo ocorre no mesmo contexto de violência; enfrentar com a ordem dos fatos.",
+        "Se o bem danificado for público ou de concessionária, o dano é de ação pública."
+      ],
+      "palavras_chave": [
+        "dano qualificado",
+        "art. 163",
+        "desclassificação",
+        "dano simples",
+        "ação privada",
+        "decadência",
+        "art. 167 CP"
+      ],
+      "frequencia": 6,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Resumo_e_Pedidos.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-037",
+      "area": "criminal",
+      "materia": "Crimes em espécie",
+      "titulo": "Agressões recíprocas e legítima defesa do acusado",
+      "enunciado": "Quando não é possível determinar quem iniciou as agressões e o acusado também saiu ferido, a dúvida sobre a autoria e sobre a legítima defesa leva à absolvição ou, ao menos, à atenuação.",
+      "polo": "reu",
+      "pecas": [
+        "Resposta à acusação",
+        "Alegações finais",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Briga com lesões dos dois lados, testemunhas que relatam provocação ou ataque da suposta vítima.",
+      "argumentacao": "Na hipótese de se entender pela existência de lesão dolosa, o que se admite apenas para argumentar, é imperioso considerar que a briga foi recíproca. [PREENCHER: A vítima partiu em direção ao Acusado (APFD, p. X)], e o Acusado também saiu ferido, conforme a ficha de atendimento ([PREENCHER: lesão], ID [PREENCHER]).\n\nQuando não é possível determinar quem iniciou as agressões, ou se houve legítima defesa (artigo 25 do Código Penal), a dúvida se resolve a favor do acusado (artigo 386, VI e VII, do Código de Processo Penal). No mínimo, o contexto de provocação deve ser considerado na dosimetria.",
+      "fundamentos_legais": [
+        "art. 25 do Código Penal",
+        "art. 386, VI e VII, do CPP",
+        "art. 65, III, c, do Código Penal (violenta emoção provocada por ato injusto da vítima)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Absolvição por legítima defesa ou dúvida sobre ela",
+        "Subsidiariamente, atenuação da pena"
+      ],
+      "provas_necessarias": [
+        "Ficha médica do acusado",
+        "Fotografias das lesões do acusado",
+        "Testemunhas da dinâmica"
+      ],
+      "riscos_contra_argumentos": [
+        "A legítima defesa exige meio moderado e agressão atual; se o acusado foi à casa da vítima 'tirar satisfação', o MP sustentará que ele provocou o conflito.",
+        "Não sustentar ao mesmo tempo 'não estive lá' e 'agi em legítima defesa'."
+      ],
+      "palavras_chave": [
+        "agressões recíprocas",
+        "lesão recíproca",
+        "legítima defesa",
+        "art. 25 CP",
+        "dúvida",
+        "briga"
+      ],
+      "frequencia": 19,
+      "ultima_utilizacao": "2026-03-20",
+      "fontes": [
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/RESPOSTA A ACUSACAO .docx",
+        "~/Downloads/04 DOCUMENTOS/PDF/2026/RESPOSTA A ACUSACAO.pdf",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/Dra Cliente AX/Doutora Cliente CV/Escritorio/CRIMINAL/Resposta à acusação/Resposta Cliente EM.doc"
+      ],
+      "status": "ativa",
+      "observacao_status": "Consolidada com a resposta à acusação de 2019 do acervo antigo (legítima defesa em agressões mútuas)."
+    },
+    {
+      "id": "CRIM-038",
+      "area": "criminal",
+      "materia": "Dosimetria e pena",
+      "titulo": "Pedidos subsidiários de pena: mínimo legal, confissão, regime aberto, sursis, detração e recurso em liberdade",
+      "enunciado": "Em caso de condenação, a defesa pede pena-base no mínimo (art. 59 favorável), atenuante da confissão (art. 65, III, d), regime aberto, sursis (art. 77), detração (art. 42 do CP e art. 387, § 2º, do CPP) e direito de recorrer em liberdade.",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Apelação criminal",
+        "Debates orais"
+      ],
+      "quando_usar": "Sempre, como capítulo subsidiário final, ressalvando que se admite 'apenas por cautela'.",
+      "argumentacao": "Apenas para o caso de condenação, o que se admite somente por cautela, a defesa requer a fixação da pena-base no mínimo legal, por serem favoráveis todas as circunstâncias do artigo 59 do Código Penal: o Acusado é primário, tem bons antecedentes (ID [PREENCHER]), [PREENCHER] anos, trabalha como [PREENCHER] e nunca havia sido preso.\n\nRequer-se o reconhecimento da atenuante da confissão espontânea (artigo 65, III, 'd', do Código Penal) quanto a [PREENCHER: fato admitido], a fixação do regime aberto, a suspensão condicional da pena (artigo 77), presentes todos os seus requisitos, e o cômputo do período de prisão em flagrante, tanto na pena (detração, artigo 42 do Código Penal) quanto na fixação do regime inicial (artigo 387, § 2º, do Código de Processo Penal).\n\nPor fim, requer-se o direito de recorrer em liberdade, uma vez que o Acusado respondeu a todo o processo solto e compareceu a todos os atos.",
+      "fundamentos_legais": [
+        "arts. 33, § 2º, c, 42, 59, 65, III, d, e 77 do Código Penal",
+        "art. 387, § 1º e § 2º, do CPP"
+      ],
+      "sumulas_temas": [
+        "Súmula 588 do STJ (vedação de substituição por restritivas de direitos em crime com violência ou grave ameaça contra a mulher no ambiente doméstico)",
+        "Súmula 231 do STJ (atenuante não reduz a pena abaixo do mínimo)"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Pena-base no mínimo",
+        "Atenuante da confissão",
+        "Regime aberto",
+        "Sursis",
+        "Detração",
+        "Recorrer em liberdade"
+      ],
+      "provas_necessarias": [
+        "Certidão de antecedentes",
+        "Comprovantes de trabalho",
+        "Período de prisão provisória"
+      ],
+      "riscos_contra_argumentos": [
+        "Em violência doméstica contra a mulher com violência ou grave ameaça, não cabe substituição por pena restritiva (Súmula 588 do STJ): pedir sursis, não restritiva.",
+        "Confissão parcial só gera atenuante se utilizada na sentença; manter coerência com a tese absolutória."
+      ],
+      "palavras_chave": [
+        "dosimetria",
+        "pena mínima",
+        "confissão espontânea",
+        "regime aberto",
+        "sursis",
+        "detração",
+        "recorrer em liberdade"
+      ],
+      "frequencia": 8,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Downloads/DOC01_Alegacoes_Finais_Cliente EH_3.pdf",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Resumo_e_Pedidos.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-039",
+      "area": "criminal",
+      "materia": "Dosimetria e pena",
+      "titulo": "Reparação mínima (art. 387, IV, do CPP): sem prova do valor, não há indenização material",
+      "enunciado": "O valor mínimo de reparação exige pedido expresso e prova do prejuízo material; em violência doméstica o dano moral mínimo pode ser fixado sem instrução específica (Tema 983 do STJ), mas deve ser módico.",
+      "polo": "reu",
+      "pecas": [
+        "Alegações finais",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Denúncia com pedido genérico de reparação, sem orçamento, nota ou perícia, e com prejuízo 'a apurar em liquidação'.",
+      "argumentacao": "Quanto ao pedido de reparação de danos (artigo 387, IV, do Código de Processo Penal), a denúncia limitou-se a requerer, de forma genérica, a reparação dos danos causados. Não indicou valor, não especificou dano moral e afirmou que o prejuízo material seria 'apurado em liquidação própria'.\n\nNão há perícia, orçamento, nota fiscal ou qualquer documento sobre o prejuízo material. Sem prova, não há como fixar valor mínimo. Quanto ao dano moral, caso se entenda cabível, que seja fixado em valor mínimo, compatível com [PREENCHER: a extensão das lesões] e com a condição econômica do Acusado. Para os fatos que não envolvem violência doméstica contra a mulher, não se aplica a presunção do Tema 983 do Superior Tribunal de Justiça.",
+      "fundamentos_legais": [
+        "art. 387, IV, do CPP",
+        "art. 63, parágrafo único, do CPP",
+        "art. 944 do Código Civil"
+      ],
+      "sumulas_temas": [
+        "STJ, Tema 983 (dano moral mínimo em violência doméstica contra a mulher, com pedido expresso, independentemente de instrução específica)"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, REsp 1.643.051 (paradigma do Tema 983)",
+        "STJ, REsp 1.986.672 e REsp 2.217.743 (citados nas alegações finais de 09/11/2026 sobre fixação de danos morais fora da violência doméstica — conferir teor)"
+      ],
+      "pedidos_tipicos": [
+        "Afastamento da indenização por danos materiais por falta de prova",
+        "Dano moral, se fixado, em valor mínimo"
+      ],
+      "provas_necessarias": [
+        "Denúncia (forma do pedido)",
+        "Ausência de orçamentos/notas nos autos",
+        "Prova da condição econômica do acusado"
+      ],
+      "riscos_contra_argumentos": [
+        "Em violência doméstica contra a mulher, havendo pedido expresso, o STJ dispensa prova específica do dano moral (Tema 983).",
+        "Conferir o teor dos REsp 1.986.672 e 2.217.743 antes de transcrever."
+      ],
+      "palavras_chave": [
+        "reparação mínima",
+        "art. 387 IV",
+        "Tema 983",
+        "dano moral",
+        "dano material",
+        "valor mínimo"
+      ],
+      "frequencia": 8,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Downloads/DOC01_Alegacoes_Finais_Cliente EH_3.pdf",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-040",
+      "area": "criminal",
+      "materia": "Dosimetria e pena",
+      "titulo": "Assistência de acusação: maus antecedentes, reincidência e vedação de benefícios",
+      "enunciado": "Condenações anteriores agravam a pena-base (maus antecedentes, sem limite temporal — Tema 150 do STF) e geram reincidência se não decorridos 5 anos da extinção (art. 64, I), vedando substituição e sursis (arts. 44 e 77).",
+      "polo": "autor",
+      "pecas": [
+        "Debates orais/memoriais do assistente de acusação",
+        "Apelação do assistente"
+      ],
+      "quando_usar": "Réu com condenações definitivas anteriores, especialmente por crimes violentos.",
+      "argumentacao": "O Réu possui condenações definitivas anteriores por [PREENCHER] (fls. [PREENCHER]). A pena da última condenação foi extinta em [PREENCHER]; como não se passaram cinco anos até o novo fato, em [PREENCHER], há reincidência (artigos 61, I, 63 e 64, I, do Código Penal). As demais condenações, ainda que mais antigas, configuram maus antecedentes, pois o período depurador do artigo 64, I, não se aplica aos antecedentes (Supremo Tribunal Federal, Tema 150, RE 593.818).\n\nCom violência ou grave ameaça e reincidência em crime doloso, não cabe substituição por penas restritivas de direitos (artigo 44, I e II) nem suspensão condicional da pena (artigo 77, I). O regime inicial deve observar o artigo 33, § 2º, considerada a reincidência. A assistência requer a fixação da pena-base acima do mínimo, o reconhecimento da agravante e a vedação dos benefícios.",
+      "fundamentos_legais": [
+        "arts. 33, 44, I e II, 59, 61, I, 63, 64, I, e 77, I, do Código Penal",
+        "art. 268 do CPP"
+      ],
+      "sumulas_temas": [
+        "STF, Tema 150 (RE 593.818): período depurador não se aplica aos maus antecedentes"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Pena-base acima do mínimo pelos maus antecedentes",
+        "Reconhecimento da reincidência",
+        "Vedação de substituição e de sursis",
+        "Regime inicial compatível"
+      ],
+      "provas_necessarias": [
+        "Folha de antecedentes e certidões de objeto e pé com datas de trânsito e extinção"
+      ],
+      "riscos_contra_argumentos": [
+        "Não usar a mesma condenação como mau antecedente e como reincidência (bis in idem).",
+        "Atos infracionais e processos sem trânsito não servem como maus antecedentes."
+      ],
+      "palavras_chave": [
+        "maus antecedentes",
+        "reincidência",
+        "Tema 150",
+        "período depurador",
+        "assistente de acusação",
+        "dosimetria"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-19",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Downloads/CRIMINAL/DOC02_Denuncia_Audiencias_Memoriais_MP.pdf"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-041",
+      "area": "criminal",
+      "materia": "Assistência de acusação",
+      "titulo": "Reparação mínima individualizada por vítima e manutenção de proibição de contato",
+      "enunciado": "O assistente deve pedir valor mínimo de reparação separado para cada vítima (art. 387, IV, do CPP), com base em pedido expresso submetido ao contraditório, e a manutenção de cautelar de afastamento.",
+      "polo": "autor",
+      "pecas": [
+        "Debates orais/memoriais do assistente",
+        "Requerimento em audiência"
+      ],
+      "quando_usar": "Ação penal com mais de uma vítima, com pedido de reparação do MP fixado de forma global.",
+      "argumentacao": "O Ministério Público formulou na denúncia pedido expresso de reparação mínima (artigo 387, IV, do Código de Processo Penal), que foi submetido ao contraditório. A assistência requer que o valor seja fixado de forma individual para cada vítima: [PREENCHER: vítima 1] — [PREENCHER] salários mínimos; [PREENCHER: vítima 2] — [PREENCHER] salários mínimos, considerando [PREENCHER: lesões, dias de afastamento do trabalho, gastos, mudança de rotina por medo].\n\nRequer-se, ainda, a manutenção da proibição de aproximação e de contato com as vítimas (artigo 319, III, do Código de Processo Penal), diante de [PREENCHER: exibição de arma após o registro da ocorrência / antecedentes], e a comunicação às vítimas dos atos processuais (artigo 201, § 2º). A sentença condenatória também constituirá título para a liquidação e execução no cível (artigo 63).",
+      "fundamentos_legais": [
+        "art. 387, IV, do CPP",
+        "arts. 63, 201, § 2º, 282 e 319, III, do CPP",
+        "art. 268 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Fixação de valor mínimo de reparação por vítima",
+        "Manutenção de proibição de contato/aproximação",
+        "Comunicação das vítimas sobre os atos processuais"
+      ],
+      "provas_necessarias": [
+        "Laudo do IML",
+        "Comprovantes de gastos e de dias de trabalho perdidos",
+        "Relato da mudança de rotina"
+      ],
+      "riscos_contra_argumentos": [
+        "Sem pedido expresso na denúncia (ou do assistente antes da instrução), o juiz não pode fixar reparação; verificar o pedido logo na habilitação.",
+        "Valor elevado demais pode ser reduzido; fundamentar com fatos."
+      ],
+      "palavras_chave": [
+        "reparação mínima",
+        "assistente de acusação",
+        "art. 387 IV",
+        "valor por vítima",
+        "medida cautelar",
+        "art. 201 § 2º"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-19",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EK/Roteiro_Audiencia_19-10-2026_Cliente EI.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-042",
+      "area": "criminal",
+      "materia": "Assistência de acusação",
+      "titulo": "Habilitação como assistente de acusação e apelação supletiva",
+      "enunciado": "O ofendido pode intervir como assistente do MP em todos os termos da ação pública (arts. 268 a 273 do CPP) e apelar supletivamente se o MP não recorrer (art. 598).",
+      "polo": "autor",
+      "pecas": [
+        "Pedido de habilitação como assistente de acusação",
+        "Apelação do assistente"
+      ],
+      "quando_usar": "Cliente vítima em ação penal pública que quer acompanhar a instrução, perguntar às testemunhas, pedir reparação e recorrer.",
+      "argumentacao": "[PREENCHER: nome das vítimas], ofendidos no processo em epígrafe, por sua advogada (procuração anexa, DOC01), requerem a habilitação como assistentes de acusação, nos termos dos artigos 268 e 269 do Código de Processo Penal, ouvido previamente o Ministério Público (artigo 272).\n\nAdmitida a assistência, compete aos assistentes propor meios de prova, requerer perguntas às testemunhas, aditar o libelo e os articulados, participar dos debates e arrazoar recursos (artigo 271). Caso o Ministério Público não recorra da sentença, os assistentes poderão apelar supletivamente (artigo 598).",
+      "fundamentos_legais": [
+        "arts. 268, 269, 271, 272 e 273 do CPP",
+        "art. 598 do CPP",
+        "art. 82, § 1º, da Lei 9.099/1995 (prazo de apelação no JECRIM)",
+        "art. 10, § 2º, da Lei 8.906/1994 (atuação em outra seccional)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Habilitação como assistente de acusação",
+        "Oitiva do Ministério Público",
+        "Intimação da assistência para todos os atos"
+      ],
+      "provas_necessarias": [
+        "Procuração das vítimas",
+        "Documentos de identidade"
+      ],
+      "riscos_contra_argumentos": [
+        "Há entendimento de que o assistente só é admitido após o recebimento da denúncia; se o juiz adiar, reiterar logo após o recebimento.",
+        "O assistente recebe a causa no estado em que se acha (art. 269 do CPP).",
+        "Atuação habitual em outra seccional exige inscrição suplementar acima de cinco causas por ano (art. 10, § 2º, da Lei 8.906/1994)."
+      ],
+      "palavras_chave": [
+        "assistente de acusação",
+        "habilitação",
+        "art. 268 CPP",
+        "art. 598 CPP",
+        "apelação supletiva",
+        "vítima"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-10-19",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EK/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EK/Roteiro_Audiencia_Instrucao_Cliente EN.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-043",
+      "area": "criminal",
+      "materia": "Assistência de acusação",
+      "titulo": "Representação da vítima dispensa forma rígida: BO no prazo afasta a decadência",
+      "enunciado": "A representação nos crimes de ação pública condicionada não exige forma especial; o registro do BO, o pedido de exame e as declarações no prazo demonstram a vontade da vítima (STJ, AgRg no HC 1.005.298/SP).",
+      "polo": "autor",
+      "pecas": [
+        "Debates orais do assistente",
+        "Manifestação contra preliminar de decadência"
+      ],
+      "quando_usar": "Defesa alega decadência por ausência de termo formal de representação em lesão leve ou ameaça.",
+      "argumentacao": "A representação dispensa forma rígida: basta que a vítima manifeste, de modo inequívoco, a vontade de ver o autor processado. [PREENCHER: nome] registrou o boletim de ocorrência no mesmo dia dos fatos, submeteu-se a exame de corpo de delito, prestou declarações e assinou a ocorrência (fls. [PREENCHER]). Em audiência, ratificou sua vontade.\n\nO Superior Tribunal de Justiça reconhece que o boletim de ocorrência registrado no prazo vale como representação (6ª Turma, AgRg no HC 1.005.298/SP, j. 03/09/2025). Não há decadência. E, oferecida a denúncia, a representação é irretratável (artigo 25 do Código de Processo Penal e artigo 102 do Código Penal).",
+      "fundamentos_legais": [
+        "arts. 24, 25, 38 e 39 do CPP",
+        "arts. 102 e 103 do Código Penal",
+        "art. 88 da Lei 9.099/1995"
+      ],
+      "sumulas_temas": [
+        "Súmula 542 do STJ"
+      ],
+      "jurisprudencia_citada": [
+        "STJ, 6ª Turma, AgRg no HC 1.005.298/SP, rel. Otávio de Almeida Toledo, j. 03/09/2025 (BO como representação)"
+      ],
+      "pedidos_tipicos": [
+        "Rejeição da preliminar de decadência",
+        "Ratificação da representação em audiência"
+      ],
+      "provas_necessarias": [
+        "BO com data",
+        "Requisição de exame no IML",
+        "Termo de declarações"
+      ],
+      "riscos_contra_argumentos": [
+        "Em violência doméstica, a renúncia à representação só vale perante o juiz, em audiência especial (art. 16 da Lei 11.340/2006); a lesão corporal nesse contexto é de ação incondicionada (Súmula 542 do STJ).",
+        "Orientar a vítima a confirmar em juízo que sempre quis o processo."
+      ],
+      "palavras_chave": [
+        "representação",
+        "decadência",
+        "boletim de ocorrência",
+        "AgRg no HC 1.005.298",
+        "ação pública condicionada",
+        "irretratabilidade"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-19",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EK/Roteiro_Audiencia_19-10-2026_Cliente EI.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-044",
+      "area": "criminal",
+      "materia": "Assistência de acusação",
+      "titulo": "Afastamento da legítima defesa alegada pelo réu e legítima defesa de terceiro da vítima",
+      "enunciado": "Não há legítima defesa de quem iniciou a agressão, usou meio desproporcional (ex.: 'mata-leão') ou agrediu quando o perigo já havia cessado; a vítima que golpeia o agressor para salvar o companheiro age em legítima defesa de terceiro (art. 25 do CP).",
+      "polo": "autor",
+      "pecas": [
+        "Debates orais/memoriais do assistente",
+        "Contrarrazões de apelação"
+      ],
+      "quando_usar": "Réu que alega ter apenas 'imobilizado' a vítima e invoca agressões mútuas.",
+      "argumentacao": "A legítima defesa exige agressão injusta, atual ou iminente, repelida com uso moderado dos meios necessários (artigo 25 do Código Penal). Nada disso está presente. A testemunha [PREENCHER], compromissada e sem interesse, afirma que o Réu iniciou as agressões. O próprio Réu admite que 'imobilizou' a vítima, e o vídeo gravado por ele registra '[PREENCHER]'.\n\nO golpe de estrangulamento ('mata-leão') é meio desproporcional e potencialmente letal. A segunda agressão ocorreu [PREENCHER: do lado de fora], quando já não havia agressão a repelir. O laudo do IML confirma as lesões da vítima (fls. [PREENCHER]), e o Réu não apresentou lesão documentada.\n\nQuanto à vítima [PREENCHER], que golpeou o Réu com [PREENCHER] para que ele soltasse o companheiro, agiu em legítima defesa de terceiro, expressamente prevista no artigo 25 ('direito seu ou de outrem').",
+      "fundamentos_legais": [
+        "art. 25 do Código Penal",
+        "art. 129, caput, do Código Penal",
+        "art. 158 do CPP (laudo)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Afastamento da excludente",
+        "Condenação nos termos da denúncia"
+      ],
+      "provas_necessarias": [
+        "Laudo do IML",
+        "Vídeo e transcrição",
+        "Depoimento de testemunha presencial",
+        "Ausência de exame de lesão no réu"
+      ],
+      "riscos_contra_argumentos": [
+        "Testemunha que relata 'troca de socos' na segunda briga pode sustentar agressões mútuas; alinhar a versão dos clientes antes da audiência.",
+        "Menção no laudo a objeto (ex.: garrafa) deve ser esclarecida com o cliente antes de perguntada."
+      ],
+      "palavras_chave": [
+        "legítima defesa",
+        "assistente de acusação",
+        "mata-leão",
+        "meio desproporcional",
+        "legítima defesa de terceiro",
+        "art. 25 CP"
+      ],
+      "frequencia": 1,
+      "ultima_utilizacao": "2026-10-19",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EK/Roteiro_Audiencia_19-10-2026_Cliente EI.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-045",
+      "area": "criminal",
+      "materia": "Juizado Especial Criminal",
+      "titulo": "Composição civil dos danos no JECRIM e seus efeitos",
+      "enunciado": "Nos crimes de ação privada ou pública condicionada de menor potencial ofensivo, o acordo civil homologado vale como título executivo e implica renúncia ao direito de queixa ou representação (art. 74 da Lei 9.099/1995).",
+      "polo": "ambos",
+      "pecas": [
+        "Audiência preliminar",
+        "Queixa-crime",
+        "Roteiro de audiência"
+      ],
+      "quando_usar": "Audiência preliminar ou de instrução no JECRIM; definir antes com o cliente se aceita acordo e o valor mínimo.",
+      "argumentacao": "Tratando-se de infração de menor potencial ofensivo (artigo 61 da Lei nº 9.099/1995), a audiência preliminar deve oportunizar a composição dos danos civis (artigos 72 e 79). O acordo homologado tem eficácia de título executivo no juízo cível competente (artigo 74, caput) e, nos crimes de ação privada ou pública condicionada, acarreta a renúncia ao direito de queixa ou de representação (artigo 74, parágrafo único).\n\n[PREENCHER — se representa a vítima: a proposta mínima aceitável é de R$ [PREENCHER] para cada vítima, acrescida de obrigações de não fazer (não se aproximar, não abordar, não frequentar [PREENCHER]), com multa por descumprimento.] [PREENCHER — se representa o autor do fato: a composição encerra o procedimento e evita a ação penal.]",
+      "fundamentos_legais": [
+        "arts. 60, 61, 72, 74, 76 e 79 da Lei 9.099/1995"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Designação de audiência preliminar (art. 72)",
+        "Homologação de composição civil com obrigações de fazer/não fazer e multa"
+      ],
+      "provas_necessarias": [
+        "Estimativa de danos (gastos, dias de trabalho perdidos)"
+      ],
+      "riscos_contra_argumentos": [
+        "A composição homologada extingue a punibilidade quanto à vítima que a celebrou: cada vítima decide por si.",
+        "Não se aplica no âmbito da Lei Maria da Penha (art. 41 da Lei 11.340/2006).",
+        "Na ação pública condicionada, depois de oferecida a denúncia a representação é irretratável; o acordo previsto no art. 79 é a última janela."
+      ],
+      "palavras_chave": [
+        "composição civil",
+        "JECRIM",
+        "art. 74 Lei 9.099",
+        "audiência preliminar",
+        "renúncia à representação",
+        "acordo"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-10-19",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx",
+        "~/Downloads/04 DOCUMENTOS/WORD/EXCELENTÍSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA CRIMINAL DA COMARCA DE Cliente D, ESTADO DE Cliente CQ.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EO/NOTICIA CRIMINIS c.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-046",
+      "area": "criminal",
+      "materia": "Queixa-crime e crimes contra a honra",
+      "titulo": "Difamação e injúria: tipicidade e concurso de crimes",
+      "enunciado": "Imputar fato determinado ofensivo à reputação configura difamação (art. 139); atribuir qualidades negativas que ofendem dignidade e decoro configura injúria (art. 140); atingidas honra objetiva e subjetiva, aplica-se o concurso (arts. 69 ou 70 do CP).",
+      "polo": "autor",
+      "pecas": [
+        "Queixa-crime"
+      ],
+      "quando_usar": "Cliente ofendida por publicações em redes sociais ou mensagens com fatos desabonadores e xingamentos.",
+      "argumentacao": "A Querelada publicou em [PREENCHER: rede social], em [PREENCHER: data], texto afirmando que a Querelante [PREENCHER: fato determinado], imputação concreta que atinge sua reputação no meio social e familiar. É difamação: 'difamar alguém, imputando-lhe fato ofensivo à sua reputação' (artigo 139 do Código Penal).\n\nNa mesma manifestação, chamou a Querelante de '[PREENCHER: termos]'. Não se trata de narrativa de fato, mas de ofensa pessoal à dignidade e ao decoro: injúria (artigo 140). Os prints e a ata notarial registram o conteúdo integral (DOC[PREENCHER]).\n\nForam atingidas a honra objetiva e a honra subjetiva da vítima, bens jurídicos distintos. Requer-se a condenação pelos dois crimes, com aplicação do concurso material (artigo 69) ou, subsidiariamente, formal (artigo 70).",
+      "fundamentos_legais": [
+        "arts. 139 e 140 do Código Penal",
+        "arts. 69 e 70 do Código Penal",
+        "art. 41 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Recebimento da queixa e citação da querelada",
+        "Condenação pelos arts. 139 e 140",
+        "Fixação de valor mínimo de reparação (art. 387, IV, do CPP)"
+      ],
+      "provas_necessarias": [
+        "Ata notarial das publicações/mensagens",
+        "Prints com data, hora e perfil",
+        "BO",
+        "Testemunhas que viram a publicação"
+      ],
+      "riscos_contra_argumentos": [
+        "Uma única publicação pode ser considerada crime único com absorção da injúria pela difamação; sustentar a autonomia com a distinção entre fato e xingamento.",
+        "Linguagem excessivamente rebuscada nas peças de 2026 destoa do DNA do escritório; reescrever com frases diretas."
+      ],
+      "palavras_chave": [
+        "difamação",
+        "injúria",
+        "art. 139",
+        "art. 140",
+        "crimes contra a honra",
+        "redes sociais",
+        "concurso de crimes"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-10-09",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/EXCELENTÍSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA CRIMINAL DA COMARCA DE Cliente D, ESTADO DE Cliente CQ.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EO/NOTICIA CRIMINIS c.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/QUEIXA CRIME .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-047",
+      "area": "criminal",
+      "materia": "Queixa-crime e crimes contra a honra",
+      "titulo": "Inadmissibilidade da exceção da verdade e ausência de retratação",
+      "enunciado": "Na difamação a exceção da verdade só cabe se o ofendido é funcionário público e a ofensa é relativa às funções (art. 139, parágrafo único); na injúria não cabe; sem retratação cabal antes da sentença (art. 143), a punibilidade subsiste.",
+      "polo": "autor",
+      "pecas": [
+        "Queixa-crime",
+        "Réplica à resposta da querelada"
+      ],
+      "quando_usar": "Querelante particular ofendida; antecipar a impossibilidade de a querelada 'provar a verdade' do que disse.",
+      "argumentacao": "No crime de difamação, a exceção da verdade somente se admite se o ofendido é funcionário público e a ofensa é relativa ao exercício de suas funções (artigo 139, parágrafo único, do Código Penal). A Querelante é [PREENCHER: profissão no setor privado], de modo que não há espaço para a exceção. Na injúria, que expressa juízo depreciativo de valor, a exceção da verdade é incabível.\n\nAlém disso, a Querelada não se retratou de forma cabal e pública, como faculta o artigo 143 do Código Penal. As publicações permanecem [PREENCHER: no ar / foram compartilhadas], mantendo os efeitos da ofensa.",
+      "fundamentos_legais": [
+        "art. 139, parágrafo único, do Código Penal",
+        "art. 140 do Código Penal",
+        "art. 143 do Código Penal",
+        "art. 523 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Rejeição de eventual exceção da verdade"
+      ],
+      "provas_necessarias": [
+        "Prova da profissão da querelante",
+        "Ata notarial demonstrando que as publicações permanecem"
+      ],
+      "riscos_contra_argumentos": [
+        "Retratação cabal antes da sentença isenta de pena na difamação e na calúnia (art. 143); se ocorrer, a estratégia muda para a reparação civil.",
+        "DNA do escritório: não antecipar tese que a parte contrária ainda não levantou; usar este tópico de forma breve ou apenas na réplica."
+      ],
+      "palavras_chave": [
+        "exceção da verdade",
+        "retratação",
+        "art. 143",
+        "difamação",
+        "injúria",
+        "funcionário público"
+      ],
+      "frequencia": 2,
+      "ultima_utilizacao": "2026-10-09",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/EXCELENTÍSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA CRIMINAL DA COMARCA DE Cliente D, ESTADO DE Cliente CQ.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EO/NOTICIA CRIMINIS c.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-048",
+      "area": "criminal",
+      "materia": "Queixa-crime e crimes contra a honra",
+      "titulo": "Causas de aumento nos crimes contra a honra praticados por redes sociais",
+      "enunciado": "Incide o aumento do art. 141, III, do CP (meio que facilita a divulgação) e, se o crime é cometido ou divulgado em redes sociais, o § 2º do art. 141 — cuja redação e fração devem ser conferidas.",
+      "polo": "autor",
+      "pecas": [
+        "Queixa-crime"
+      ],
+      "quando_usar": "Ofensas publicadas em Facebook, Instagram, TikTok, grupos de WhatsApp etc.",
+      "argumentacao": "As ofensas foram publicadas em [PREENCHER: Facebook/Instagram], meio que facilita a divulgação e alcança simultaneamente inúmeras pessoas. Incide a causa de aumento do artigo 141, III, do Código Penal.\n\nPor terem sido cometidas e divulgadas em redes sociais da rede mundial de computadores, incide também o § 2º do artigo 141 do Código Penal [CONFERIR REDAÇÃO E FRAÇÃO VIGENTES antes do protocolo].",
+      "fundamentos_legais": [
+        "art. 141, III, do Código Penal",
+        "art. 141, § 2º, do Código Penal (conferir redação vigente)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Aplicação das causas de aumento na dosimetria"
+      ],
+      "provas_necessarias": [
+        "Ata notarial com a rede social, alcance, comentários e compartilhamentos"
+      ],
+      "riscos_contra_argumentos": [
+        "A peça de 09/10/2026 atribuiu o § 2º do art. 141 à Lei 14.532/2023, com aumento de um terço até a metade; o dispositivo sobre redes sociais foi inserido pela Lei 13.964/2019 e prevê pena em triplo — conferir e corrigir.",
+        "Com a pena triplicada, a pena máxima da difamação ultrapassa 2 anos e afasta a competência do JECRIM; rever o endereçamento e o rito (CRIM-050).",
+        "Não cumular o inciso III e o § 2º sobre o mesmo fato sem justificar (risco de bis in idem)."
+      ],
+      "palavras_chave": [
+        "causa de aumento",
+        "art. 141 III",
+        "art. 141 § 2º",
+        "redes sociais",
+        "crimes contra a honra",
+        "internet"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-10-09",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/EXCELENTÍSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA CRIMINAL DA COMARCA DE Cliente D, ESTADO DE Cliente CQ.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EO/NOTICIA CRIMINIS c.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/QUEIXA CRIME .docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "A peça-fonte atribui o art. 141, § 2º, à Lei 14.532/2023 com fração de 1/3 a 1/2; conferir a redação vigente (inserida pela Lei 13.964/2019, pena em triplo) e o impacto na competência do JECRIM."
+    },
+    {
+      "id": "CRIM-049",
+      "area": "criminal",
+      "materia": "Queixa-crime e crimes contra a honra",
+      "titulo": "Ação penal privada: legitimidade, procuração com poderes especiais e prazo decadencial",
+      "enunciado": "Calúnia, difamação e injúria procedem-se mediante queixa (art. 145 do CP); a querelante tem legitimidade (art. 30 do CPP), a procuração deve ter poderes especiais e menção do fato (art. 44) e o prazo é de seis meses do conhecimento da autoria (art. 38 do CPP e art. 103 do CP).",
+      "polo": "autor",
+      "pecas": [
+        "Queixa-crime"
+      ],
+      "quando_usar": "Toda queixa-crime: tópico obrigatório de admissibilidade.",
+      "argumentacao": "Os crimes dos artigos 139 e 140 do Código Penal procedem-se mediante queixa (artigo 145). A Querelante, ofendida, tem legitimidade para propô-la (artigo 30 do Código de Processo Penal), por sua advogada, com procuração com poderes especiais, nome da querelante e menção do fato criminoso (artigo 44).\n\nA queixa é tempestiva. A Querelante tomou conhecimento das publicações e de sua autoria em [PREENCHER: data], quando registrou o boletim de ocorrência (DOC[PREENCHER]). O prazo decadencial de seis meses (artigo 38 do Código de Processo Penal e artigo 103 do Código Penal) termina em [PREENCHER].",
+      "fundamentos_legais": [
+        "art. 145 do Código Penal",
+        "arts. 30, 38, 41 e 44 do CPP",
+        "arts. 100, § 2º, 103 e 107, IV, do Código Penal"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Recebimento da queixa",
+        "Citação da querelada"
+      ],
+      "provas_necessarias": [
+        "Procuração com poderes especiais e descrição do fato",
+        "BO com data do conhecimento da autoria"
+      ],
+      "riscos_contra_argumentos": [
+        "Procuração genérica gera rejeição da queixa; o vício pode ser sanado apenas dentro do prazo decadencial.",
+        "Incluir na queixa todos os ofensores conhecidos: renúncia em relação a um se estende aos demais (art. 49 do CPP)."
+      ],
+      "palavras_chave": [
+        "ação penal privada",
+        "queixa-crime",
+        "legitimidade",
+        "decadência",
+        "art. 38 CPP",
+        "procuração poderes especiais",
+        "art. 44 CPP"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-10-09",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/EXCELENTÍSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA CRIMINAL DA COMARCA DE Cliente D, ESTADO DE Cliente CQ.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EO/NOTICIA CRIMINIS c.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/QUEIXA CRIME .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-050",
+      "area": "criminal",
+      "materia": "Queixa-crime e crimes contra a honra",
+      "titulo": "Competência nos crimes contra a honra pela internet e rito do JECRIM",
+      "enunciado": "A competência se firma no local da consumação (art. 70 do CPP); para ofensas pela internet, o material do escritório invoca o local onde a vítima toma conhecimento (STJ, CC 173.458/SC); sendo infração de menor potencial ofensivo, o rito é o sumaríssimo, com audiência preliminar.",
+      "polo": "autor",
+      "pecas": [
+        "Queixa-crime"
+      ],
+      "quando_usar": "Ofensas por redes sociais ou aplicativos de mensagem, com vítima domiciliada em comarca diferente da ofensora.",
+      "argumentacao": "Nos termos do artigo 70 do Código de Processo Penal, a competência firma-se no lugar em que se consumar a infração. Em ofensas veiculadas pela internet, o Superior Tribunal de Justiça, no CC 173.458/SC, reconheceu a competência do local em que a vítima tomou conhecimento do conteúdo ofensivo. A Querelante reside e tomou conhecimento das ofensas em [PREENCHER: comarca].\n\nAs penas máximas cominadas — [PREENCHER] — não ultrapassam dois anos, o que caracteriza infração de menor potencial ofensivo (artigo 61 da Lei nº 9.099/1995) e atrai a competência do Juizado Especial Criminal (artigo 60). Requer-se a designação da audiência preliminar do artigo 72.",
+      "fundamentos_legais": [
+        "art. 70 do CPP",
+        "arts. 60, 61 e 72 da Lei 9.099/1995"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [
+        "STJ, CC 173.458/SC (citado na queixa de 09/10/2026: local onde a vítima toma conhecimento das ofensas pela internet)"
+      ],
+      "pedidos_tipicos": [
+        "Reconhecimento da competência do juízo do domicílio da vítima",
+        "Designação de audiência preliminar"
+      ],
+      "provas_necessarias": [
+        "Comprovante de residência da querelante",
+        "BO registrado na comarca"
+      ],
+      "riscos_contra_argumentos": [
+        "Conferir se o CC 173.458/SC trata de mensagens privadas ou de publicações abertas: para publicações abertas em redes sociais, a orientação sobre o local da consumação pode ser outra.",
+        "Com as causas de aumento (especialmente o art. 141, § 2º), a pena máxima pode passar de 2 anos e afastar o JECRIM (CRIM-048)."
+      ],
+      "palavras_chave": [
+        "competência",
+        "internet",
+        "CC 173.458",
+        "art. 70 CPP",
+        "JECRIM",
+        "menor potencial ofensivo",
+        "rito sumaríssimo"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-10-09",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/EXCELENTÍSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA CRIMINAL DA COMARCA DE Cliente D, ESTADO DE Cliente CQ.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EO/NOTICIA CRIMINIS c.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/QUEIXA CRIME .docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "Conferir o alcance do CC 173.458/SC e o cálculo da pena máxima com causas de aumento antes de definir o juízo."
+    },
+    {
+      "id": "CRIM-051",
+      "area": "criminal",
+      "materia": "Queixa-crime e crimes contra a honra",
+      "titulo": "Justa causa da queixa: materialidade por prints, ata notarial e autoria pelos perfis",
+      "enunciado": "A queixa deve trazer lastro mínimo de materialidade e autoria (arts. 41 e 395 do CPP): reprodução integral das publicações, vinculação dos perfis à querelada e BO.",
+      "polo": "autor",
+      "pecas": [
+        "Queixa-crime"
+      ],
+      "quando_usar": "Toda queixa-crime e notícia-crime baseada em conteúdo digital.",
+      "argumentacao": "A queixa-crime está amparada em justa causa. A materialidade repousa nas reproduções integrais das publicações e mensagens, com data e hora (DOC[PREENCHER]), e na ata notarial lavrada em [PREENCHER] (DOC[PREENCHER]), que goza de fé pública. A autoria decorre da titularidade dos perfis [PREENCHER] vinculados à Querelada e do boletim de ocorrência nº [PREENCHER].\n\nEstão atendidos os requisitos do artigo 41 do Código de Processo Penal e não incide nenhuma das hipóteses de rejeição do artigo 395.",
+      "fundamentos_legais": [
+        "arts. 41 e 395 do CPP",
+        "art. 384 do CPC (ata notarial), por analogia"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Recebimento da queixa"
+      ],
+      "provas_necessarias": [
+        "Ata notarial",
+        "Prints com URL e identificação do perfil",
+        "BO",
+        "Testemunhas"
+      ],
+      "riscos_contra_argumentos": [
+        "Prints sem ata notarial são frequentemente impugnados; em perfis falsos, pedir quebra de dados cadastrais ao provedor (Marco Civil da Internet).",
+        "A peça de 29/04/2026 afirma que a ata notarial tem 'presunção absoluta' de veracidade — a presunção é relativa; ajustar."
+      ],
+      "palavras_chave": [
+        "justa causa",
+        "art. 41 CPP",
+        "art. 395 CPP",
+        "ata notarial",
+        "prints",
+        "autoria",
+        "perfil"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-10-09",
+      "fontes": [
+        "~/Downloads/04 DOCUMENTOS/WORD/EXCELENTÍSSIMO SENHOR DOUTOR JUIZ DE DIREITO DA ___ VARA CRIMINAL DA COMARCA DE Cliente D, ESTADO DE Cliente CQ.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EO/NOTICIA CRIMINIS c.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/QUEIXA CRIME .docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-052",
+      "area": "criminal",
+      "materia": "Queixa-crime e crimes contra a honra",
+      "titulo": "Ameaça e perseguição (stalking) junto com crimes contra a honra: cuidado com a natureza da ação penal",
+      "enunciado": "Ameaça (art. 147) e perseguição (art. 147-A) são, em regra, de ação pública condicionada à representação: devem ser levadas ao MP/autoridade policial por representação, e não incluídas na queixa-crime privada.",
+      "polo": "autor",
+      "pecas": [
+        "Queixa-crime",
+        "Notícia-crime/representação",
+        "Contranotificação extrajudicial"
+      ],
+      "quando_usar": "Cliente que, além de ofendida, é ameaçada e monitorada pela mesma pessoa (mensagens, perfis, contato com familiares).",
+      "argumentacao": "Além das ofensas à honra, a [PREENCHER: noticiada] proferiu ameaça direta — '[PREENCHER]' — e passou a monitorar de forma reiterada as redes sociais da vítima, a contatar sua irmã e seu companheiro e a [PREENCHER] (DOC[PREENCHER]). A reiteração, por qualquer meio, que ameaça a integridade psicológica e invade a esfera de liberdade e privacidade da vítima caracteriza, em tese, o crime de perseguição (artigo 147-A do Código Penal).\n\nTratando-se de crimes de ação pública condicionada, a vítima apresenta, por sua advogada, representação para que sejam apurados [PREENCHER: pela autoridade policial/pelo Ministério Público], sem prejuízo da queixa-crime quanto à difamação e à injúria e das medidas cautelares do artigo 319 do Código de Processo Penal.",
+      "fundamentos_legais": [
+        "art. 147 do Código Penal",
+        "art. 147-A do Código Penal",
+        "arts. 24, 39 e 319 do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Representação para instauração de inquérito/termo circunstanciado",
+        "Medidas cautelares de proibição de contato e aproximação"
+      ],
+      "provas_necessarias": [
+        "Prints e áudios com datas",
+        "Histórico de visualizações e contatos com terceiros",
+        "Declarações de familiares contatados"
+      ],
+      "riscos_contra_argumentos": [
+        "Na queixa de 29/04/2026 foram pedidas condenação por ameaça e perseguição na própria queixa-crime; o querelante não tem legitimidade para esses crimes de ação pública (salvo ação privada subsidiária, se o MP for inerte). Corrigir em casos futuros.",
+        "Se a ameaça ou perseguição for contra a mulher por razões da condição do sexo feminino, verificar a natureza da ação após a Lei 14.994/2024 e o cabimento de protetivas da Lei 11.340/2006.",
+        "Pedido de denunciação caluniosa contra quem notificou extrajudicialmente exige imputação de crime perante autoridade que dê causa a investigação (art. 339 do CP); notificação particular não basta."
+      ],
+      "palavras_chave": [
+        "ameaça",
+        "perseguição",
+        "stalking",
+        "art. 147-A",
+        "representação",
+        "ação pública condicionada",
+        "queixa-crime"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-04-29",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/QUEIXA CRIME .docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente AX/CONTRANOTIFICACAO EXTRAJUDICIAL.docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "A peça-fonte incluiu ameaça e perseguição na queixa-crime privada; a tese foi reescrita para a via correta (representação). Revisar antes de reutilizar o modelo antigo."
+    },
+    {
+      "id": "CRIM-053",
+      "area": "criminal",
+      "materia": "ANPP e justiça negociada",
+      "titulo": "ANPP: dilação de prazo por impossibilidade objetiva de cumprir condição",
+      "enunciado": "Quando a condição do ANPP depende de ato de terceiro (regularização fundiária, inventário, órgão ambiental) e o acordante cumpriu o que estava a seu alcance, cabe dilação do prazo, e não rescisão (art. 28-A, § 10, do CPP).",
+      "polo": "reu",
+      "pecas": [
+        "Manifestação na execução do ANPP"
+      ],
+      "quando_usar": "ANPP homologado (especialmente ambiental) com cláusula de regularização que não depende só do acordante.",
+      "argumentacao": "A acordante firmou com o Ministério Público, em [PREENCHER], acordo de não persecução penal homologado judicialmente, tendo por objeto a conduta do [PREENCHER: art. 48 da Lei nº 9.605/1998]. Cumpriu integralmente as obrigações exigíveis: a prestação pecuniária foi quitada (DOC[PREENCHER]) e o pedido de [PREENCHER: autorização corretiva] foi protocolado no órgão competente (DOC[PREENCHER]).\n\nO que impede a conclusão das cláusulas [PREENCHER] não é a vontade da acordante, mas [PREENCHER: a regularização fundiária em curso no Município e o inventário do imóvel, que pertence à avó], obstáculos que só o Poder Público e o inventário podem remover. A rescisão do acordo pressupõe descumprimento imputável ao acordante (artigo 28-A, § 10, do Código de Processo Penal); a impossibilidade objetiva, devidamente comprovada, autoriza a dilação do prazo, à luz da proporcionalidade e da razoabilidade.\n\nRequer-se a prorrogação por [PREENCHER] meses, com compromisso de juntar os comprovantes de cada etapa em [PREENCHER] dias.",
+      "fundamentos_legais": [
+        "art. 28-A, caput, § 10 e § 13, do CPP (Lei 13.964/2019)",
+        "art. 48 da Lei 9.605/1998 (no caso-fonte)",
+        "art. 6º do CPC (cooperação), por analogia"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Dilação do prazo das cláusulas pendentes",
+        "Subsidiariamente, prazo mínimo com possibilidade de nova prorrogação",
+        "Reconhecimento de que não há descumprimento culposo"
+      ],
+      "provas_necessarias": [
+        "Termo do ANPP e decisão de homologação",
+        "Comprovantes de pagamento",
+        "Protocolos no órgão ambiental/município",
+        "Documentos do inventário e da REURB"
+      ],
+      "riscos_contra_argumentos": [
+        "A peça de 18/07/2026 fundamentou o pedido no art. 28-A, § 4º, do CPP, que trata da audiência de homologação; o fundamento adequado é a vedação de rescisão sem descumprimento imputável (§ 10) e a razoabilidade. Corrigir.",
+        "A peça afirma entendimento do STJ sem indicar precedente: inserir [CONFERIR PRECEDENTE] ou retirar.",
+        "O MP pode condicionar a dilação a novas comprovações (como ocorreu em 14/08/2026); cumprir os prazos fixados para não perder o acordo."
+      ],
+      "palavras_chave": [
+        "ANPP",
+        "acordo de não persecução penal",
+        "art. 28-A",
+        "dilação de prazo",
+        "crime ambiental",
+        "art. 48 Lei 9.605",
+        "rescisão"
+      ],
+      "frequencia": 4,
+      "ultima_utilizacao": "2026-09-15",
+      "fontes": [
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EP/Manifestacao.docx",
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EP/Meio Ambiente/Manifestacao.2docx.docx"
+      ],
+      "status": "revisar",
+      "observacao_status": "Tese ativa, mas a peça-fonte cita o art. 28-A, § 4º, de forma inadequada e menciona jurisprudência do STJ sem número. Corrigir fundamento antes de reutilizar."
+    },
+    {
+      "id": "CRIM-054",
+      "area": "criminal",
+      "materia": "ANPP e justiça negociada",
+      "titulo": "Vedação de ANPP, transação e suspensão condicional do processo em violência doméstica",
+      "enunciado": "No âmbito da violência doméstica e familiar contra a mulher não se aplicam a Lei 9.099/1995 (art. 41 da Lei 11.340/2006; Súmula 536 do STJ) nem o ANPP (art. 28-A, § 2º, IV, do CPP); afastado o contexto, os institutos voltam a ser cabíveis.",
+      "polo": "ambos",
+      "pecas": [
+        "Alegações finais",
+        "Resposta à acusação",
+        "Parecer interno/roteiro"
+      ],
+      "quando_usar": "Orientação ao cliente sobre acordos; e, na defesa, como consequência prática da tese de afastamento da Lei Maria da Penha.",
+      "argumentacao": "Enquanto mantida a imputação no contexto de violência doméstica e familiar contra a mulher, não cabem transação penal, suspensão condicional do processo (artigo 41 da Lei nº 11.340/2006 e Súmula 536 do Superior Tribunal de Justiça) nem acordo de não persecução penal (artigo 28-A, § 2º, IV, do Código de Processo Penal).\n\nJustamente por isso, o afastamento da Lei Maria da Penha tem consequência prática imediata: desclassificado o fato ou reconhecida a procedência parcial fora daquele contexto, devem ser oportunizados os institutos despenalizadores, com vista ao Ministério Público (Súmula 337 do Superior Tribunal de Justiça).",
+      "fundamentos_legais": [
+        "art. 41 da Lei 11.340/2006",
+        "art. 28-A, § 2º, IV, do CPP",
+        "arts. 76 e 89 da Lei 9.099/1995"
+      ],
+      "sumulas_temas": [
+        "Súmula 536 do STJ",
+        "Súmula 337 do STJ"
+      ],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Vista ao MP para proposta de suspensão/ANPP após desclassificação"
+      ],
+      "provas_necessarias": [
+        "Certidão de antecedentes (requisitos dos institutos)"
+      ],
+      "riscos_contra_argumentos": [
+        "Reincidência ou antecedentes podem impedir os institutos mesmo fora da Lei Maria da Penha (art. 76, § 2º, e art. 89 da Lei 9.099/1995; art. 28-A, § 2º, II, do CPP)."
+      ],
+      "palavras_chave": [
+        "ANPP",
+        "transação penal",
+        "suspensão condicional do processo",
+        "Súmula 536",
+        "art. 41 Lei Maria da Penha",
+        "art. 28-A § 2º IV"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-11-09",
+      "fontes": [
+        "~/Downloads/Cliente BD_AIJ_04-11-2026_Analise_e_Roteiro.docx",
+        "~/Desktop/RAYANA ADVOCACIA/CRIMINAL/Cliente EH/DOC01_Alegacoes_Finais_Cliente EH.docx",
+        "~/Downloads/04 DOCUMENTOS/WORD/Roteiro_Audiencia_19-10-2026_Cliente EI.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    },
+    {
+      "id": "CRIM-055",
+      "area": "criminal",
+      "materia": "Lei de Drogas",
+      "titulo": "Tráfico: desclassificação para uso pessoal e minorante do art. 33, § 4º, da Lei 11.343/2006",
+      "enunciado": "Sem prova de mercancia, a posse de droga deve ser desclassificada para o art. 28; reconhecido o tráfico, o réu primário, de bons antecedentes, sem dedicação a atividade criminosa nem integração a organização, tem direito à minorante do § 4º.",
+      "polo": "reu",
+      "pecas": [
+        "Defesa prévia/resposta à acusação",
+        "Alegações finais",
+        "Habeas corpus",
+        "Apelação criminal"
+      ],
+      "quando_usar": "Flagrante com pequena quantidade, sem apreensão de petrechos de venda, sem testemunha de compra.",
+      "argumentacao": "Durante toda a investigação, [PREENCHER: nenhuma testemunha foi ouvida como compradora; as filmagens não registraram venda; a droga não estava em local de acesso exclusivo do acusado]. A quantidade apreendida — [PREENCHER] — é compatível com consumo pessoal, e o Acusado se declarou usuário [PREENCHER]. Os critérios do artigo 28, § 2º, da Lei nº 11.343/2006 apontam para a desclassificação.\n\nSubsidiariamente, reconhecido o tráfico, o Acusado é primário, de bons antecedentes, não se dedica a atividades criminosas nem integra organização criminosa, fazendo jus à redução do artigo 33, § 4º, em seu patamar máximo, com regime inicial compatível e substituição da pena (artigo 44 do Código Penal).",
+      "fundamentos_legais": [
+        "arts. 28, § 2º, 33, caput e § 4º, e 42 da Lei 11.343/2006",
+        "art. 386, VII, do CPP",
+        "arts. 33, § 2º, e 44 do Código Penal",
+        "art. 112, § 5º, da Lei 7.210/1984 (tráfico privilegiado não é equiparado a hediondo)"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Desclassificação para o art. 28",
+        "Subsidiariamente, aplicação do § 4º no patamar máximo",
+        "Regime aberto e substituição por restritivas"
+      ],
+      "provas_necessarias": [
+        "Laudo de constatação e definitivo",
+        "Auto de apreensão (quantidade, embalagem)",
+        "Ausência de petrechos e de dinheiro fracionado",
+        "Testemunhas de conduta"
+      ],
+      "riscos_contra_argumentos": [
+        "O STF, no julgamento do porte de maconha para consumo (RE 635.659, 2024), alterou o tratamento do usuário de maconha; atualizar a tese conforme a droga e a quantidade.",
+        "Inquéritos e ações em curso não afastam, por si sós, o § 4º segundo a jurisprudência atual; conferir antes de usar argumento antigo."
+      ],
+      "palavras_chave": [
+        "tráfico",
+        "uso pessoal",
+        "art. 28",
+        "tráfico privilegiado",
+        "art. 33 § 4º",
+        "desclassificação",
+        "Lei de Drogas"
+      ],
+      "frequencia": 17,
+      "ultima_utilizacao": "2019-04-08",
+      "fontes": [
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Doutora Cliente CH/ESCRITÓRIO/AÇÕES Criminal/PETIÇÕES Cliente I/Cliente EQ/Alegações finais.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/Doutora Cliente CH/ESCRITÓRIO/AÇÕES Criminal/Processo Crime/Cliente CQ/defesa preliminar.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/AÇÕES Criminal/Processo Crime/aCliente EA/Cópia de ped de liber provis Cliente EB.doc",
+        "~/Desktop/escritório parceiro/Pasta Sem Título/ESCRITÓRIO/AÇÕES Criminal/PETIÇÕES Cliente I/Cliente ER/HC STJ.doc"
+      ],
+      "status": "revisar",
+      "observacao_status": "Tese apenas do acervo antigo (2011-2019, escritório parceiro), anterior a mudanças relevantes (Pacote Anticrime, art. 112, § 5º, da LEP; julgamento do STF sobre porte de maconha em 2024). Atualizar fundamentos e precedentes antes de usar."
+    },
+    {
+      "id": "CRIM-056",
+      "area": "criminal",
+      "materia": "Efeitos civis do crime",
+      "titulo": "Prova emprestada da ação penal em ação cível conexa e reparação ex delicto",
+      "enunciado": "Denúncia recebida, instrução sob contraditório e memoriais do MP podem ser trazidos à ação cível como prova emprestada (art. 372 do CPC) e como fato novo (art. 493 do CPC); a responsabilidade civil independe da criminal, mas a sentença penal que decide existência do fato ou autoria vincula o cível (art. 935 do CC).",
+      "polo": "ambos",
+      "pecas": [
+        "Especificação de provas (cível)",
+        "Contestação/réplica em ação indenizatória",
+        "Pedido de reapreciação de tutela"
+      ],
+      "quando_usar": "Cliente que litiga no cível (indenização, condomínio, família) sobre os mesmos fatos de uma ação penal em curso, como vítima ou como acusado.",
+      "argumentacao": "Os fatos descritos [PREENCHER: no item X da inicial/reconvenção] são objeto da ação penal nº [PREENCHER], em que [PREENCHER: o Ministério Público ofereceu denúncia, recebida em audiência, com instrução concluída sob contraditório e memoriais pela condenação] (DOC[PREENCHER]). Essa prova foi produzida com a participação do [PREENCHER: réu/requerido], assistido por advogado, e pode ser utilizada nesta ação como prova emprestada (artigo 372 do Código de Processo Civil), atribuindo-lhe o juízo o valor que considerar adequado.\n\nA responsabilidade civil é independente da criminal, mas não se pode mais questionar sobre a existência do fato ou sobre quem seja o seu autor quando essas questões se acharem decididas no juízo criminal (artigo 935 do Código Civil). A conclusão da instrução criminal constitui fato novo relevante (artigo 493 do Código de Processo Civil), que autoriza a reapreciação de tutela provisória (artigo 296).",
+      "fundamentos_legais": [
+        "arts. 296, 300, 372, 435 e 493 do CPC",
+        "arts. 932, III, e 935 do Código Civil",
+        "arts. 63 e 387, IV, do CPP"
+      ],
+      "sumulas_temas": [],
+      "jurisprudencia_citada": [],
+      "pedidos_tipicos": [
+        "Admissão da prova emprestada",
+        "Reapreciação de tutela à luz do fato novo",
+        "Juntada de cópias da ação penal"
+      ],
+      "provas_necessarias": [
+        "Cópia da denúncia, atas e mídias das audiências",
+        "Memoriais do MP",
+        "Certidão de antecedentes juntada no crime"
+      ],
+      "riscos_contra_argumentos": [
+        "Como acusado no cível, impugnar documentos juntados fora do prazo e exigir a prova do valor do dano (CPC, arts. 373, I, e 435).",
+        "Sem sentença penal transitada, o art. 935 do CC ainda não vincula; usar a prova como indício."
+      ],
+      "palavras_chave": [
+        "prova emprestada",
+        "art. 372 CPC",
+        "art. 935 CC",
+        "independência das esferas",
+        "fato novo",
+        "ação civil ex delicto"
+      ],
+      "frequencia": 3,
+      "ultima_utilizacao": "2026-11-20",
+      "fontes": [
+        "~/Downloads/CRIMINAL/PET_Especificacao_de_Provas_[nº do processo].docx",
+        "~/Downloads/CRIMINAL/DOC02_Denuncia_Audiencias_Memoriais_MP.pdf",
+        "~/Desktop/escritório parceiro /CRIMINAL/Cliente EG/Contestacao.docx"
+      ],
+      "status": "ativa",
+      "observacao_status": ""
+    }
+  ]
+}
